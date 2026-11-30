@@ -1,0 +1,1844 @@
+<!DOCTYPE html>
+<html lang="tk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Türkmen döwlet medeniýet instituty</title>
+<meta name="description" content="Türkmen döwlet medeniýet instituty — teatr, kino, telewideniýe, kitaphana işi, medeni miras we syýahatçylyk boýunça ýokary okuw mekdebi. Aşgabat.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Türkmen döwlet medeniýet instituty">
+<meta property="og:description" content="Teatr, kino, telewideniýe, kitaphana işi, medeni miras we syýahatçylyk. Aşgabat.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B4D35">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{
+  --paper:#F6F3EC; --paper-2:#EEE9DE; --ink:#10231B; --muted:#4F5E57;
+  --green:#0B4D35; --green-d:#073523; --green-l:#2C7356;
+  --gold:#B08D45; --gold-l:#D9BE7E; --line:rgba(16,35,27,.13); --milk:#F3EFE6;
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --h1:clamp(2.3rem,1.2rem + 4.2vw,4.6rem);
+  --h2:clamp(1.8rem,1.1rem + 2.4vw,3.1rem);
+  --sec:clamp(4.5rem,3rem + 5vw,8.5rem);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--paper);color:var(--ink);font:400 clamp(1rem,.96rem + .2vw,1.09rem)/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+.mono{font:600 .72rem/1.2 var(--sans);letter-spacing:.18em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;line-height:1.08}
+h2{font-size:var(--h2)}
+p{max-width:68ch}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* верхняя линия */
+.topbar{background:var(--green-d);color:#E9E3D4;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:38px}
+.topbar a{text-decoration:none;opacity:.88}.topbar a:hover{opacity:1}
+.tb-contacts{display:flex;gap:1.4rem;flex-wrap:wrap}
+.lang{display:flex;gap:2px;border:1px solid rgba(233,227,212,.25);border-radius:6px;padding:2px}
+.lang button{background:none;border:0;color:inherit;font:600 .72rem var(--sans);letter-spacing:.12em;padding:.3rem .55rem;border-radius:4px;cursor:pointer;opacity:.7}
+.lang button[aria-pressed="true"]{background:var(--gold);color:var(--green-d);opacity:1}
+
+/* шапка */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(246,243,236,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header.nav.scrolled{box-shadow:0 8px 30px -18px rgba(16,35,27,.35)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:74px}
+.brand{display:flex;align-items:center;gap:.8rem;text-decoration:none;min-width:0}
+.brand svg{flex:none}
+.brand b{display:block;font:600 1rem/1.15 var(--serif);max-width:20ch}
+.brand small{display:block;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+nav.menu{display:flex;gap:.2rem}
+nav.menu a{text-decoration:none;font-size:.9rem;font-weight:500;padding:.55rem .75rem;border-radius:6px;position:relative}
+nav.menu a::after{content:"";position:absolute;left:.75rem;right:.75rem;bottom:.3rem;height:1.5px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+nav.menu a:hover::after,nav.menu a.active::after{transform:scaleX(1)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:18px;height:1.5px;background:var(--ink);margin:4px auto;transition:transform .3s}
+@media (max-width:1020px){
+  nav.menu{position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--paper);padding:.5rem clamp(1rem,4vw,2rem) 1.5rem;border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px rgba(7,53,35,.35);opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .3s,transform .35s var(--ease),visibility 0s .35s}
+  nav.menu.open{opacity:1;visibility:visible;transform:none;transition:opacity .3s,transform .35s var(--ease)}
+  nav.menu a{font-size:1.05rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+  nav.menu a::after{display:none}
+  .burger{display:block}
+}
+
+/* герой */
+.hero{position:relative;background:var(--green);color:var(--milk);overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23D9BE7E' stroke-width='1'%3E%3Cpath d='M60 8 L76 44 L112 60 L76 76 L60 112 L44 76 L8 60 L44 44 Z'/%3E%3Cpath d='M60 30 L68 52 L90 60 L68 68 L60 90 L52 68 L30 60 L52 52 Z'/%3E%3Ccircle cx='60' cy='60' r='5'/%3E%3C/g%3E%3C/svg%3E") 0 0/120px;opacity:.07;z-index:-1}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:linear-gradient(90deg,var(--gold) 0 33%,var(--gold-l) 33% 66%,var(--gold) 66%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2rem,5vw,5rem);align-items:center;padding-block:clamp(3rem,6vw,5rem) 0}
+.hero .mono{color:var(--gold-l)}
+.hero h1{font-size:var(--h1);margin:1.1rem 0 1.4rem;letter-spacing:-.025em}
+html:lang(ru) .hero h1,html:lang(en) .hero h1{font-size:clamp(2.1rem,1rem + 3.3vw,3.7rem)}
+.hero h1 em{font-style:normal;color:var(--gold-l)}
+.hero p.lead{color:rgba(243,239,230,.82);font-size:1.12rem}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.2rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.5rem;border-radius:8px;font:600 .95rem var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .25s var(--ease),background .2s,color .2s,border-color .2s}
+.btn svg{transition:transform .25s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn:active{transform:translateY(1px)}
+.btn-gold{background:var(--gold);color:var(--green-d)}.btn-gold:hover{background:var(--gold-l)}
+.btn-line{border-color:rgba(243,239,230,.35);color:var(--milk)}.btn-line:hover{border-color:var(--gold-l);color:var(--gold-l)}
+.btn-green{background:var(--green);color:var(--milk)}.btn-green:hover{background:var(--green-l)}
+
+.frame{position:relative;padding:14px;border:1px solid rgba(217,190,126,.45)}
+.frame::before,.frame::after{content:"";position:absolute;width:38px;height:38px;border:2px solid var(--gold-l)}
+.frame::before{top:-2px;left:-2px;border-right:0;border-bottom:0}
+.frame::after{bottom:-2px;right:-2px;border-left:0;border-top:0}
+.frame .pic{overflow:hidden;aspect-ratio:4/3.1;background:#0a3f2b}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.04);transition:transform 1.4s var(--ease)}
+.frame:hover img{transform:scale(1.08)}
+.frame figcaption{display:flex;justify-content:space-between;gap:1rem;margin-top:.8rem;font-size:.78rem;color:rgba(243,239,230,.7)}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(243,239,230,.18);margin-top:clamp(2.5rem,5vw,4rem)}
+.stat{padding:1.4rem 1rem 0 0}
+.stat+.stat{padding-left:1.2rem;border-left:1px solid rgba(243,239,230,.18)}
+.stat b{display:block;font:600 clamp(2rem,1.4rem + 2vw,3rem)/1 var(--serif);color:var(--gold-l)}
+.stat span{display:block;font-size:.85rem;color:rgba(243,239,230,.75);margin-top:.5rem;max-width:22ch}
+.hero-text{min-width:0}
+
+/* секции */
+section.s{padding-block:var(--sec)}
+.s-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:end;margin-bottom:clamp(2.2rem,4vw,3.5rem)}
+.s-head .mono{color:var(--gold);display:flex;align-items:center;gap:.8rem;margin-bottom:1rem}
+.s-head .mono::before{content:"";width:28px;height:1px;background:var(--gold)}
+.s-head p{color:var(--muted)}
+.alt{background:var(--paper-2)}
+
+/* об институте */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem)}
+.about-text p+p{margin-top:1rem}
+.about-text p{color:var(--muted)}
+.about-photo{margin-top:2rem;position:relative}
+.about-photo img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.about-photo span{position:absolute;left:1rem;bottom:1rem;background:var(--paper);padding:.45rem .7rem;font-size:.75rem}
+.timeline{list-style:none;position:relative;padding-left:1.8rem}
+.timeline::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:1px;background:var(--line)}
+.timeline .fill{position:absolute;left:5px;top:.4rem;width:1px;background:var(--gold);height:0;transition:height .2s linear}
+.timeline li{position:relative;padding-bottom:1.8rem}
+.timeline li::before{content:"";position:absolute;left:-1.8rem;top:.45rem;width:11px;height:11px;border:1.5px solid var(--gold);background:var(--paper);transform:rotate(45deg)}
+.timeline b{font:600 1.5rem/1 var(--serif);color:var(--green)}
+.timeline p{margin-top:.35rem;color:var(--muted)}
+
+/* ректор */
+.rector{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;background:var(--green-d);color:var(--milk);padding:clamp(1.6rem,4vw,3rem);position:relative;overflow:hidden}
+.rector::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border:1px solid rgba(217,190,126,.25);transform:rotate(45deg)}
+.r-photo{width:150px;height:150px;display:grid;place-items:center;border:1px solid rgba(217,190,126,.5);position:relative}
+.r-photo svg{width:110px;height:110px}
+.rector .mono{color:var(--gold-l)}
+.rector h3{font-size:clamp(1.6rem,1.2rem + 1.4vw,2.3rem);margin:.5rem 0}
+.rector p{color:rgba(243,239,230,.75)}
+.r-contact{display:flex;flex-direction:column;gap:.6rem;font-size:.92rem;position:relative;z-index:1}
+.r-contact a{text-decoration:none;display:flex;gap:.6rem;align-items:center}
+.r-contact a:hover{color:var(--gold-l)}
+
+/* факультеты */
+.fac{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.fac article{background:var(--paper);padding:clamp(1.5rem,3vw,2.4rem);position:relative;transition:background .3s}
+.fac article:hover{background:#fff}
+.fac .num{font:500 .8rem var(--sans);color:var(--gold);letter-spacing:.14em}
+.fac h3{font-size:clamp(1.4rem,1.1rem + 1vw,1.85rem);margin:.6rem 0 .8rem}
+.fac p{color:var(--muted);font-size:.96rem}
+.fac ul{list-style:none;margin-top:1.2rem;border-top:1px solid var(--line)}
+.fac li{padding:.7rem 0;border-bottom:1px solid var(--line);font-size:.93rem;display:flex;gap:.7rem}
+.fac li::before{content:"";flex:none;width:6px;height:6px;margin-top:.55rem;background:var(--gold);transform:rotate(45deg)}
+.fac .ic{position:absolute;right:clamp(1.5rem,3vw,2.4rem);top:clamp(1.5rem,3vw,2.4rem);color:var(--green);opacity:.85}
+.common{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.common .mono{color:var(--muted);margin-right:.4rem}
+.chip{border:1px solid var(--line);border-radius:99px;padding:.4rem .9rem;font-size:.86rem;background:var(--paper)}
+
+/* карта */
+.campus{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(1.5rem,3vw,2.5rem);align-items:start}
+.map-shell{position:relative;perspective:1600px}
+.map-tools{display:flex;gap:.5rem;margin-bottom:.8rem;flex-wrap:wrap}
+.tool{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.5rem .85rem;font:600 .78rem var(--sans);letter-spacing:.06em;cursor:pointer;transition:background .2s,color .2s}
+.tool[aria-pressed="true"]{background:var(--green);color:var(--milk);border-color:var(--green)}
+.map{position:relative;aspect-ratio:1140/1060;transform-style:preserve-3d;transition:transform 1.1s var(--ease);border:1px solid var(--line);box-shadow:0 30px 60px -40px rgba(7,53,35,.6);background:#2b2b28}
+.map.tilt{transform:rotateX(48deg) rotateZ(-18deg) scale(.86)}
+.map img{width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.03)}
+.map .shade{position:absolute;inset:0;background:rgba(7,53,35,.18);transition:background .4s;pointer-events:none}
+.map svg.zones{position:absolute;inset:0;width:100%;height:100%}
+.zones polygon{fill:rgba(217,190,126,0);stroke:rgba(217,190,126,.0);stroke-width:2;transition:fill .3s,stroke .3s;vector-effect:non-scaling-stroke}
+.zones polygon.on{fill:rgba(217,190,126,.28);stroke:#F2D68F}
+.pin{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;border:0;background:var(--gold);color:var(--green-d);font:700 .85rem var(--sans);cursor:pointer;box-shadow:0 0 0 4px rgba(246,243,236,.85),0 6px 16px rgba(0,0,0,.4);transition:transform .3s var(--ease),background .2s}
+.pin::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--gold-l);animation:pulse 2.4s infinite;pointer-events:none}
+.pin:hover,.pin.on{transform:translate(-50%,-50%) scale(1.18);background:#fff}
+#pins{position:absolute;inset:0;transform-style:preserve-3d}
+.map.tilt .pin{transform:translate(-50%,-100%) rotateZ(18deg) rotateX(-90deg) translateY(-6px);transform-origin:50% 100%}
+.map.tilt .pin:hover,.map.tilt .pin.on{transform:translate(-50%,-100%) rotateZ(18deg) rotateX(-90deg) translateY(-14px) scale(1.25)}
+.map.tilt .pin::before{content:"";position:absolute;left:50%;top:100%;width:2px;height:22px;background:var(--gold);transform:translateX(-50%)}
+@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+.compass{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;background:rgba(246,243,236,.92);display:grid;place-items:center;font:700 .7rem var(--sans);color:var(--green)}
+.scale{position:absolute;left:12px;bottom:12px;background:rgba(246,243,236,.92);padding:.35rem .6rem;font-size:.72rem;display:flex;align-items:center;gap:.5rem}
+.scale i{display:block;width:62px;height:6px;border:1.5px solid var(--ink);border-top:0}
+.map-note{margin-top:.9rem;font-size:.78rem;color:var(--muted)}
+.places{list-style:none;border-top:1px solid var(--line)}
+.places li{border-bottom:1px solid var(--line)}
+.places button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:32px minmax(0,1fr);gap:.9rem;width:100%;padding:1rem .4rem;cursor:pointer;transition:background .2s}
+.places button:hover,.places button.on{background:#fff}
+.places button:focus-visible{outline:3px solid var(--gold)}
+.places .n{width:28px;height:28px;border-radius:50%;background:var(--green);color:var(--milk);display:grid;place-items:center;font:700 .8rem var(--sans)}
+.places button.on .n{background:var(--gold);color:var(--green-d)}
+.places b{display:block;font-weight:600}
+.places span{display:block;font-size:.88rem;color:var(--muted);max-height:0;overflow:hidden;transition:max-height .5s var(--ease),margin .3s}
+.places button.on span{max-height:12rem;margin-top:.35rem}
+.route{margin-top:1.3rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.route .btn{padding:.75rem 1.1rem;font-size:.88rem}
+.btn-out{border-color:var(--line);color:var(--ink);background:var(--paper)}.btn-out:hover{border-color:var(--green);color:var(--green)}
+
+/* поступление */
+.adm{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(2rem,4vw,4rem);align-items:start}
+.groups{display:grid;gap:.6rem}
+details.g{background:var(--paper);border:1px solid var(--line);transition:border-color .2s}
+details.g[open]{border-color:var(--gold)}
+details.g summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 1.3rem;font-weight:600}
+details.g summary::-webkit-details-marker{display:none}
+details.g summary small{font-weight:500;color:var(--muted);font-size:.8rem;white-space:nowrap}
+details.g summary .plus{flex:none;width:22px;height:22px;position:relative}
+details.g summary .plus::before,details.g summary .plus::after{content:"";position:absolute;left:4px;right:4px;top:10px;height:1.5px;background:var(--green);transition:transform .3s var(--ease)}
+details.g summary .plus::after{transform:rotate(90deg)}
+details.g[open] summary .plus::after{transform:rotate(0)}
+details.g ul{list-style:none;padding:0 1.3rem 1.1rem;columns:2;column-gap:2rem}
+details.g li{break-inside:avoid;padding:.45rem 0;font-size:.92rem;color:var(--muted);border-top:1px dashed var(--line)}
+.rules{background:var(--green-d);color:var(--milk);padding:clamp(1.5rem,3vw,2.2rem)}
+.rules .mono{color:var(--gold-l)}
+.rules h3{font-size:1.5rem;margin:.6rem 0 1.2rem}
+.rules ol{list-style:none;counter-reset:r}
+.rules ol li{counter-increment:r;display:grid;grid-template-columns:28px minmax(0,1fr);gap:.6rem;padding:.7rem 0;border-top:1px solid rgba(243,239,230,.15);font-size:.93rem;color:rgba(243,239,230,.85)}
+.rules ol li::before{content:counter(r,decimal-leading-zero);color:var(--gold-l);font-weight:600;font-size:.8rem;padding-top:.15rem}
+.sched{margin-top:1.3rem;width:100%;border-collapse:collapse;font-size:.86rem}
+.sched td{padding:.5rem 0;border-top:1px solid rgba(243,239,230,.15);vertical-align:top}
+.sched td:last-child{text-align:right;color:var(--gold-l);white-space:nowrap;padding-left:1rem}
+.rules .fine{margin-top:1rem;font-size:.75rem;color:rgba(243,239,230,.6)}
+
+/* новости */
+.news{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.5rem}
+.news-side{display:grid;gap:1.5rem}
+.card{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;text-decoration:none;transition:transform .4s var(--ease),box-shadow .4s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -30px rgba(7,53,35,.45)}
+.card .pic{overflow:hidden;aspect-ratio:16/9}
+.card.big .pic{aspect-ratio:4/3}
+.card .pic img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.card:hover .pic img{transform:scale(1.05)}
+.card .body{padding:1.3rem 1.4rem 1.5rem}
+.card time,.card .src{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.card h3{font-size:1.3rem;margin:.5rem 0 .5rem}
+.card.big h3{font-size:clamp(1.4rem,1.1rem + 1vw,1.9rem)}
+.card p{font-size:.92rem;color:var(--muted)}
+.news-side .card{flex-direction:row}
+.news-side .card .pic{flex:0 0 42%;aspect-ratio:auto}
+
+/* галерея */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,18vw,230px);gap:.6rem}
+.gal figure{overflow:hidden;position:relative;cursor:zoom-in;background:#ddd}
+.gal figure:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gal figure:nth-child(4),.gal figure:nth-child(5){grid-row:span 2}
+.gal figure:nth-child(6){grid-column:span 2}
+.gal{grid-auto-flow:dense}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem .9rem .7rem;color:#fff;font-size:.8rem;background:linear-gradient(transparent,rgba(0,0,0,.6));opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s}
+.gal figure:hover figcaption{opacity:1;transform:none}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(7,25,18,.92);display:none;place-items:center;padding:2rem}
+.lb.open{display:grid}
+.lb img{max-height:84vh;width:auto;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb p{color:#eee;text-align:center;margin:1rem auto 0;font-size:.9rem}
+.lb button{position:absolute;top:1rem;right:1rem;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;width:46px;height:46px;border-radius:50%;font-size:1.3rem;cursor:pointer}
+
+/* контакты */
+.contacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.contacts div{padding:1.5rem 1.2rem 1.5rem 0}
+.contacts div+div{padding-left:1.2rem;border-left:1px solid var(--line)}
+.contacts .mono{color:var(--gold);margin-bottom:.7rem}
+.contacts a{text-decoration:none;display:block}
+.contacts a:hover{color:var(--green-l)}
+
+footer{background:var(--green-d);color:rgba(243,239,230,.75);font-size:.88rem;padding-block:3rem 2rem}
+footer .top{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(243,239,230,.15)}
+footer b{color:var(--milk);font:600 1.15rem var(--serif);display:block;margin-bottom:.6rem}
+footer .mono{color:var(--gold-l);margin-bottom:.8rem}
+footer ul{list-style:none;display:grid;gap:.45rem}
+footer a{text-decoration:none}footer a:hover{color:var(--gold-l)}
+footer .bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.5rem;font-size:.78rem}
+
+/* появление */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.to-top{position:fixed;right:1rem;bottom:1rem;z-index:40;width:46px;height:46px;border-radius:50%;border:0;background:var(--green);color:var(--milk);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* видео на первом экране */
+.frame .pic{position:relative}
+.frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s}
+.frame video.on{opacity:1}
+
+/* кнопки в шапке */
+.hd-tools{display:flex;gap:.4rem;align-items:center}
+.icon-btn{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:none;display:grid;place-items:center;cursor:pointer;color:var(--ink);transition:background .2s,border-color .2s}
+.icon-btn:hover{background:#fff;border-color:var(--gold)}
+.tb-acc{white-space:nowrap;background:none;border:1px solid rgba(233,227,212,.25);color:inherit;border-radius:6px;padding:.28rem .6rem;font:500 .74rem var(--sans);cursor:pointer;display:flex;gap:.4rem;align-items:center}
+.tb-acc:hover{border-color:var(--gold-l)}
+.tb-right{display:flex;gap:.6rem;align-items:center}
+.acc-panel{position:absolute;right:clamp(1rem,4vw,2rem);top:44px;z-index:80;background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 20px 40px -20px rgba(0,0,0,.4);padding:1.1rem;width:min(320px,calc(100vw - 2rem));display:none}
+.acc-panel.open{display:block}
+.acc-panel .mono{color:var(--muted);margin:.2rem 0 .5rem}
+.acc-row{display:flex;gap:.4rem;margin-bottom:.9rem;flex-wrap:wrap}
+.acc-row button{flex:1;min-width:64px;border:1px solid var(--line);background:#fff;color:#000;padding:.55rem .4rem;cursor:pointer;font:600 .85rem var(--sans);border-radius:6px}
+.acc-row button[aria-pressed="true"]{outline:3px solid var(--gold);outline-offset:-3px}
+.acc-row .dk{background:#000;color:#ff0}
+.topbar .wrap{position:relative}
+
+/* режимы для слабовидящих */
+html.fs1{font-size:118%}html.fs2{font-size:136%}
+html.hc{--paper:#fff;--paper-2:#fff;--ink:#000;--muted:#000;--green:#000;--green-d:#000;--green-l:#000;--gold:#000;--gold-l:#fff;--milk:#fff;--line:#000}
+html.dk{--paper:#000;--paper-2:#000;--ink:#ff0;--muted:#ff0;--green:#000;--green-d:#000;--green-l:#000;--gold:#ff0;--gold-l:#ff0;--milk:#ff0;--line:#ff0}
+html.hc .hero::before,html.dk .hero::before{display:none}
+html.hc img,html.hc video{filter:grayscale(1)}
+html.hc .rector,html.hc .rules,html.hc footer,html.hc .topbar{border:2px solid #000}
+html.dk header.nav,html.hc header.nav{background:var(--paper)}
+html.dk .card,html.dk .fac article,html.dk details.g,html.dk .places button:hover,html.dk .places button.on{background:#000}
+html.dk .btn-gold{color:#000}html.hc .btn-gold{color:#fff}
+html.hc a:not(.btn):not(.card),html.dk a:not(.btn):not(.card){text-decoration:underline}
+
+/* поиск */
+.search{position:fixed;inset:0;z-index:120;background:rgba(7,25,18,.6);backdrop-filter:blur(4px);display:none;padding:12vh clamp(1rem,4vw,2rem) 2rem}
+.search.open{display:block}
+.search-box{max-width:720px;margin:0 auto;background:var(--paper);border:1px solid var(--line);box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.search-box label{display:flex;align-items:center;gap:.8rem;padding:1rem 1.2rem;border-bottom:1px solid var(--line)}
+.search-box input{flex:1;border:0;background:none;font:500 1.15rem var(--sans);color:var(--ink);outline:none;min-width:0}
+.search-res{list-style:none;max-height:56vh;overflow:auto}
+.search-res a{display:block;padding:.9rem 1.2rem;border-bottom:1px solid var(--line);text-decoration:none}
+.search-res a:hover,.search-res a:focus{background:#fff;outline:none}
+.search-res small{display:block;color:var(--gold);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.search-res mark{background:var(--gold-l);color:var(--ink)}
+.search-res .none{padding:1.2rem;color:var(--muted)}
+.flash{animation:flash 2s var(--ease)}
+@keyframes flash{0%,40%{box-shadow:0 0 0 4px var(--gold)}100%{box-shadow:0 0 0 0 transparent}}
+
+/* карта: зум и 3D */
+.map-view{position:absolute;inset:0;transform-origin:0 0;--z:1}
+.map{overflow:hidden;touch-action:none}
+.map.tilt{overflow:visible}
+.map .pin{transform:translate(-50%,-50%) scale(calc(1/var(--z)))}
+.map .pin:hover,.map .pin.on{transform:translate(-50%,-50%) scale(calc(1.18/var(--z)))}
+.zoom{position:absolute;left:12px;top:12px;display:flex;flex-direction:column;gap:4px;z-index:3}
+.zoom button{width:36px;height:36px;border:0;background:rgba(246,243,236,.94);font:600 1.1rem var(--sans);cursor:pointer;color:var(--green)}
+.zoom button:hover{background:#fff}
+.map.grab{cursor:grab}.map.grabbing{cursor:grabbing}
+#gl{position:absolute;inset:0;display:none;background:radial-gradient(ellipse at 50% 30%,#1d5c43,#06261a 70%);overflow:hidden;touch-action:none;cursor:grab}
+#gl.on{display:block}
+#gl canvas{display:block;width:100%;height:100%}
+#gl .p3{position:absolute;left:0;top:0;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;border:0;background:var(--gold);color:var(--green-d);font:700 .78rem var(--sans);cursor:pointer;box-shadow:0 0 0 3px rgba(246,243,236,.85),0 6px 14px rgba(0,0,0,.45);transition:background .2s}
+#gl .p3.on{background:#fff}
+#gl .hint{position:absolute;left:12px;bottom:12px;background:rgba(246,243,236,.92);padding:.35rem .6rem;font-size:.72rem;color:var(--ink);pointer-events:none}
+.map-box{position:relative}
+
+/* факультет — страница */
+.fac article{cursor:pointer}
+.fac .more{display:inline-flex;gap:.5rem;align-items:center;margin-top:1.2rem;font-weight:600;font-size:.9rem;color:var(--green);background:none;border:0;padding:0;cursor:pointer}
+.fac .more svg{transition:transform .25s var(--ease)}
+.fac article:hover .more svg{transform:translateX(4px)}
+.fp{position:fixed;inset:0;z-index:110;background:var(--paper);overflow:auto;display:none}
+.fp.open{display:block;animation:fpIn .5s var(--ease)}
+@keyframes fpIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.fp-top{position:sticky;top:0;background:var(--green-d);color:var(--milk);z-index:2}
+.fp-top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:1rem}
+.fp-top button{background:none;border:1px solid rgba(243,239,230,.35);color:inherit;border-radius:6px;padding:.5rem .9rem;cursor:pointer;font:600 .85rem var(--sans)}
+.fp-hero{background:var(--green);color:var(--milk);padding-block:clamp(2.5rem,6vw,5rem);position:relative;overflow:hidden}
+.fp-hero .mono{color:var(--gold-l)}
+.fp-hero h2{font-size:clamp(2rem,1.2rem + 3vw,3.6rem);margin:.8rem 0 1rem;max-width:18ch}
+.fp-hero p{color:rgba(243,239,230,.82)}
+.fp-hero svg.big{position:absolute;right:4%;top:50%;transform:translateY(-50%);width:clamp(120px,22vw,260px);height:auto;color:var(--gold-l);opacity:.35}
+.fp-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,4vw,4rem);padding-block:clamp(2.5rem,5vw,4.5rem)}
+.fp-body h3{font-size:1.5rem;margin-bottom:1rem}
+.fp-body ul{list-style:none;border-top:1px solid var(--line)}
+.fp-body li{padding:.8rem 0;border-bottom:1px solid var(--line);display:flex;gap:.7rem}
+.fp-body li::before{content:"";flex:none;width:6px;height:6px;margin-top:.6rem;background:var(--gold);transform:rotate(45deg)}
+.fp-body .grp{font-size:.75rem;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin:1.4rem 0 .4rem}
+.fp-staff{border:1px dashed var(--line);padding:1.4rem;color:var(--muted);margin-top:2rem}
+.fp-nav{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding-block:1.5rem 3rem;flex-wrap:wrap}
+
+/* афиша */
+.af-filter{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.af-filter button{border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:.5rem 1rem;font:600 .85rem var(--sans);cursor:pointer;color:var(--ink)}
+.af-filter button[aria-pressed="true"]{background:var(--green);color:var(--milk);border-color:var(--green)}
+.af-list{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.af-item{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:1.5rem;align-items:center;background:var(--paper);padding:1.3rem 1.5rem}
+.af-date b{display:block;font:600 2.2rem/1 var(--serif);color:var(--green)}
+.af-date span{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.af-empty{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.5rem;align-items:center;background:var(--paper);padding:clamp(1.5rem,3vw,2.4rem)}
+.af-empty .stage{width:120px;height:90px;position:relative}
+.af-empty h3{font-size:1.4rem;margin-bottom:.4rem}
+.af-empty p{color:var(--muted)}
+.curtain{animation:curtain 5s var(--ease) infinite alternate}
+@keyframes curtain{0%,30%{transform:scaleX(1)}100%{transform:scaleX(.55)}}
+
+/* документы */
+.docs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.doc{background:var(--paper);padding:1.4rem 1.5rem;display:flex;flex-direction:column;gap:.8rem;text-decoration:none;min-height:150px;transition:background .25s}
+a.doc:hover{background:#fff}
+.doc svg{color:var(--green)}
+.doc b{font-weight:600;line-height:1.35}
+.doc .st{margin-top:auto;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.doc .st.ok{color:var(--green-l)}
+
+@media (max-width:900px){
+  .fp-body{grid-template-columns:minmax(0,1fr)}
+  .docs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .af-item{grid-template-columns:80px minmax(0,1fr)}
+  .af-item .btn{grid-column:1/-1;justify-self:start}
+}
+@media (max-width:560px){
+  .map .pin{width:26px;height:26px;font-size:.72rem}
+  .docs{grid-template-columns:minmax(0,1fr)}
+  .af-empty{grid-template-columns:minmax(0,1fr)}
+  .tb-acc span{display:none}
+  .fp-hero svg.big{display:none}
+}
+
+/* ===== 3D-район ===== */
+.c3d{position:relative;background:radial-gradient(120% 90% at 50% 40%,#0f4a34 0%,#082d20 55%,#041a12 100%);color:var(--milk);padding-top:var(--sec);overflow:hidden}
+.c3d::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23D9BE7E' stroke-width='1'%3E%3Cpath d='M60 8 L76 44 L112 60 L76 76 L60 112 L44 76 L8 60 L44 44 Z'/%3E%3C/g%3E%3C/svg%3E") 0 0/120px;opacity:.04;pointer-events:none}
+.c3d-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:end;margin-bottom:clamp(1.5rem,3vw,2.5rem);position:relative}
+.c3d-head .mono{color:var(--gold-l);display:flex;align-items:center;gap:.8rem;margin-bottom:1rem}
+.c3d-head .mono::before{content:"";width:28px;height:1px;background:var(--gold-l)}
+.c3d-head p{color:rgba(243,239,230,.75)}
+.c3d-wrap{position:relative}
+.c3d-stage{position:relative;height:clamp(540px,84vh,880px);touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.c3d-stage:active{cursor:grabbing}
+.c3d-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.c3d-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s;-webkit-mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 55%,transparent 100%)}
+.c3d-stage.nogl .c3d-fallback{opacity:.9}
+.c3d-load{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:1rem;color:var(--gold-l);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;transition:opacity .8s;pointer-events:none}
+.c3d-load span{width:56px;height:56px;border:1.5px solid rgba(217,190,126,.3);border-top-color:var(--gold-l);border-radius:50%;animation:spin 1s linear infinite}
+.c3d-load.done{opacity:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+#lbls{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.lb3{position:absolute;left:0;top:0;pointer-events:auto;display:flex;flex-direction:column;align-items:center;transform-origin:50% 100%;will-change:transform}
+.lb3 .tag{display:flex;align-items:center;gap:.5rem;background:rgba(6,30,21,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(217,190,126,.45);color:var(--milk);padding:.38rem .7rem .38rem .38rem;border-radius:99px;font:600 .78rem/1 var(--sans);white-space:nowrap;cursor:pointer;transition:background .25s,border-color .25s,transform .3s var(--ease)}
+.lb3 .tag i{font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--green-d);display:grid;place-items:center;font-size:.7rem}
+.lb3 .stem{width:1.5px;height:34px;background:linear-gradient(var(--gold-l),rgba(217,190,126,0))}
+.lb3 .dot{width:9px;height:9px;border-radius:50%;background:var(--gold-l);box-shadow:0 0 0 4px rgba(217,190,126,.25)}
+.lb3.road .tag{background:rgba(243,239,230,.92);color:var(--green-d);border-color:transparent;font-weight:700;letter-spacing:.04em}
+.lb3.road .stem,.lb3.road .dot{display:none}
+.lb3.small .tag{padding:.3rem;font-size:0}
+.lb3.small .tag i{font-size:.7rem}
+.lb3:hover .tag{border-color:var(--gold-l)}
+.lb3.on .tag{background:var(--gold);color:var(--green-d);border-color:var(--gold);font-size:.82rem;padding:.42rem .8rem .42rem .42rem;transform:translateY(-4px)}
+.lb3.on .tag i{background:var(--green-d);color:var(--gold-l)}
+.lb3.hide{opacity:0;pointer-events:none}
+.c3d-tools{position:absolute;right:clamp(1rem,3vw,2rem);top:1rem;display:flex;gap:.4rem;flex-wrap:wrap;justify-content:flex-end}
+.ct{background:rgba(6,30,21,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:var(--milk);border:1px solid rgba(217,190,126,.35);border-radius:8px;padding:.55rem .85rem;font:600 .78rem var(--sans);cursor:pointer;transition:border-color .2s,background .2s}
+.ct:hover{border-color:var(--gold-l)}
+.ct[aria-pressed="true"]{background:var(--gold);color:var(--green-d);border-color:var(--gold)}
+.c3d-compass{position:absolute;right:clamp(1rem,3vw,2rem);top:4.2rem;width:52px;height:52px;border-radius:50%;border:1px solid rgba(217,190,126,.45);background:rgba(6,30,21,.6);display:grid;place-items:center}
+.c3d-compass i{font:700 .75rem var(--sans);font-style:normal;color:var(--gold-l);display:block;position:relative;padding-top:2px}
+.c3d-compass i::before{content:"";position:absolute;left:50%;top:-14px;border:5px solid transparent;border-bottom:9px solid var(--gold-l);transform:translateX(-50%)}
+.c3d-panel{position:absolute;left:clamp(1rem,3vw,2rem);top:1rem;bottom:1rem;width:min(360px,34vw);background:rgba(6,30,21,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(217,190,126,.28);display:flex;flex-direction:column;cursor:default;touch-action:auto}
+.c3d-tabs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid rgba(217,190,126,.25)}
+.c3d-tabs button{background:none;border:0;color:rgba(243,239,230,.6);font:600 .8rem var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:.95rem;cursor:pointer;border-bottom:2px solid transparent}
+.c3d-tabs button[aria-selected="true"]{color:var(--gold-l);border-bottom-color:var(--gold-l)}
+.c3d-card{padding:1.2rem 1.3rem;border-bottom:1px solid rgba(217,190,126,.2)}
+.c3d-card .mono{color:var(--gold-l)}
+.c3d-card h3{font-size:1.45rem;margin:.45rem 0 .5rem;line-height:1.15}
+.c3d-card p{font-size:.9rem;color:rgba(243,239,230,.8)}
+.c3d-card .dist{display:flex;gap:1rem;margin-top:.8rem;font-size:.8rem;color:var(--gold-l)}
+.c3d-card .chk{display:inline-block;margin-top:.6rem;font-size:.72rem;color:rgba(243,239,230,.55);border:1px dashed rgba(243,239,230,.3);padding:.2rem .5rem}
+.c3d-list{list-style:none;overflow:auto;flex:1;scrollbar-width:thin}
+.c3d-list button{all:unset;box-sizing:border-box;display:flex;gap:.8rem;align-items:center;width:100%;padding:.75rem 1.3rem;cursor:pointer;font-size:.9rem;color:rgba(243,239,230,.85);border-bottom:1px solid rgba(217,190,126,.1)}
+.c3d-list button:hover{background:rgba(217,190,126,.08)}
+.c3d-list button.on{background:rgba(217,190,126,.16);color:#fff}
+.c3d-list button:focus-visible{outline:2px solid var(--gold-l);outline-offset:-2px}
+.c3d-list i{font-style:normal;flex:none;width:24px;height:24px;border-radius:50%;background:rgba(217,190,126,.18);color:var(--gold-l);display:grid;place-items:center;font-size:.72rem;font-weight:700}
+.c3d-list button.on i{background:var(--gold);color:var(--green-d)}
+.c3d-list small{margin-left:auto;color:rgba(243,239,230,.45);font-size:.75rem;white-space:nowrap}
+.c3d-hint{max-width:46%;text-align:right;position:absolute;right:clamp(1rem,3vw,2rem);bottom:1rem;font-size:.75rem;color:rgba(243,239,230,.65);background:rgba(6,30,21,.6);padding:.4rem .7rem;pointer-events:none}
+.c3d-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-block:1.5rem var(--sec);position:relative}
+.c3d-foot p{font-size:.8rem;color:rgba(243,239,230,.55)}
+.c3d .route{margin:0}
+/* приём: экзамены и документы */
+.adm2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(1.5rem,3vw,2.5rem);margin-top:clamp(2rem,4vw,3rem)}
+.exams,.doclist{background:var(--paper);border:1px solid var(--line);padding:clamp(1.3rem,3vw,2rem)}
+.exams h3,.doclist h3{font-size:1.5rem;margin-bottom:.4rem}
+.sub{font-size:.85rem;color:var(--muted)}
+.ex{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;padding:1rem 0;border-top:1px solid var(--line)}
+.ex:first-child{margin-top:1rem}
+.ex b{font-size:.92rem;line-height:1.45;display:block}
+.ex ul{list-style:none;font-size:.88rem;color:var(--muted)}
+.ex li{padding-left:1rem;position:relative;margin-bottom:.25rem}
+.ex li::before{content:"";position:absolute;left:0;top:.6rem;width:5px;height:5px;background:var(--gold);transform:rotate(45deg)}
+.doclist ol{counter-reset:d;list-style:none;margin:1rem 0}
+.doclist li{counter-increment:d;display:grid;grid-template-columns:28px minmax(0,1fr);gap:.5rem;padding:.55rem 0;border-top:1px solid var(--line);font-size:.9rem}
+.doclist li::before{content:counter(d);color:var(--gold);font-weight:700}
+.badge{display:inline-block;font:700 .65rem var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:.2rem .5rem;border-radius:4px;margin-right:.6rem;vertical-align:middle}
+.badge.b{background:var(--green);color:var(--milk)}.badge.p{background:var(--paper-2);color:var(--muted);border:1px solid var(--line)}
+@media (max-width:900px){
+  .c3d-head,.adm2{grid-template-columns:minmax(0,1fr)}
+  .c3d-stage{height:68vh;min-height:440px}
+  .c3d-panel{position:relative;left:auto;top:auto;bottom:auto;width:auto;margin:1rem clamp(1rem,4vw,2rem) 0;max-height:none}
+  .c3d-list{max-height:300px}
+  .c3d-hint{display:none}
+  .ex{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:560px){.lb3:not(.on):not(.road) .tag{font-size:0;padding:.3rem;gap:0}.lb3:not(.on) .tag i{font-size:.7rem}.lb3.road .tag{font-size:.66rem;padding:.3rem .55rem}}
+.c3d-tools,.c3d-compass{z-index:3}
+@media (max-width:560px){.c3d-compass{top:auto;bottom:1rem;right:1rem;width:44px;height:44px}.ct{padding:.45rem .6rem;font-size:.72rem}.lb3 .tag{font-size:.7rem}.lb3 .stem{height:22px}}
+
+/* первый экран: настоящий холл института */
+.hero{background:#062d1f}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%;z-index:-3;transform:scale(1.06);transition:opacity 1s}
+video.hero-bg{opacity:0}video.hero-bg.on{opacity:1}
+.hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(6,40,28,.96) 0%,rgba(6,40,28,.88) 34%,rgba(6,40,28,.45) 62%,rgba(6,40,28,.15) 100%),linear-gradient(0deg,rgba(6,40,28,.85),transparent 40%)}
+.hero::before{z-index:-1}
+.hero-main{min-height:min(72vh,700px)}
+.hero-cap{align-self:end;justify-self:end;display:flex;flex-direction:column;align-items:flex-end;gap:.3rem;font-size:.75rem;color:rgba(243,239,230,.75);background:rgba(6,30,21,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:.6rem .9rem;border-left:2px solid var(--gold-l)}
+.hero-cap .mono{color:var(--gold-l)}
+@media (max-width:900px){.hero-shade{background:linear-gradient(180deg,rgba(6,40,28,.35) 0%,rgba(6,40,28,.72) 45%,rgba(6,40,28,.95) 100%)}.hero-bg{object-position:72% 30%}.hero-main{min-height:0}.hero-cap{justify-self:start;align-items:flex-start}}
+
+/* новости строкой */
+.news-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:1.5rem}
+.nr{text-decoration:none;color:inherit;transition:background .25s;background:var(--paper);padding:1.3rem 1.4rem;display:flex;flex-direction:column;gap:.45rem}
+a.nr:hover{background:#fff}
+.nr time{font-size:.75rem;letter-spacing:.12em;color:var(--gold);font-weight:600}
+.nr h3{font-size:1.12rem;line-height:1.3}
+.nr p{font-size:.88rem;color:var(--muted)}
+.nr .src{margin-top:auto;font-size:.72rem;color:var(--muted)}
+@media (max-width:900px){.news-row{grid-template-columns:minmax(0,1fr)}}
+
+/* страница новости */
+.np-body{max-width:820px;margin:0 auto;padding:clamp(2rem,5vw,4rem) clamp(1rem,4vw,2rem)}
+.np-body time{font-size:.8rem;letter-spacing:.14em;color:var(--gold);font-weight:600;text-transform:uppercase}
+.np-body h2{font-size:clamp(1.8rem,1.2rem + 2.4vw,3rem);margin:.6rem 0 1.4rem}
+.np-body img{width:100%;max-height:520px;object-fit:cover;margin-bottom:1.6rem}
+.np-body p{color:var(--muted);font-size:1.05rem;margin-bottom:1rem}
+.np-src{display:inline-flex;gap:.4rem;margin-top:.6rem;font-weight:600;color:var(--green)}
+
+/* официальная эмблема и год */
+.brand-emb{width:50px;height:50px;flex:none;display:block}
+.brand-emb svg,.emb-fallback svg{width:100%;height:100%;display:block}
+.yearbar{background:linear-gradient(90deg,#f7f1df,#fbf8f0 40%,#f7f1df);border-bottom:1px solid rgba(176,141,69,.35)}
+.yearbar .wrap{display:flex;align-items:center;justify-content:center;gap:.9rem;min-height:52px;padding-block:.35rem;text-align:left}
+.yearbar img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none}
+.yearbar b{display:block;font:600 .66rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.yearbar i{font:600 .95rem/1.3 var(--serif);font-style:normal;color:var(--green-d)}
+.hero-side{display:flex;flex-direction:column;align-items:flex-end;gap:1rem;align-self:stretch;justify-content:center}
+.emb3d{position:relative;width:min(440px,100%);aspect-ratio:1}
+.emb3d::before{content:"";position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle,rgba(240,210,130,.38),rgba(240,210,130,0) 68%);animation:embGlow 4s ease-in-out infinite alternate}
+@keyframes embGlow{from{opacity:.55;transform:scale(.94)}to{opacity:1;transform:scale(1.04)}}
+.emb3d canvas{position:absolute;inset:0;width:100%!important;height:100%!important;opacity:0;transition:opacity 1s}
+.emb3d.on canvas{opacity:1}
+.emb-fallback{position:absolute;inset:12%;transition:opacity .8s;filter:drop-shadow(0 20px 40px rgba(0,0,0,.45))}
+.emb3d.on .emb-fallback{opacity:0}
+@media (max-width:900px){.hero-side{align-items:center;order:-1}.hero-side .hero-cap{display:none}.emb3d{width:min(220px,56vw)}.yearbar i{font-size:.82rem}}
+.draftbar{background:#7a1f1f;color:#fff;text-align:center;font:600 .78rem/1.3 var(--sans);padding:.45rem 1rem;letter-spacing:.02em}
+/* абитуриент */
+.abit{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(1.5rem,3vw,2.5rem)}
+.quiz,.tl,.faq{background:var(--paper);border:1px solid var(--line);padding:clamp(1.3rem,3vw,2.2rem)}
+.alt .quiz,.quiz{background:#fff}
+.qz-top{display:flex;align-items:center;gap:1rem;margin-bottom:1.2rem}
+.qz-top .mono{color:var(--gold);white-space:nowrap}
+.qz-bar{flex:1;height:3px;background:var(--line)}.qz-bar i{display:block;height:100%;background:var(--gold);transition:width .5s var(--ease)}
+.quiz h3{font-size:clamp(1.4rem,1.1rem + 1vw,1.9rem);margin-bottom:1.2rem}
+.qz-ans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.qz-ans button{text-align:left;background:var(--paper);border:1px solid var(--line);padding:1rem 1.1rem;font:500 .95rem/1.4 var(--sans);color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s,transform .2s var(--ease)}
+.qz-ans button:hover{border-color:var(--gold);background:#fffdf7;transform:translateY(-2px)}
+.qz-link{background:none;border:0;color:var(--green);font:600 .9rem var(--sans);margin-top:1rem;cursor:pointer;padding:0}
+.qz-res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem;margin:1rem 0}
+.qz-res b{display:block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+.qz-res ul{list-style:none}.qz-res li{padding:.4rem 0;border-top:1px solid var(--line);font-size:.92rem}
+.qz-also{font-size:.92rem;margin-bottom:.6rem}
+.quiz .sub{margin-bottom:1rem}
+.tl .mono,.faq .mono{color:var(--gold)}
+.tl h3,.faq h3{font-size:1.5rem;margin:.4rem 0 1rem}
+.tl-list{list-style:none;position:relative;margin-bottom:1rem}
+.tl-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2rem 1rem;padding:.9rem 0 .9rem 1.4rem;border-top:1px solid var(--line);position:relative}
+.tl-list li::before{content:"";position:absolute;left:0;top:1.25rem;width:9px;height:9px;transform:rotate(45deg);border:1.5px solid var(--gold);background:var(--paper)}
+.tl-list li.done::before{background:var(--gold)}
+.tl-list li.now::before{background:var(--green);border-color:var(--green)}
+.tl-d{grid-column:1;font-size:.8rem;color:var(--muted)}
+.tl-list b{grid-column:1;font-weight:600}
+.tl-s{grid-column:2;grid-row:1/3;align-self:center;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .55rem;border-radius:4px;background:var(--paper-2);color:var(--muted)}
+.tl-list li.now .tl-s{background:var(--green);color:var(--milk)}
+.faq{margin-top:clamp(1.5rem,3vw,2.5rem)}
+.faq-a{padding:0 1.3rem 1.2rem;color:var(--muted);font-size:.95rem}
+@media (max-width:900px){.abit,.qz-res{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.qz-ans{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){
+  .hero .wrap,.about,.campus,.adm,.news,.s-head{grid-template-columns:minmax(0,1fr)}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(3){border-left:0;padding-left:0}
+  .stat:nth-child(n+3){border-top:1px solid rgba(243,239,230,.18);margin-top:1.2rem}
+  .rector{grid-template-columns:minmax(0,1fr)}
+  .fac{grid-template-columns:minmax(0,1fr)}
+  .contacts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .contacts div:nth-child(3){border-left:0;padding-left:0}
+  .contacts div:nth-child(n+3){border-top:1px solid var(--line)}
+  footer .top{grid-template-columns:minmax(0,1fr)}
+  .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gal figure:nth-child(4),.gal figure:nth-child(5){grid-row:span 1}
+}
+@media (max-width:560px){
+  .tb-contacts>:nth-child(n+2){display:none}
+  .brand b{font-size:.88rem}
+  .brand small{display:none}
+  details.g ul{columns:1}
+  .news-side .card{flex-direction:column}
+  .news-side .card .pic{aspect-ratio:16/9}
+  .contacts{grid-template-columns:minmax(0,1fr)}
+  .contacts div+div{border-left:0;padding-left:0;border-top:1px solid var(--line)}
+  .hero::before{background-size:90px}
+  .fac .ic{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="draftbar" role="note"><span data-i18n="draft">Talyp taslamasy — resmi saýt däl. Institutyň resmi saýty: tdmi.edu.tm</span></div>
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-contacts">
+      <a href="tel:+99312481130">+993 12 48-11-30</a>
+      <a href="mailto:tdmi@sanly.tm">tdmi@sanly.tm</a>
+      <span data-i18n="tb_addr">Aşgabat ş., 10 ýyl Abadançylyk köçesi, 114</span>
+    </div>
+    <div class="tb-right">
+    <button type="button" class="tb-acc" id="accBtn" aria-expanded="false" aria-controls="accPanel"><svg width="18" height="12" viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 8s4-7 11-7 11 7 11 7-4 7-11 7S1 8 1 8z"/><circle cx="12" cy="8" r="3"/></svg><span data-i18n="acc">Gowşak görýänler üçin</span></button>
+    <div class="lang" role="group" aria-label="Dil / Язык / Language">
+      <button type="button" data-lang="tk" aria-pressed="true">TM</button>
+      <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    </div>
+    <div class="acc-panel" id="accPanel" role="dialog" aria-label="Accessibility">
+      <div class="mono" data-i18n="acc_size">Harp ölçegi</div>
+      <div class="acc-row" data-acc="fs"><button type="button" data-v="0" style="font-size:.9rem">A</button><button type="button" data-v="1" style="font-size:1.1rem">A+</button><button type="button" data-v="2" style="font-size:1.3rem">A++</button></div>
+      <div class="mono" data-i18n="acc_col">Reňk</div>
+      <div class="acc-row" data-acc="col"><button type="button" data-v="" data-i18n="acc_norm">Adaty</button><button type="button" data-v="hc" data-i18n="acc_hc">Ak-gara</button><button type="button" data-v="dk" class="dk" data-i18n="acc_dk">Gara-sary</button></div>
+      <button type="button" class="btn btn-out" id="accReset" style="width:100%;justify-content:center;padding:.6rem" data-i18n="acc_reset">Öňki ýagdaýa</button>
+    </div>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="TDMI">
+      <span class="emb-svg brand-emb"></span>
+      <span><b data-i18n="name">Türkmen döwlet medeniýet instituty</b><small data-i18n="city">Aşgabat · Türkmenistan</small></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Menu">
+      <a href="#about" data-i18n="n_about">Institut</a>
+      <a href="#faculties" data-i18n="n_fac">Fakultetler</a>
+      <a href="#campus" data-i18n="n_campus">Territoriýa</a>
+      <a href="#admission" data-i18n="n_adm">Talyp bolmak</a>
+      <a href="#news" data-i18n="n_news">Habarlar</a>
+      <a href="#contacts" data-i18n="n_cont">Habarlaşmak</a>
+    </nav>
+    <div class="hd-tools">
+    <button class="icon-btn" id="searchBtn" type="button" aria-label="Gözleg" data-i18n-aria="s_btn"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg></button>
+    <button class="burger" id="burger" aria-label="Menýu" data-i18n-aria="x_menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="yearbar"><div class="wrap"><img src="img/yyl-2026.jpg" width="96" height="96" alt="2026"><span><b data-i18n="yb_k">2026 — ýylyň şygary</b><i>«Garaşsyz, baky Bitarap Türkmenistan — bedew batly at-myradyň mekany»</i></span></div></div>
+<main id="top">
+<section class="hero">
+  <img class="hero-bg" id="heroImg" src="img/holl-hero-1920.jpg" srcset="img/holl-hero-1100.jpg 1100w, img/holl-hero-1920.jpg 1920w" sizes="100vw" width="1920" height="1190" alt="Türkmen döwlet medeniýet institutynyň baş holly" data-i18n-alt="alt_holl" fetchpriority="high">
+  <video class="hero-bg" id="heroVid" muted playsinline loop preload="none" aria-hidden="true"></video>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-main">
+    <div class="hero-text">
+      <div class="mono" data-i18n="h_eyebrow">Aşgabat · 1992-nji ýyldan bäri</div>
+      <h1 data-i18n-html="h_title">Türkmen döwlet <em>medeniýet</em> instituty</h1>
+      <p class="lead" data-i18n="h_lead">Teatr, kino we telewideniýe, kitaphana işi, medeni miras we syýahatçylyk ugurlary boýunça ýokary derejeli hünärmenleri taýýarlaýan döwlet ýokary okuw mekdebi.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="#admission"><span data-i18n="b_adm">Kabul tertibi</span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></a>
+        <a class="btn btn-line" href="#campus" data-i18n="b_campus">Territoriýa kartasy</a>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="emb3d" id="emb3d"><span class="emb-svg emb-fallback"></span></div>
+      <div class="hero-cap rv"><span class="mono" data-i18n="h_cap2">Institutyň baş holly</span><span>37°53′47″ N · 58°22′05″ E</span></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats rv" style="margin-top:clamp(2rem,4vw,3rem);padding-bottom:clamp(2.5rem,5vw,4rem)">
+      <div class="stat"><b data-count="1992">1992</b><span data-i18n="st1">institut hökmünde döredildi</span></div>
+      <div class="stat"><b data-count="2011">2011</b><span data-i18n="st2">täze baş bina açyldy</span></div>
+      <div class="stat"><b data-count="4">4</b><span data-i18n="st3">fakultet</span></div>
+      <div class="stat"><b data-count="22">22</b><span data-i18n="st4">hünär boýunça bakalawriat</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="about">
+  <div class="wrap">
+    <div class="s-head rv">
+      <div><div class="mono" data-i18n="ab_k">Institut barada</div><h2 data-i18n="ab_t">Milli medeniýetiň hünärmenlerini taýýarlaýan mekdep</h2></div>
+      <p data-i18n="ab_p">Institut ýurdumyzyň teatrlary, kitaphanalary, muzeýleri, telewideniýesi we medeniýet öýleri üçin hünärmenleri taýýarlaýar.</p>
+    </div>
+    <div class="about">
+      <div class="about-text rv">
+        <p data-i18n="ab_1">Institutyň gözbaşy 1972-nji ýylda açylan Türkmen döwlet mugallymçylyk sungat institutyndan alyp gaýdýar. 1992-nji ýylda onuň binýadynda Aşgabat döwlet konserwatoriýasy we Türkmen döwlet medeniýet instituty döredildi.</p>
+        <p data-i18n="ab_2">2011-nji ýylyň 28-nji sentýabrynda institutyň täze binasy paýtagtymyzyň günortasyndaky «döredijilik şäherçesinde», 10 ýyl Abadançylyk we Atatürk köçeleriniň çatrygynda açyldy.</p>
+        <p data-i18n="ab_3">Institutyň kitaphanasynda 49 000-den gowrak kitap bar.</p>
+        <div class="about-photo"><img src="img/bina-bag.jpg" width="948" height="628" loading="lazy" alt="Institutyň binasy we bagy" data-i18n-alt="alt_bag"><span data-i18n="ab_cap">Baş bina we baş meýdança</span></div>
+      </div>
+      <ol class="timeline rv" id="timeline">
+        <span class="fill" aria-hidden="true"></span>
+        <li><b>1972</b><p data-i18n="t1">Türkmen döwlet mugallymçylyk sungat instituty açyldy — ýurtda sungat boýunça ýokary bilimiň esasy.</p></li>
+        <li><b>1992</b><p data-i18n="t2">Onuň binýadynda Türkmen döwlet medeniýet instituty döredildi.</p></li>
+        <li><b>1994</b><p data-i18n="t25">Fakultet «Medeni miras» adyny aldy.</p></li>
+        <li><b>2005</b><p data-i18n="t26">Medeni guramaçylyk işi kafedrasy döredildi.</p></li>
+        <li><b>2011</b><p data-i18n="t3">28-nji sentýabrda «döredijilik şäherçesinde» täze baş bina açyldy.</p></li>
+        <li><b>2019</b><p data-i18n="t4">«Syýahatçylyk» we «Myhmanhana işi» hünärleri institutyň garamagyna berildi.</p></li>
+        <li><b>2026</b><p data-i18n="t5">Institutda dört fakultet: teatr sungaty, medeni miras, kitaphanaçylyk we syýahatçylyk.</p></li>
+      </ol>
+    </div>
+
+    <div class="rector rv" id="rector" style="margin-top:clamp(3rem,6vw,5rem)">
+      <div class="r-photo" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><rect x="20" y="20" width="60" height="60" fill="none" stroke="#D9BE7E" stroke-width="1.2"/><rect x="20" y="20" width="60" height="60" fill="none" stroke="#D9BE7E" stroke-width="1.2" transform="rotate(45 50 50)"/><text x="50" y="58" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="24" fill="#F3EFE6">AA</text></svg>
+      </div>
+      <div style="position:relative;z-index:1">
+        <div class="mono" data-i18n="r_k">Institutyň rektory</div>
+        <h3 data-i18n="r_name">Amanmyrat Aýdogdyýew</h3>
+        <p data-i18n="r_p">2019-njy ýylyň 2-nji iýulyndan bäri institutyň rektory.</p>
+      </div>
+      <div class="r-contact">
+        <span class="mono" style="color:var(--gold-l)" data-i18n="r_c">Ýüz tutmak üçin</span>
+        <a href="tel:+99312481130">☎ +993 12 48-11-30</a>
+        <a href="tel:+99312481099">☎ +993 12 48-10-99</a>
+        <a href="mailto:tdmi@sanly.tm">✉ tdmi@sanly.tm</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="faculties">
+  <div class="wrap">
+    <div class="s-head rv">
+      <div><div class="mono" data-i18n="f_k">Fakultetler we kafedralar</div><h2 data-i18n="f_t">Dört fakultet — bir maksat</h2></div>
+      <p data-i18n="f_p">Her fakultet sahnadan arhiwe, ekrandan muzeýe çenli medeniýetiň öz ugruny öwredýär.</p>
+    </div>
+    <div class="fac" id="facList"></div>
+  </div>
+</section>
+
+<section class="c3d" id="campus">
+  <div class="wrap c3d-head rv">
+    <div><div class="mono" data-i18n="c_k">Institutyň territoriýasy</div><h2 data-i18n="c_t">Institut we onuň töweregi — 3D</h2></div>
+    <p data-i18n="c_p">Hakyky hemra suraty we binalaryň hakyky çyzgylary. Atatürk köçesi, 10 ýyl Abadançylyk şaýoly, «Berkarar», sport toplumlary — hemmesi öz ýerinde.</p>
+  </div>
+  <div class="c3d-wrap">
+  <div class="c3d-stage" id="stage">
+    <img class="c3d-fallback" src="img/rayon-2k.jpg" alt="" id="c3dFallback">
+    <div id="lbls" aria-hidden="true"></div>
+    <div class="c3d-load" id="c3dLoad"><span></span><b data-i18n="c_load">Ýüklenýär…</b></div>
+    <div class="c3d-tools">
+      <button type="button" class="ct" id="cReset" data-i18n="c_reset">Başlangyç görnüş</button>
+      <button type="button" class="ct" id="cTop" data-i18n="c_top">Ýokardan</button>
+      <button type="button" class="ct" id="cSpin" aria-pressed="true" data-i18n="c_spin">Aýlanmak</button>
+    </div>
+    <div class="c3d-compass" aria-hidden="true"><i id="cmp">N</i></div>
+    <div class="c3d-hint" data-i18n="c_hint3d">Süýşüriň — aýlanar, tigirjik ýa-da iki barmak — ýakynlaşar</div>
+  </div>
+    <aside class="c3d-panel" id="panel">
+      <div class="c3d-tabs" role="tablist">
+        <button type="button" role="tab" data-g="tdmi" aria-selected="true" data-i18n="c_tab1">Institut</button>
+        <button type="button" role="tab" data-g="near" aria-selected="false" data-i18n="c_tab2">Töweregi</button>
+      </div>
+      <div class="c3d-card" id="pCard"></div>
+      <ul class="c3d-list" id="pList"></ul>
+    </aside>
+  </div>
+  <div class="wrap c3d-foot">
+    <p data-i18n="c_note">Hemra suraty: Esri World Imagery. Binalaryň çyzgylary: OpenStreetMap. Beýiklikleri takmynan.</p>
+    <div class="route">
+      <a class="btn btn-gold" href="https://yandex.ru/maps/org/turkmenskiy_gosudarstvenny_institut_kultury/166335813416/" target="_blank" rel="noopener" data-i18n="c_route">Ýol görkeziji</a>
+      <a class="btn btn-line" href="https://www.openstreetmap.org/way/326736100" target="_blank" rel="noopener">OpenStreetMap ↗</a>
+      <a class="btn btn-line" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OSM</a>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="admission">
+  <div class="wrap">
+    <div class="s-head rv">
+      <div><div class="mono" data-i18n="a_k">Talyp bolmak isleýänler üçin</div><h2 data-i18n="a_t">2026/2027 okuw ýyly üçin kabul</h2></div>
+      <p data-i18n="a_p">Bakalawr maksatnamasy boýunça 22 taýýarlyk ugry: býujet we tölegli esasda. Ugry açyň — hünärleri görersiňiz.</p>
+    </div>
+    <div class="adm">
+      <div class="groups rv" id="groups"></div>
+      <aside class="rules rv">
+        <div class="mono" data-i18n="ru_k">2026/2027 okuw ýyly</div>
+        <h3 data-i18n="ru_t">Kabul şertleri</h3>
+        <ol>
+          <li data-i18n="ru_1">Ýaşy 35-den geçmedik Türkmenistanyň raýatlary.</li>
+          <li data-i18n="ru_2">Bilimi umumy orta bilimden pes bolmaly däl.</li>
+          <li data-i18n="ru_3">Kabul giriş synaglarynyň netijeleri boýunça bäsleşik esasynda geçirilýär.</li>
+          <li data-i18n="ru_4">Resminamalar 2026-njy ýylyň 13–26-njy iýuly aralygynda kabul edilýär.</li>
+          <li data-i18n="ru_5">Resminamalar Balkan, Daşoguz, Lebap, Mary welaýatlarynyň merkezlerinde we Aşgabatda (Aşgabat, Arkadag şäherleri we Ahal welaýaty üçin) kabul edilýär.</li>
+        </ol>
+        <div class="mono" style="margin-top:1.3rem" data-i18n="sc_k">Giriş synaglary institutda (Aşgabat)</div>
+        <table class="sched" aria-label="Synaglaryň tertibi" data-i18n-aria="sc_k">
+          <tr><td data-i18n="sc1">Mary we Daşoguz welaýatlary</td><td data-i18n="sd1">29–31 iýul</td></tr>
+          <tr><td data-i18n="sc2">Lebap we Balkan welaýatlary</td><td data-i18n="sd2">1–3 awgust</td></tr>
+          <tr><td data-i18n="sc3">Ahal welaýaty</td><td data-i18n="sd3">4–6 awgust</td></tr>
+          <tr><td data-i18n="sc4">Aşgabat we Arkadag şäherleri</td><td data-i18n="sd4">7–9 awgust</td></tr>
+        </table>
+        <p class="fine"><span data-i18n="ru_f">Kabul toparynyň telefony:</span> <a href="tel:+99312482860" style="color:var(--gold-l)">+993 12 48-28-60</a></p>
+      </aside>
+    </div>
+    <div class="adm2">
+      <div class="exams rv">
+        <h3 data-i18n="ex_t">Giriş synaglary</h3>
+        <p class="sub" data-i18n="ex_p">Synaglar orta mekdepleriň okuw maksatnamalary esasynda döwlet dilinde dilden geçirilýär.</p>
+        <div id="exList"></div>
+      </div>
+      <div class="doclist rv">
+        <h3 data-i18n="dl_t">Tabşyrylýan resminamalar</h3>
+        <ol id="dlList"></ol>
+        <p class="sub" data-i18n="dl_p">Bellenen wagtda sebäpsiz gelmedikler ýa-da bir synagdan geçmedikler indiki synaglara goýberilmeýär. Bäsleşiksiz we ileri tutulýan hukuk bilen kabul etmek «Bilim hakynda» Türkmenistanyň Kanunyna laýyklykda amala aşyrylýar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="abit">
+  <div class="wrap">
+    <div class="s-head rv">
+      <div><div class="mono" data-i18n="ab_k">Abituriýent üçin</div><h2 data-i18n="ab_t">Haýsy hünär saňa laýyk?</h2></div>
+      <p data-i18n="ab_p">Bäş soraga jogap ber — saňa ýakyn ugry, hünärleri we giriş synaglaryny görkezeris.</p>
+    </div>
+    <div class="abit">
+      <div class="quiz rv" id="quiz" aria-live="polite"></div>
+      <div class="tl rv">
+        <div class="mono" data-i18n="tl_k">Kabul senenamasy</div>
+        <h3 data-i18n="tl_t">Kabul nähili geçýär</h3>
+        <ol class="tl-list" id="tlList"></ol>
+        <p class="sub" data-i18n="tl_note">2027/2028 okuw ýyly üçin düzgünler yglan edilende senenamalar täzelener.</p>
+      </div>
+    </div>
+    <div class="faq rv">
+      <div class="mono" data-i18n="fq_k">Köp berilýän soraglar</div>
+      <h3 data-i18n="fq_t">Abituriýentleriň soraglary</h3>
+      <div class="groups" id="faqList"></div>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="docs">
+  <div class="wrap">
+    <div class="s-head rv">
+      <div><div class="mono" data-i18n="dc_k">Resminamalar</div><h2 data-i18n="dc_t">Resmi resminamalar</h2></div>
+      <p data-i18n="dc_p">Okuw, kabul we institutyň işi bilen bagly resminamalar.</p>
+    </div>
+    <div class="docs rv" id="docList"></div>
+  </div>
+</section>
+
+<section class="s" id="news">
+  <div class="wrap">
+    <div class="s-head rv">
+      <div><div class="mono" data-i18n="nw_k">Habarlar</div><h2 data-i18n="nw_t">Institutyň durmuşy</h2></div>
+      <p data-i18n="nw_p">Çäreler, konsertler, gezelençler we talyplaryň üstünlikleri.</p>
+    </div>
+    <div class="news">
+      <a class="card big rv" href="#habar-1">
+        <div class="pic"><img src="img/bina-bag.jpg" width="948" height="628" loading="lazy" alt="Institutyň baş binasy" data-i18n-alt="alt_fasad"></div>
+        <div class="body"><time datetime="2026-07" data-i18n="nw1_d">14 iýul 2025</time><h3 data-i18n="nw1_t">2025/2026 okuw ýyly üçin talyplyga kabul başlandy</h3><p data-i18n="nw1_p">Resminamalar 14–27-nji iýul aralygynda kabul edildi, giriş synaglary welaýatlar boýunça 30-njy iýuldan 10-njy awgusta çenli geçirildi.</p></div>
+      </a>
+      <div class="news-side">
+        <a class="card rv" href="#habar-2">
+          <div class="pic"><img src="img/kitaphana-2.jpg" width="948" height="632" loading="lazy" alt="Talyplar Döwlet kitaphanasynda" data-i18n-alt="alt_kit"></div>
+          <div class="body"><span class="src" data-i18n="nw2_d">Medeniýet ministrligi</span><h3 data-i18n="nw2_t">Talyplar Döwlet kitaphanasynda gezelençde boldular</h3></div>
+        </a>
+        <a class="card rv" href="#habar-3">
+          <div class="pic"><img src="img/konsert-kw.jpg" width="720" height="720" loading="lazy" alt="Baýramçylyk konserti" data-i18n-alt="alt_kon" style="object-position:50% 30%"></div>
+          <div class="body"><span class="src" data-i18n="nw3_d">Wideo · Miras</span><h3 data-i18n="nw3_t">Institutyň baýramçylyk konserti</h3></div>
+        </a>
+      </div>
+    </div>
+    <div class="news-row rv">
+      <a class="nr" href="#habar-4"><time datetime="2026-09-06">06.09.2026</time><h3 data-i18n="n4_t">Okuw ýylynyň ilkinji Geňeşi</h3><span class="src" data-i18n="n_src">tdmi.edu.tm</span></a>
+      <a class="nr" href="#habar-5"><time datetime="2026-09-18">18.09.2026</time><h3 data-i18n="n5_t">«Türkmenistanyň taryhy» onlaýn bäsleşigi</h3><p data-i18n="n5_p">Ýokary okuw mekdepleriniň ýaşlarynyň arasynda geçirildi.</p><span class="src" data-i18n="n_src">tdmi.edu.tm</span></a>
+      <a class="nr" href="#habar-6"><time datetime="2026-09-18">18.09.2026</time><h3 data-i18n="n6_t">Ylmy-amaly maslahat</h3><span class="src" data-i18n="n_src">tdmi.edu.tm</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="afisha">
+  <div class="wrap">
+    <div class="s-head rv">
+      <div><div class="mono" data-i18n="af_k">Afişa</div><h2 data-i18n="af_t">Talyp sahnasy</h2></div>
+      <p data-i18n="af_p">Institutyň talyplarynyň spektaklleri, konsertleri we sergileri.</p>
+    </div>
+    <div class="af-filter rv" id="afFilter"></div>
+    <div class="rv" id="afList"></div>
+  </div>
+</section>
+
+<section class="s" id="gallery" style="padding-top:clamp(3.5rem,6vw,6rem)">
+  <div class="wrap">
+    <div class="s-head rv">
+      <div><div class="mono" data-i18n="g_k">Surat galereýasy</div><h2 data-i18n="g_t">Bina, talyplar, çäreler</h2></div>
+    </div>
+    <div class="gal rv" id="gal">
+      <figure data-full="img/holl.jpg"><img src="img/holl-1000.jpg" width="1000" height="1333" loading="lazy" alt="" style="object-position:50% 30%"><figcaption data-i18n="g7">Baş holl</figcaption></figure>
+      <figure data-full="img/auditoriya.jpg"><img src="img/auditoriya-900.jpg" width="900" height="1200" loading="lazy" alt=""><figcaption data-i18n="g8">Okuw otagy</figcaption></figure>
+      <figure data-full="img/penjire.jpg"><img src="img/penjire-900.jpg" width="900" height="1200" loading="lazy" alt="" style="object-position:50% 55%"><figcaption data-i18n="g9">Institutyň penjiresinden görnüş</figcaption></figure>
+      <figure data-full="img/fasad-dik.jpg"><img src="img/fasad-dik.jpg" width="516" height="732" loading="lazy" alt=""><figcaption data-i18n="g4">Baş giriş</figcaption></figure>
+      <figure data-full="img/kitaphana-1.jpg"><img src="img/kitaphana-1.jpg" width="948" height="632" loading="lazy" alt=""><figcaption data-i18n="g2">Kitaphanada</figcaption></figure>
+      <figure data-full="img/konsert-kw.jpg"><img src="img/konsert-kw.jpg" width="720" height="720" loading="lazy" alt="" style="object-position:50% 28%"><figcaption data-i18n="g6">Baýramçylyk konserti</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="contacts">
+  <div class="wrap">
+    <div class="s-head rv">
+      <div><div class="mono" data-i18n="ct_k">Habarlaşmak</div><h2 data-i18n="ct_t">Biziň salgymyz</h2></div>
+      <p data-i18n="ct_p">Soraglaryňyz bar bolsa, jaň ediň ýa-da elektron poçta arkaly ýazyň.</p>
+    </div>
+    <div class="contacts rv">
+      <div><div class="mono" data-i18n="ct1">Salgy</div><span data-i18n="ct_addr">744000, Aşgabat ş., 10 ýyl Abadançylyk köçesi, 114</span></div>
+      <div><div class="mono" data-i18n="ct2">Telefon</div><a href="tel:+99312481130">+993 12 48-11-30</a><a href="tel:+99312481099">+993 12 48-10-99</a></div>
+      <div><div class="mono" data-i18n="ct3">E-poçta</div><a href="mailto:tdmi@sanly.tm">tdmi@sanly.tm</a></div>
+      <div><div class="mono" data-i18n="ct4">Kartada</div><a href="#campus" data-i18n="ct_map">Territoriýa kartasy →</a><a href="https://yandex.ru/maps/org/turkmenskiy_gosudarstvenny_institut_kultury/166335813416/" target="_blank" rel="noopener">Yandex Maps ↗</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div><b data-i18n="name">Türkmen döwlet medeniýet instituty</b><p data-i18n="ft_p">Medeniýet we sungat ulgamy üçin ýokary derejeli hünärmenleri taýýarlaýan döwlet ýokary okuw mekdebi.</p></div>
+      <div><div class="mono" data-i18n="ft_nav">Bölümler</div><ul><li><a href="#about" data-i18n="n_about">Institut</a></li><li><a href="#faculties" data-i18n="n_fac">Fakultetler</a></li><li><a href="#campus" data-i18n="n_campus">Territoriýa</a></li><li><a href="#admission" data-i18n="n_adm">Talyp bolmak</a></li><li><a href="#abit" data-i18n="ab_k">Abituriýent üçin</a></li><li><a href="#docs" data-i18n="dc_k">Resminamalar</a></li><li><a href="#afisha" data-i18n="af_k">Afişa</a></li></ul></div>
+      <div><div class="mono" data-i18n="ft_links">Peýdaly salgylar</div><ul>
+        <li><a href="https://medeniyet.gov.tm" target="_blank" rel="noopener" data-i18n="l1">Türkmenistanyň Medeniýet ministrligi</a></li>
+        <li><a href="https://education.gov.tm" target="_blank" rel="noopener" data-i18n="l2">Türkmenistanyň Bilim ministrligi</a></li>
+        <li><a href="https://tdmi.edu.tm" target="_blank" rel="noopener" data-i18n="l4">Institutyň häzirki saýty</a></li>
+        <li><a href="https://turkmenistan.gov.tm" target="_blank" rel="noopener" data-i18n="l3">Türkmenistan döwlet habarlar gullugy</a></li>
+      </ul></div>
+    </div>
+    <div class="bottom"><span>© 1992–2026 · <span data-i18n="name">Türkmen döwlet medeniýet instituty</span></span><span data-i18n="ft_draft">Saýtyň täze görnüşiniň taslamasy</span></div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Surat" data-i18n-aria="x_photo"><button type="button" id="lbClose" aria-label="Ýap" data-i18n-aria="x_close">×</button><div><img id="lbImg" alt=""><p id="lbCap"></p></div></div>
+<div class="fp" id="fp" role="dialog" aria-modal="true" aria-labelledby="fpTitle"></div>
+<div class="fp" id="np" role="dialog" aria-modal="true" aria-labelledby="npTitle"></div>
+<div class="search" id="search" role="dialog" aria-modal="true" aria-label="Search">
+  <div class="search-box">
+    <label><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="sInput" type="search" autocomplete="off" placeholder="Saýtdan gözlemek…" data-i18n-ph="s_ph"><button type="button" class="icon-btn" id="sClose" aria-label="×" style="width:36px;height:36px">×</button></label>
+    <ul class="search-res" id="sRes"></ul>
+  </div>
+</div>
+<button class="to-top" id="toTop" aria-label="Ýokary" data-i18n-aria="x_top">↑</button>
+
+<script>
+const T={
+tk:{name:"Türkmen döwlet medeniýet instituty",city:"Aşgabat · Türkmenistan",tb_addr:"Aşgabat ş., 10 ýyl Abadançylyk köçesi, 114",
+n_about:"Institut",n_fac:"Fakultetler",n_campus:"Territoriýa",n_adm:"Talyp bolmak",n_news:"Habarlar",n_cont:"Habarlaşmak",
+h_eyebrow:"Aşgabat · 1992-nji ýyldan bäri",h_title:"Türkmen döwlet <em>medeniýet</em> instituty",
+h_lead:"Teatr, kino we telewideniýe, kitaphana işi, medeni miras we syýahatçylyk ugurlary boýunça ýokary derejeli hünärmenleri taýýarlaýan döwlet ýokary okuw mekdebi.",
+b_adm:"Kabul tertibi",b_campus:"Territoriýa kartasy",h_cap:"Baş bina · «Döredijilik şäherçesi»",alt_fasad:"Türkmen döwlet medeniýet institutynyň baş binasy",
+st1:"institut hökmünde döredildi",st2:"täze baş bina açyldy",st3:"fakultet",st4:"hünär boýunça bakalawriat",
+ab_k:"Institut barada",ab_t:"Milli medeniýetiň hünärmenlerini taýýarlaýan mekdep",ab_p:"Institut ýurdumyzyň teatrlary, kitaphanalary, muzeýleri, telewideniýesi we medeniýet öýleri üçin hünärmenleri taýýarlaýar.",
+ab_1:"Institutyň gözbaşy 1972-nji ýylda açylan Türkmen döwlet mugallymçylyk sungat institutyndan alyp gaýdýar. 1992-nji ýylda onuň binýadynda Aşgabat döwlet konserwatoriýasy we Türkmen döwlet medeniýet instituty döredildi.",
+ab_2:"2011-nji ýylyň 28-nji sentýabrynda institutyň täze binasy paýtagtymyzyň günortasyndaky «döredijilik şäherçesinde», 10 ýyl Abadançylyk we Atatürk köçeleriniň çatrygynda açyldy.",
+ab_cap:"Baş bina we baş meýdança",alt_bag:"Institutyň binasy we bagy",
+t1:"Türkmen döwlet mugallymçylyk sungat instituty açyldy — ýurtda sungat boýunça ýokary bilimiň esasy.",t2:"Onuň binýadynda Türkmen döwlet medeniýet instituty döredildi.",t3:"28-nji sentýabrda «döredijilik şäherçesinde» täze baş bina açyldy.",t4:"«Syýahatçylyk» we «Myhmanhana işi» hünärleri institutyň garamagyna berildi.",t5:"Institutda dört fakultet: teatr sungaty, medeni miras, kitaphanaçylyk we syýahatçylyk.",
+r_k:"Institutyň rektory",r_name:"Amanmyrat Aýdogdyýew",r_p:"2019-njy ýylyň 2-nji iýulyndan bäri institutyň rektory.",r_c:"Ýüz tutmak üçin",
+f_k:"Fakultetler we kafedralar",f_t:"Dört fakultet — bir maksat",f_p:"Her fakultet sahnadan arhiwe, ekrandan muzeýe çenli medeniýetiň öz ugruny öwredýär.",f_common:"Umumy kafedralar:",
+c_k:"Institutyň territoriýasy",c_t:"Toplumy ýokardan görüň",c_p:"Hakyky hemra suraty. Belgä ýa-da sanawdaky ada basyň — bina saýlanar. «3D görnüş» toplumy egilip görkezýär.",c_3d:"3D görnüş",c_zones:"Binalary görkez",c_note:"Hemra suraty: Esri World Imagery. Binalaryň içki wezipeleri institut tarapyndan tassyklanandan soň takyklanar.",c_route:"Ýol görkeziji",alt_map:"Institutyň territoriýasynyň hemra suraty",
+a_k:"Talyp bolmak isleýänler üçin",a_t:"Hünärler we kabul tertibi",a_p:"Bakalawriat maksatnamalary ugurlar boýunça. Ugry açyň — oňa degişli hünärleri görersiňiz.",
+ru_k:"2025/2026 okuw ýyly",ru_t:"Kabul şertleri",ru_1:"Ýaşy 35-den geçmedik Türkmenistanyň raýatlary.",ru_2:"Bilimi umumy orta bilimden pes bolmaly däl.",ru_3:"Giriş synaglary döwlet dilinde, dilden geçirilýär; hünär boýunça döredijilik synagy bar.",ru_4:"Resminamalar 2025-nji ýylyň 14–27-nji iýuly aralygynda kabul edildi.",ru_5:"Býujet esasynda we tölegli esasda okamak mümkinçiligi bar.",
+sc1:"Lebap we Daşoguz welaýatlary",sd1:"30.07 – 01.08",sc2:"Mary we Balkan welaýatlary",sc3:"Ahal welaýaty",sc4:"Aşgabat we Arkadag şäherleri",ru_f:"Täze okuw ýyly üçin senenamalar resmi taýdan yglan edilenden soň täzelenýär.",
+nw_k:"Habarlar",nw_t:"Institutyň durmuşy",nw_p:"Çäreler, konsertler, gezelençler we talyplaryň üstünlikleri.",
+nw1_d:"14 iýul 2025",nw1_t:"2025/2026 okuw ýyly üçin talyplyga kabul başlandy",nw1_p:"Resminamalar 14–27-nji iýul aralygynda kabul edildi, giriş synaglary welaýatlar boýunça 30-njy iýuldan 10-njy awgusta çenli geçirildi.",
+nw2_d:"Medeniýet ministrligi",nw2_t:"Talyplar Döwlet kitaphanasynda gezelençde boldular",nw3_d:"Wideo · Miras",nw3_t:"Institutyň baýramçylyk konserti",alt_tal:"Institutyň talyplary",alt_kit:"Talyplar Döwlet kitaphanasynda",alt_kon:"Baýramçylyk konserti",
+g_k:"Surat galereýasy",g_t:"Bina, talyplar, çäreler",g1:"Baş bina",g2:"Kitaphanada",g3:"Talyplar Döwlet muzeýinde gezelençde",g4:"Baş giriş",g5:"Bina we bag",g6:"Baýramçylyk konserti",
+ct_k:"Habarlaşmak",ct_t:"Biziň salgymyz",ct_p:"Soraglaryňyz bar bolsa, jaň ediň ýa-da elektron poçta arkaly ýazyň.",ct1:"Salgy",ct2:"Telefon",ct3:"E-poçta",ct4:"Kartada",ct_addr:"Aşgabat ş., 10 ýyl Abadançylyk köçesi, 114",ct_map:"Territoriýa kartasy →",
+ft_p:"Medeniýet we sungat ulgamy üçin ýokary derejeli hünärmenleri taýýarlaýan döwlet ýokary okuw mekdebi.",ft_nav:"Bölümler",ft_links:"Peýdaly salgylar",l1:"Türkmenistanyň Medeniýet ministrligi",l2:"Türkmenistanyň Bilim ministrligi",l3:"«Türkmenistan» döwlet habarlar gullugy",ft_draft:"Saýtyň täze görnüşiniň taslamasy",
+dept:"kafedra"},
+ru:{name:"Туркменский государственный институт культуры",city:"Ашхабад · Туркменистан",tb_addr:"г. Ашхабад, ул. 10 йыл Абаданчылык, 114",
+n_about:"Институт",n_fac:"Факультеты",n_campus:"Территория",n_adm:"Поступающим",n_news:"Новости",n_cont:"Контакты",
+h_eyebrow:"Ашхабад · с 1992 года",h_title:"Туркменский государственный институт <em>культуры</em>",
+h_lead:"Государственный вуз, который готовит специалистов высшей квалификации в области театра, кино и телевидения, библиотечного дела, культурного наследия и туризма.",
+b_adm:"Порядок приёма",b_campus:"Карта территории",h_cap:"Главный корпус · «Творческий городок»",alt_fasad:"Главный корпус Туркменского государственного института культуры",
+st1:"год создания института",st2:"открыто новое здание",st3:"факультета",st4:"специальности бакалавриата",
+ab_k:"Об институте",ab_t:"Школа, которая готовит специалистов национальной культуры",ab_p:"Институт готовит кадры для театров, библиотек, музеев, телевидения и домов культуры страны.",
+ab_1:"Истоки института — в Туркменском государственном педагогическом институте искусств, открытом в 1972 году. В 1992 году на его базе были созданы Ашхабадская государственная консерватория и Туркменский государственный институт культуры.",
+ab_2:"28 сентября 2011 года новое здание института открылось в «творческом городке» на юге столицы, на пересечении улиц 10 йыл Абаданчылык и Ататюрка.",
+ab_cap:"Главный корпус и центральная площадь",alt_bag:"Здание института и сквер",
+t1:"Открыт Туркменский государственный педагогический институт искусств — основа высшего художественного образования в стране.",t2:"На его базе создан Туркменский государственный институт культуры.",t3:"28 сентября в «творческом городке» открыт новый главный корпус.",t4:"В ведение института переданы специальности «Туристический бизнес» и «Гостиничный бизнес».",t5:"В институте четыре факультета: театрального искусства, культурного наследия, библиотековедения и туризма.",
+r_k:"Ректор института",r_name:"Аманмырат Айдогдыев",r_p:"Ректор института со 2 июля 2019 года.",r_c:"Для обращений",
+f_k:"Факультеты и кафедры",f_t:"Четыре факультета — одна цель",f_p:"Каждый факультет ведёт своё направление культуры: от сцены до архива, от экрана до музея.",f_common:"Общеинститутские кафедры:",
+c_k:"Территория института",c_t:"Комплекс с высоты",c_p:"Настоящий спутниковый снимок. Нажмите на метку или название в списке — здание подсветится. «3D-вид» наклоняет карту.",c_3d:"3D-вид",c_zones:"Показать здания",c_note:"Спутниковый снимок: Esri World Imagery. Назначение помещений уточняется после согласования с институтом.",c_route:"Проложить маршрут",alt_map:"Спутниковый снимок территории института",
+a_k:"Поступающим",a_t:"Специальности и порядок приёма",a_p:"Программы бакалавриата по направлениям. Откройте направление, чтобы увидеть специальности.",
+ru_k:"2025/2026 учебный год",ru_t:"Условия приёма",ru_1:"Граждане Туркменистана не старше 35 лет.",ru_2:"Образование — не ниже общего среднего.",ru_3:"Вступительные экзамены устно, на государственном языке; есть творческий экзамен по специальности.",ru_4:"Документы принимались с 14 по 27 июля 2025 года.",ru_5:"Есть бюджетная и платная форма обучения.",
+sc1:"Лебапский и Дашогузский велаяты",sd1:"30.07 – 01.08",sc2:"Марыйский и Балканский велаяты",sc3:"Ахалский велаят",sc4:"Города Ашхабад и Аркадаг",ru_f:"Даты на новый учебный год обновляются после официального объявления.",
+nw_k:"Новости",nw_t:"Жизнь института",nw_p:"События, концерты, экскурсии и успехи студентов.",
+nw1_d:"14 июля 2025",nw1_t:"Начался приём документов на 2025/2026 учебный год",nw1_p:"Документы принимались с 14 по 27 июля, вступительные экзамены прошли по велаятам с 30 июля по 10 августа.",
+nw2_d:"Министерство культуры",nw2_t:"Студенты побывали на экскурсии в Государственной библиотеке",nw3_d:"Видео · Miras",nw3_t:"Праздничный концерт института",alt_tal:"Студенты института",alt_kit:"Студенты в Государственной библиотеке",alt_kon:"Праздничный концерт",
+g_k:"Фотогалерея",g_t:"Здание, студенты, события",g1:"Главный корпус",g2:"В библиотеке",g3:"Студенты на экскурсии в Государственном музее",g4:"Главный вход",g5:"Здание и сквер",g6:"Праздничный концерт",
+ct_k:"Контакты",ct_t:"Как с нами связаться",ct_p:"Если у вас есть вопросы — позвоните или напишите на электронную почту.",ct1:"Адрес",ct2:"Телефон",ct3:"Эл. почта",ct4:"На карте",ct_addr:"г. Ашхабад, ул. 10 йыл Абаданчылык, 114",ct_map:"Карта территории →",
+ft_p:"Государственный вуз, готовящий специалистов высшей квалификации для сферы культуры и искусства.",ft_nav:"Разделы",ft_links:"Полезные ссылки",l1:"Министерство культуры Туркменистана",l2:"Министерство образования Туркменистана",l3:"Государственное информагентство «Туркменистан»",ft_draft:"Проект нового сайта",
+dept:"кафедры"},
+en:{name:"Turkmen State Institute of Culture",city:"Ashgabat · Turkmenistan",tb_addr:"114, 10 yyl Abadanchylyk Street, Ashgabat",
+n_about:"Institute",n_fac:"Faculties",n_campus:"Campus",n_adm:"Admission",n_news:"News",n_cont:"Contacts",
+h_eyebrow:"Ashgabat · since 1992",h_title:"Turkmen State Institute of <em>Culture</em>",
+h_lead:"A state institution of higher education training highly qualified specialists in theatre, film and television, library science, cultural heritage and tourism.",
+b_adm:"Admission",b_campus:"Campus map",h_cap:"Main building · “Creative Town”",alt_fasad:"Main building of the Turkmen State Institute of Culture",
+st1:"founded as an institute",st2:"new main building opened",st3:"faculties",st4:"bachelor’s specialties",
+ab_k:"About",ab_t:"A school for the specialists of national culture",ab_p:"The Institute trains staff for the country’s theatres, libraries, museums, television and houses of culture.",
+ab_1:"The Institute traces its roots to the Turkmen State Pedagogical Institute of Arts, opened in 1972. In 1992 the Ashgabat State Conservatory and the Turkmen State Institute of Culture were founded on its basis.",
+ab_2:"On 28 September 2011 the Institute’s new building opened in the “Creative Town” in the south of the capital, at the crossing of 10 yyl Abadanchylyk and Ataturk streets.",
+ab_cap:"Main building and central square",alt_bag:"Institute building and garden",
+t1:"The Turkmen State Pedagogical Institute of Arts opens — the basis of higher arts education in the country.",t2:"The Turkmen State Institute of Culture is founded on its basis.",t3:"On 28 September the new main building opens in the “Creative Town”.",t4:"The Tourism and Hotel Management specialties move to the Institute.",t5:"Four faculties: Theatre Arts, Cultural Heritage, Library Science and Tourism.",
+r_k:"Rector of the Institute",r_name:"Amanmyrat Aydogdyyev",r_p:"Rector of the Institute since 2 July 2019.",r_c:"Contact",
+f_k:"Faculties and departments",f_t:"Four faculties, one mission",f_p:"Each faculty covers its own field of culture — from the stage to the archive, from the screen to the museum.",f_common:"Institute-wide departments:",
+c_k:"Campus",c_t:"The campus from above",c_p:"A real satellite image. Tap a pin or a name in the list to highlight the building. “3D view” tilts the map.",c_3d:"3D view",c_zones:"Show buildings",c_note:"Satellite image: Esri World Imagery. Room functions will be specified after confirmation by the Institute.",c_route:"Get directions",alt_map:"Satellite image of the Institute campus",
+a_k:"For applicants",a_t:"Specialties and admission",a_p:"Bachelor’s programmes by field. Open a field to see its specialties.",
+ru_k:"2025/2026 academic year",ru_t:"Requirements",ru_1:"Citizens of Turkmenistan aged 35 or under.",ru_2:"At least general secondary education.",ru_3:"Oral entrance exams in the state language, plus a creative exam in the specialty.",ru_4:"Applications were accepted from 14 to 27 July 2025.",ru_5:"State-funded and fee-paying places are available.",
+sc1:"Lebap and Dashoguz regions",sd1:"30.07 – 01.08",sc2:"Mary and Balkan regions",sc3:"Ahal region",sc4:"Ashgabat and Arkadag cities",ru_f:"Dates for the new academic year are updated after the official announcement.",
+nw_k:"News",nw_t:"Life at the Institute",nw_p:"Events, concerts, excursions and student achievements.",
+nw1_d:"14 July 2025",nw1_t:"Admission for the 2025/2026 academic year opens",nw1_p:"Applications were accepted from 14 to 27 July; entrance exams were held by region from 30 July to 10 August.",
+nw2_d:"Ministry of Culture",nw2_t:"Students visit the State Library",nw3_d:"Video · Miras",nw3_t:"The Institute’s festive concert",alt_tal:"Students of the Institute",alt_kit:"Students at the State Library",alt_kon:"Festive concert",
+g_k:"Gallery",g_t:"Building, students, events",g1:"Main building",g2:"In the library",g3:"Students on a visit to the State Museum",g4:"Main entrance",g5:"Building and garden",g6:"Festive concert",
+ct_k:"Contacts",ct_t:"How to reach us",ct_p:"If you have questions, call us or send an e-mail.",ct1:"Address",ct2:"Phone",ct3:"E-mail",ct4:"On the map",ct_addr:"114, 10 yyl Abadanchylyk Street, Ashgabat",ct_map:"Campus map →",
+ft_p:"A state institution of higher education training specialists for culture and the arts.",ft_nav:"Sections",ft_links:"Useful links",l1:"Ministry of Culture of Turkmenistan",l2:"Ministry of Education of Turkmenistan",l3:"State News Agency of Turkmenistan",ft_draft:"Draft of the new website",
+dept:"departments"}
+};
+
+const FAC={
+tk:[{t:"Teatr sungaty fakulteti",p:"Drama we kino aktýorlary, režissýorlar, telewideniýe, kino we radio hünärmenleri. Fakultet 1992-nji ýylda institut bilen bilelikde açyldy.",d:["Režissura","Aktýor ussatlygy we sahna dili","Kino we teleradio sungatlary"]},
+{t:"Medeni miras fakulteti",p:"Medeniýeti öwreniş we medeni-guramaçylyk işi. Fakultet bu adyny 1994-nji ýylda aldy.",d:["Medeniýeti öwreniş","Medeni guramaçylyk işi"]},
+{t:"Kitaphanaçylyk fakulteti",p:"Kitaphana we arhiw işi, medeni gymmatlyklary rejelemek, muzeý işi we maglumat ulgamlary.",d:["Kitaphanaçylyk we arhiw işi","Medeni gymmatlyklary rejeleýiş we muzeý işi","Maglumat ulgamlary","Dünýä tejribesini öwreniş","Jemgyýeti öwreniş ylymlary"]},
+{t:"Syýahatçylyk fakulteti",p:"Syýahatçylyk we myhmanhana işi boýunça hünärmenler. Kafedralar 2019-njy ýylyň 2-nji sentýabryndan bäri institutda.",d:["Syýahatçylyk","Myhmanhana işi"]}],
+ru:[{t:"Факультет театрального искусства",p:"Актёры драмы и кино, режиссёры, специалисты телевидения, кино и радио. Факультет открыт в 1992 году вместе с институтом.",d:["Режиссура","Актёрское мастерство и сценическая речь","Искусство кино и телерадио"]},
+{t:"Факультет культурного наследия",p:"Культурология и культурно-организационная работа. Это название факультет получил в 1994 году.",d:["Культурология","Культурно-организационная работа"]},
+{t:"Факультет библиотековедения",p:"Библиотечное и архивное дело, реставрация культурных ценностей, музейное дело и информационные системы.",d:["Библиотековедение и архивное дело","Реставрация культурных ценностей и музейное дело","Информационные системы","Изучение мирового опыта","Обществоведение"]},
+{t:"Факультет туризма",p:"Специалисты туризма и гостиничного дела. Кафедры работают в институте со 2 сентября 2019 года.",d:["Туризм","Гостиничное дело"]}],
+en:[{t:"Faculty of Theatre Arts",p:"Stage and film actors, directors, television, film and radio specialists. Opened in 1992 together with the Institute.",d:["Directing","Acting and Stage Speech","Cinema and Teleradio Arts"]},
+{t:"Faculty of Cultural Heritage",p:"Cultural studies and cultural organisation work. The faculty received this name in 1994.",d:["Cultural Studies","Cultural Organisation Work"]},
+{t:"Faculty of Library Science",p:"Library and archive work, restoration of cultural property, museum work and information systems.",d:["Library and Archive Studies","Restoration of Cultural Property and Museum Work","Information Systems","World Experience Studies","Social Sciences"]},
+{t:"Faculty of Tourism",p:"Specialists in tourism and hotel management. The departments joined the Institute on 2 September 2019.",d:["Tourism","Hotel Management"]}]};
+const COMMON={tk:["Maglumat ulgamlary","Dünýä tejribesini öwreniş","Jemgyýetçilik ylymlary"],ru:["Информационные системы","Изучение мирового опыта","Обществоведение"],en:["Information Systems","World Experience Studies","Social Sciences"]};
+const ICONS=['<path d="M5 8h19v10c0 7-4.3 12-9.5 12S5 25 5 18z"/><path d="M10 15h3M16 15h3M10.5 21.5c2 2 6 2 8 0"/><path d="M26 14h17v10c0 7-3.8 12-8.5 12-2.8 0-5.3-1.8-6.8-4.6"/><path d="M30.5 21h3M37 21h3M31 30.5c2-2 6-2 8 0"/>','<path d="M6 41h36M9 37h30M12 19v18M20 19v18M28 19v18M36 19v18M7 19h34M7 19l17-11 17 11"/><circle cx="24" cy="14" r="1.6"/>','<path d="M24 13c-5-3.5-12-3.5-17-1.5v26c5-2 12-2 17 1.5 5-3.5 12-3.5 17-1.5v-26c-5-2-12-2-17 1.5z"/><path d="M24 13v26M11 18c3-.8 6-.6 9 .6M11 24c3-.8 6-.6 9 .6M28 18.6c3-1.2 6-1.4 9-.6M28 24.6c3-1.2 6-1.4 9-.6"/>','<path d="M9 18h30v20H9z"/><path d="M18 18v-5h12v5M9 26h30M21 26v3h6v-3"/>'];
+
+const GROUPS={
+tk:[["Sahna sungatlary we edebi döredijilik",["Aktýorçylyk sungaty (drama we kino aktýory)","Aktýorçylyk sungaty (gurjak teatrynyň aktýory)","Drama režissurasy","Horeografiýa sungaty (folklor toparyny döretmek we dolandyrmak)","Horeografiýa sungaty (milli tans toparyny döretmek we dolandyrmak)","Çeper höwesjeňleriň aýdym-saz toparyny döretmek we dolandyrmak"]],
+["Ekran sungatlary",["Ses režissurasy","Kino režissurasy","Yşyklandyryş tehnologiýalary","Teleradiogepleşikleri guramak we alyp barmak","Operatorçylyk işi we montaž režissurasy"]],
+["Köpçülikleýin habar beriş serişdeleri we maglumat-kitaphana işi",["Kitaphana işi","Kitaphana-maglumat işleri","Telewideniýe žurnalistikasy"]],
+["Medeniýeti öwreniş we durmuş-medeni taslamalar",["Medeniýeti öwreniş","Muzeýi öwreniş hem-de medeni we tebigy miras ýadygärliklerini goramak","Art-menejment"]],
+["Taryh we arheologiýa",["Resminama we arhiw öwreniş","Arheologiýa"]],
+["Sungatyň şekillendiriş we amaly görnüşleri",["Dikeldiş işleri"]],
+["Serwis we syýahatçylyk",["Syýahatçylyk","Myhmanhana işi"]]],
+ru:[["Сценические искусства и литературное творчество",["Актёрское искусство (актёр драмы и кино)","Актёрское искусство (актёр театра кукол)","Режиссура драмы","Хореографическое искусство (создание и руководство фольклорным коллективом)","Хореографическое искусство (создание и руководство национальным танцевальным коллективом)","Создание и руководство самодеятельным музыкальным коллективом"]],
+["Экранные искусства",["Звукорежиссура","Кинорежиссура","Технологии освещения","Организация и ведение телерадиопередач","Операторское мастерство и режиссура монтажа"]],
+["СМИ и информационно-библиотечное дело",["Библиотечное дело","Информационно-библиотечная работа","Тележурналистика"]],
+["Культурология и социально-культурные проекты",["Культурология","Музееведение и охрана памятников культурного и природного наследия","Арт-менеджмент"]],
+["История и археология",["Документоведение и архивоведение","Археология"]],
+["Изобразительные и прикладные виды искусства",["Реставрация"]],
+["Сервис и туризм",["Туризм","Гостиничное дело"]]],
+en:[["Performing Arts and Literary Creation",["Acting (drama and film actor)","Acting (puppet theatre actor)","Drama Directing","Choreography (folk ensemble leadership)","Choreography (national dance ensemble leadership)","Leadership of amateur music ensembles"]],
+["Screen Arts",["Sound Directing","Film Directing","Lighting Technology","TV and Radio Presenting and Production","Cinematography and Film Editing"]],
+["Mass Media and Library Information Science",["Library Science","Library Information Work","Television Journalism"]],
+["Cultural Studies and Socio-cultural Projects",["Cultural Studies","Museum Studies and Heritage Protection","Art Management"]],
+["History and Archaeology",["Records and Archive Studies","Archaeology"]],
+["Fine and Applied Arts",["Restoration"]],
+["Service and Tourism",["Tourism","Hotel Management"]]]};
+const SPEC={tk:"hünär",ru:"спец.",en:"specialties"};
+
+/* места на 3D-карте: x — восток, z — юг, метры от центра здания ТГИК.
+   chk:1 — назначение нужно подтвердить у института */
+const PLACES=[
+{g:"tdmi",x:19,z:-23,y:42,b:[326736100],tk:["Baş bina","Baş giriş nagyşly äpet gapy we aýna gümmez bilen bezelen. Bina 2011-nji ýylyň 28-nji sentýabrynda açyldy."],ru:["Главный корпус","Главный вход с узорной парадной дверью под стеклянным куполом. Здание открыто 28 сентября 2011 года."],en:["Main building","The main portal with an ornamented door under a glass dome. Opened on 28 September 2011."]},
+{g:"tdmi",x:86,z:-37,y:4,flat:46,tk:["Baş meýdança","Baş giriş öňündäki tegelek meýdança — dabaralar we ýygnanyşyklar üçin."],ru:["Центральная площадь","Круглая площадь перед главным входом — для торжеств и общих сборов."],en:["Central square","The round square in front of the main entrance, used for ceremonies."]},
+{g:"tdmi",x:-15,z:2,y:30,b:[326736100],chk:1,tk:["Tomaşa zaly","Ýaşyl üçekli zal — sahna çykyşlary, konsertler we spektakller üçin."],ru:["Зрительный зал","Зал под зелёной кровлей — для выступлений, концертов и спектаклей."],en:["Auditorium","The green-roofed hall for performances, concerts and plays."]},
+{g:"tdmi",x:-8,z:-47,y:26,b:[9001],tk:["Talyplaryň umumy ýaşaýyş jaýy","Baş binanyň demirgazygyndaky uzyn bina — talyplaryň ýaşaýyş jaýy."],ru:["Студенческое общежитие","Длинное здание севернее главного корпуса — общежитие студентов."],en:["Student dormitory","The long building north of the main block — the students’ residence."]},
+{g:"tdmi",x:28,z:30,y:30,b:[326736100],chk:1,tk:["Günorta ganaty","Atatürk köçesine seredýän uzyn okuw ganaty."],ru:["Южное крыло","Длинное учебное крыло, обращённое к улице Ататюрка."],en:["South wing","The long teaching wing facing Atatürk Street."]},
+{g:"tdmi",x:-37,z:74,y:4,flat:40,tk:["Bag","Tegelek gülzarlar we pyýada ýodalary."],ru:["Сад","Круглые клумбы и пешеходные дорожки."],en:["Garden","Round flower beds and footpaths."]},
+{g:"near",x:-60,z:28,y:34,b:[1469007554],tk:["Sirk","Institutyň günbatar goňşusy — sütünli ak mermer tegelek bina, gümmezi altyn bezegli."],ru:["Цирк","Западный сосед института — круглое здание из белого мрамора с колоннадой и куполом с золотыми рёбрами."],en:["Circus","The Institute’s western neighbour — a round white-marble building with a colonnade and a gold-ribbed dome."]},
+{g:"near",x:-105,z:46,y:24,b:[326736571],tk:["Sport merkezi","Sirkiň gapdalyndaky bina."],ru:["Спортивный центр","Здание рядом с цирком."],en:["Sports centre","The building next to the circus."]},
+{g:"near",x:-269,z:193,y:4,flat:70,tk:["Stadion","Futbol meýdançasy we ylgaw ýodasy bolan stadion."],ru:["Стадион","Стадион с футбольным полем и беговой дорожкой."],en:["Stadium","A stadium with a football pitch and running track."]},
+{g:"near",road:"ataturk",tk:["Atatürk köçesi","Institutyň gündogaryndan geçýän esasy köçe."],ru:["Улица Ататюрка","Главная улица, проходящая восточнее института."],en:["Atatürk Street","The main street running east of the Institute."]},
+{g:"near",road:"abadan",tk:["10 ýyl Abadançylyk şaýoly","Institutyň demirgazygyndaky şaýol. Atatürk köçesi bilen halka ýolda kesişýär."],ru:["Проспект 10 лет Абаданчылык","Проспект к северу от института; пересекается с улицей Ататюрка на кольце."],en:["10 yyl Abadanchylyk Avenue","The avenue north of the Institute, meeting Atatürk Street at the roundabout."]},
+{g:"near",x:222,z:258,y:34,b:[326724432],tk:["«Berkarar» söwda we dynç alyş merkezi","Atatürk köçesiniň garşy tarapynda."],ru:["ТРЦ «Беркарар»","Через улицу Ататюрка, напротив института."],en:["Berkarar Mall","Across Atatürk Street from the Institute."]},
+{g:"near",x:105,z:384,y:70,b:[326735480],tk:["«Berkarar» iş merkezi","Tegelek beýik bina — töwerekde gowy ugur nyşany."],ru:["Бизнес-центр «Беркарар»","Круглая высотка — хороший ориентир."],en:["Berkarar Business Center","The round tower — an easy landmark."]},
+{g:"near",x:-60,z:-241,y:26,b:[326745652,326745653,478370288,478370289],tk:["Türkmen döwlet ykdysadyýet we dolandyryş instituty","10 ýyl Abadançylyk şaýolunyň garşy tarapynda."],ru:["Туркменский гос. институт экономики и управления","Напротив, через проспект 10 лет Абаданчылык."],en:["Turkmen State Institute of Economics and Management","Across 10 yyl Abadanchylyk Avenue."]},
+{g:"near",x:560,z:-150,y:44,b:[257735045,257735040,365959223],tk:["Olimpiýa şäherçesi","Sport toplumlary: sportuň oýun görnüşleriniň toplumy, söweş sungatlary toplumy, sport myhmanhanasy."],ru:["Олимпийский городок","Спортивные комплексы: игровые виды спорта, боевые искусства, спорт-отель."],en:["Olympic Village","Sports venues: indoor games arena, martial arts complex, sports hotel."]},
+{g:"near",x:-348,z:-73,y:26,b:[326740546],tk:["Ýörite sazçylyk mekdep-internaty","Institutyň günbatarynda."],ru:["Специализированная музыкальная школа-интернат","Западнее института."],en:["Specialized Music Boarding School","West of the Institute."]}];
+
+/* ---- новые тексты ---- */
+const T2={
+tk:{acc:"Gowşak görýänler üçin",acc_size:"Harp ölçegi",acc_col:"Reňk",acc_norm:"Adaty",acc_hc:"Ak-gara",acc_dk:"Gara-sary",acc_reset:"Öňki ýagdaýa",
+s_btn:"Gözleg",s_ph:"Saýtdan gözlemek…",s_none:"Hiç zat tapylmady",s_hint:"Mysal: aktýor, kitaphana, synag",
+c_hint3d:"Süýşüriň — aýlanar, tigirjik ýa-da iki barmak — ýakynlaşar",
+dc_k:"Resminamalar",dc_t:"Resmi resminamalar",dc_p:"Okuw, kabul we institutyň işi bilen bagly resminamalar.",doc_ok:"Saýtda →",doc_wait:"Taýýarlanýar",
+af_k:"Afişa",af_t:"Talyp sahnasy",af_p:"Institutyň talyplarynyň spektaklleri, konsertleri we sergileri.",af_all:"Ählisi",af_play:"Spektakl",af_conc:"Konsert",af_exh:"Sergi",
+af_empty_t:"Täze möwsümiň afişasy taýýarlanýar",af_empty_p:"Spektakllerin, konsertleriň we sergileriň senesi tassyklanandan soň şu ýerde çap ediler.",
+fp_more:"Fakultet barada",fp_back:"Yza",fp_dep:"Kafedralar",fp_spec:"Hünärler",fp_staff:"Professor-mugallymlar",fp_staff_p:"Professor-mugallymlaryň düzümi institut tarapyndan berlenden soň goşular.",fp_word:"fakultet",fp_k:"Fakultetler"},
+ru:{acc:"Версия для слабовидящих",acc_size:"Размер шрифта",acc_col:"Цвет",acc_norm:"Обычный",acc_hc:"Чёрно-белый",acc_dk:"Жёлтый на чёрном",acc_reset:"Сбросить",
+s_btn:"Поиск",s_ph:"Поиск по сайту…",s_none:"Ничего не найдено",s_hint:"Например: актёр, библиотека, экзамен",
+c_hint3d:"Тяните — вращение, колесо или два пальца — приближение",
+dc_k:"Документы",dc_t:"Официальные документы",dc_p:"Документы о приёме, обучении и работе института.",doc_ok:"На сайте →",doc_wait:"Готовится",
+af_k:"Афиша",af_t:"Студенческая сцена",af_p:"Спектакли, концерты и выставки студентов института.",af_all:"Все",af_play:"Спектакль",af_conc:"Концерт",af_exh:"Выставка",
+af_empty_t:"Афиша нового сезона готовится",af_empty_p:"Даты спектаклей, концертов и выставок появятся здесь после утверждения.",
+fp_more:"О факультете",fp_back:"Назад",fp_dep:"Кафедры",fp_spec:"Специальности",fp_staff:"Преподаватели",fp_staff_p:"Состав преподавателей будет добавлен после предоставления институтом.",fp_word:"факультет",fp_k:"Факультеты"},
+en:{acc:"Accessibility",acc_size:"Text size",acc_col:"Colours",acc_norm:"Normal",acc_hc:"Black on white",acc_dk:"Yellow on black",acc_reset:"Reset",
+s_btn:"Search",s_ph:"Search the site…",s_none:"Nothing found",s_hint:"e.g. actor, library, exam",
+c_hint3d:"Drag to rotate, scroll or pinch to zoom",
+dc_k:"Documents",dc_t:"Official documents",dc_p:"Documents on admission, studies and the Institute’s work.",doc_ok:"On this site →",doc_wait:"In preparation",
+af_k:"Events",af_t:"Student stage",af_p:"Plays, concerts and exhibitions by the Institute’s students.",af_all:"All",af_play:"Play",af_conc:"Concert",af_exh:"Exhibition",
+af_empty_t:"The new season’s programme is being prepared",af_empty_p:"Dates of plays, concerts and exhibitions will appear here once confirmed.",
+fp_more:"About the faculty",fp_back:"Back",fp_dep:"Departments",fp_spec:"Specialties",fp_staff:"Teaching staff",fp_staff_p:"The staff list will be added once provided by the Institute.",fp_word:"faculty",fp_k:"Faculties"}};
+for(const k in T2)Object.assign(T[k],T2[k]);
+
+/* специальности по факультетам (номера направлений из GROUPS) */
+const FAC_GROUPS=[[0,1],[3,4],[2,5],[6]];
+
+/* документы: href — ссылка, если документ уже есть */
+const DOCS=[
+{href:"#admission",tk:"Kabul düzgünleri 2025/2026",ru:"Правила приёма 2025/2026",en:"Admission rules 2025/2026"},
+{href:"#admission",tk:"Hünärleriň sanawy",ru:"Перечень специальностей",en:"List of specialties"},
+{href:"",tk:"Institutyň Tertipnamasy",ru:"Устав института",en:"Institute Charter"},
+{href:"",tk:"Okuw meýilnamalary",ru:"Учебные планы",en:"Curricula"},
+{href:"",tk:"Sapaklaryň tertibi",ru:"Расписание занятий",en:"Class schedule"},
+{href:"",tk:"Talyplaryň içerki tertip düzgünleri",ru:"Правила внутреннего распорядка",en:"Student code of conduct"}];
+
+/* афиша: добавлять события сюда, например
+   {d:"2026-12-12",type:"play",time:"18:00",tk:["Spektakl ady","Tomaşa zaly"],ru:["Название","Зрительный зал"],en:["Title","Auditorium"]} */
+const EVENTS=[];
+
+/* видео на первом экране: положить файл и вписать путь, например "video/hero.mp4" */
+const HERO_VIDEO="";
+
+
+let lang='tk';
+try{const s=localStorage.getItem('tdmi-lang');if(s&&T[s])lang=s}catch(e){}
+
+function renderFac(){
+  const el=document.getElementById('facList');
+  el.innerHTML=FAC[lang].map((f,i)=>`<article class="rv in" data-f="${i}"><svg class="ic" width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">${ICONS[i]}</svg><div class="num">0${i+1} · ${f.d.length} ${T[lang].dept}</div><h3>${f.t}</h3><p>${f.p}</p><ul>${f.d.map(d=>`<li>${d}</li>`).join('')}</ul><a class="more" href="#fakultet-${i+1}">${T[lang].fp_more}<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></a></article>`).join('');
+  el.querySelectorAll('article').forEach(a=>a.addEventListener('click',e=>{if(!e.target.closest('a'))location.hash='fakultet-'+(+a.dataset.f+1)}));
+}
+function renderGroups(){
+  const el=document.getElementById('groups');
+  el.innerHTML=GROUPS[lang].map((g,i)=>`<details class="g"${i===0?' open':''}><summary><span>${g[0]}</span><span style="display:flex;gap:.8rem;align-items:center"><small>${g[1].length} ${SPEC[lang]}</small><span class="plus"></span></span></summary><ul>${g[1].map(s=>`<li>${s}</li>`).join('')}</ul></details>`).join('');
+}
+let current=0,cGroup='tdmi';
+function placeDist(p){const x=p.road?roadPoint(p.road)[0]:p.x,z=p.road?roadPoint(p.road)[1]:p.z;return Math.round(Math.hypot(x,z)/10)*10}
+function roadPoint(k){const want=k==='ataturk'?[95,110]:[-190,-150];let best=[0,0],bd=1e9;
+  if(!window.RAYON)return want;RAYON.r[k].forEach(l=>l.forEach(p=>{const d=Math.hypot(p[0]-want[0],p[1]-want[1]);if(d<bd){bd=d;best=p}}));return best}
+function renderPlaces(){
+  const d=T[lang];
+  document.querySelectorAll('.c3d-tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.g===cGroup));
+  document.getElementById('pList').innerHTML=PLACES.map((p,i)=>p.g!==cGroup?'':`<li><button type="button" data-i="${i}" class="${i===current?'on':''}"><i>${i+1}</i><span>${p[lang][0]}</span>${i?`<small>${placeDist(p)} m</small>`:''}</button></li>`).join('');
+  document.querySelectorAll('#pList button').forEach(b=>b.addEventListener('click',()=>select(+b.dataset.i,true)));
+  if(window.C3)C3.labels();
+  select(current,false);
+}
+function select(i,fly){
+  current=i;const p=PLACES[i],d=T[lang],dist=placeDist(p);
+  if(p.g!==cGroup){cGroup=p.g;renderPlaces();if(window.C3)C3.select(i,fly);return}
+  document.querySelectorAll('#pList button').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));
+  document.getElementById('pCard').innerHTML=`<div class="mono">${p.g==='tdmi'?d.c_tab1:d.c_tab2} · ${i+1}</div><h3>${p[lang][0]}</h3><p>${p[lang][1]}</p>${i&&dist>15?`<div class="dist"><span>↔ ${dist} m ${d.c_from}</span><span>🚶 ${Math.max(1,Math.round(dist/75))} ${d.c_min}</span></div>`:''}${p.chk?`<span class="chk">${d.c_chk}</span>`:''}`;
+  document.querySelectorAll('.lb3').forEach(l=>l.classList.toggle('on',+l.dataset.i===i));
+  if(window.C3)C3.select(i,fly);
+}
+function apply(){
+  const d=T[lang];
+  document.documentElement.lang=lang==='tk'?'tk':lang;
+  document.title=d.name;const md=document.querySelector('meta[name=description]');if(md&&d.meta)md.content=d.meta;
+  document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(d[k]!=null)e.textContent=d[k]});
+  document.querySelectorAll('[data-i18n-html]').forEach(e=>{const k=e.dataset.i18nHtml;if(d[k]!=null)e.innerHTML=d[k]});
+  document.querySelectorAll('[data-i18n-alt]').forEach(e=>{const k=e.dataset.i18nAlt;if(d[k]!=null)e.alt=d[k]});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+  document.querySelectorAll('[data-i18n-ph]').forEach(e=>{const k=e.dataset.i18nPh;if(d[k]!=null)e.placeholder=d[k]});
+  document.querySelectorAll('[data-i18n-aria]').forEach(e=>{const k=e.dataset.i18nAria;if(d[k]!=null)e.setAttribute('aria-label',d[k])});
+  renderFac();renderGroups();renderPlaces();if(window.admReady)renderAdm();if(window.abitReady)renderAbit();if(window.newsReady&&npOpen>=0)openNews(npOpen);
+  if(window.extraReady)renderExtra();
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.lang;try{localStorage.setItem('tdmi-lang',lang)}catch(e){}apply()}));
+apply();
+
+/* меню */
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');burger.setAttribute('aria-expanded',false)}));
+
+/* появление, счётчики, шапка, линия времени */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);
+  if(reduce)return;const el=e.target,end=+el.dataset.count,start=end>100?end-40:0,t0=performance.now();
+  (function f(t){const k=Math.min(1,(t-t0)/1400),v=1-Math.pow(1-k,3);el.textContent=Math.round(start+(end-start)*v);if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(e=>co.observe(e));
+const nav=document.getElementById('nav'),toTop=document.getElementById('toTop'),tl=document.getElementById('timeline'),fill=tl.querySelector('.fill');
+const secs=[...document.querySelectorAll('main section[id]')],links=[...menu.querySelectorAll('a')];
+function onScroll(){
+  const y=scrollY;nav.classList.toggle('scrolled',y>40);toTop.classList.toggle('show',y>900);
+  const r=tl.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.7-r.top)/r.height));fill.style.height=(p*(r.height-12))+'px';
+  let cur='';secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.35)cur=s.id});
+  links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
+  if(!reduce){const h=document.getElementById('heroImg');if(y<900)h.style.transform=`scale(1.06) translateY(${y*.08}px)`}
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+toTop.addEventListener('click',()=>scrollTo({top:0}));
+
+/* галерея */
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
+document.querySelectorAll('#gal figure').forEach(f=>f.addEventListener('click',()=>{lbImg.src=f.dataset.full;lbImg.alt=lbCap.textContent=f.querySelector('figcaption').textContent;lb.classList.add('open')}));
+function closeLb(){lb.classList.remove('open')}
+document.getElementById('lbClose').addEventListener('click',closeLb);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
+
+/* ===== афиша, документы, страница факультета ===== */
+const DOC_IC='<svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 3h10l5 5v17H7z"/><path d="M17 3v5h5M10 14h9M10 18h9M10 22h6"/></svg>';
+let afType='all';
+function renderExtra(){
+  const d=T[lang];
+  document.getElementById('docList').innerHTML=DOCS.map(x=>x.href
+    ?`<a class="doc" href="${x.href}">${DOC_IC}<b>${x[lang]}</b><span class="st ok">${d.doc_ok}</span></a>`
+    :`<div class="doc">${DOC_IC}<b>${x[lang]}</b><span class="st">${d.doc_wait}</span></div>`).join('');
+  const types=[['all',d.af_all],['play',d.af_play],['concert',d.af_conc],['exh',d.af_exh]];
+  document.getElementById('afFilter').innerHTML=types.map(([k,t])=>`<button type="button" data-t="${k}" aria-pressed="${k===afType}">${t}</button>`).join('');
+  document.querySelectorAll('#afFilter button').forEach(b=>b.addEventListener('click',()=>{afType=b.dataset.t;renderExtra()}));
+  const loc={tk:'tk-TM',ru:'ru-RU',en:'en-GB'}[lang];
+  const list=EVENTS.filter(e=>afType==='all'||e.type===afType).sort((a,b)=>a.d.localeCompare(b.d));
+  document.getElementById('afList').innerHTML=list.length
+    ?`<div class="af-list">${list.map(e=>{const dt=new Date(e.d+'T00:00');return `<div class="af-item"><div class="af-date"><b>${dt.getDate()}</b><span>${lang==='tk'?['ýan','few','mar','apr','maý','iýun','iýul','awg','sen','okt','noý','dek'][dt.getMonth()]:dt.toLocaleDateString(loc,{month:'short'})} · ${e.time||''}</span></div><div><b>${e[lang][0]}</b><div style="color:var(--muted);font-size:.9rem">${e[lang][1]||''}</div></div><span class="chip">${(types.find(t=>t[0]===e.type)||['',''])[1]}</span></div>`}).join('')}</div>`
+    :`<div class="af-empty"><svg class="stage" viewBox="0 0 120 90" aria-hidden="true"><rect x="6" y="6" width="108" height="78" fill="none" stroke="var(--gold)" stroke-width="1.5"/><path d="M6 14h108" stroke="var(--gold)" stroke-width="1.5"/><g class="curtain" style="transform-origin:6px 0"><path d="M6 14h52v70H6z" fill="var(--green)"/><path d="M18 14v70M30 14v70M42 14v70" stroke="var(--green-l)" stroke-width="1"/></g><g class="curtain" style="transform-origin:114px 0"><path d="M62 14h52v70H62z" fill="var(--green)"/><path d="M74 14v70M86 14v70M98 14v70" stroke="var(--green-l)" stroke-width="1"/></g><circle cx="60" cy="58" r="6" fill="var(--gold)"/></svg><div><h3>${d.af_empty_t}</h3><p>${d.af_empty_p}</p></div></div>`;
+  if(fpOpen>=0)openFac(fpOpen);
+}
+let fpOpen=-1;
+const fp=document.getElementById('fp');
+function openFac(i){
+  fpOpen=i;const d=T[lang],f=FAC[lang][i],n=FAC[lang].length;
+  const groups=FAC_GROUPS[i].map(g=>GROUPS[lang][g]);
+  fp.innerHTML=`<div class="fp-top"><div class="wrap"><span class="mono" style="color:var(--gold-l)">TDMI · ${d.fp_k}</span><button type="button" id="fpClose">← ${d.fp_back}</button></div></div>
+  <div class="fp-hero"><div class="wrap"><div class="mono">0${i+1} · ${d.fp_word}</div><h2 id="fpTitle">${f.t}</h2><p>${f.p}</p></div><svg class="big" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">${ICONS[i]}</svg></div>
+  <div class="wrap fp-body"><div><h3>${d.fp_dep}</h3><ul>${f.d.map(x=>`<li>${x}</li>`).join('')}</ul><div class="fp-staff"><b style="color:var(--ink)">${d.fp_staff}</b><p style="margin-top:.4rem">${d.fp_staff_p}</p></div></div>
+  <div><h3>${d.fp_spec}</h3>${groups.map(g=>`<div class="grp">${g[0]}</div><ul>${g[1].map(x=>`<li>${x}</li>`).join('')}</ul>`).join('')}</div></div>
+  <div class="wrap fp-nav"><a class="btn btn-out" href="#fakultet-${(i+n-1)%n+1}">← ${FAC[lang][(i+n-1)%n].t}</a><a class="btn btn-green" href="#fakultet-${(i+1)%n+1}">${FAC[lang][(i+1)%n].t} →</a></div>`;
+  fp.classList.add('open');document.body.style.overflow='hidden';fp.scrollTop=0;
+  document.getElementById('fpClose').addEventListener('click',()=>{location.hash='faculties'});
+  document.getElementById('fpClose').focus({preventScroll:true});
+}
+function closeFac(){if(fpOpen<0)return;fpOpen=-1;fp.classList.remove('open');document.body.style.overflow=''}
+function route(){const m=location.hash.match(/^#fakultet-(\d)$/);if(m&&FAC[lang][m[1]-1])openFac(m[1]-1);else closeFac()}
+addEventListener('hashchange',route);
+window.extraReady=true;renderExtra();route();
+
+/* ===== версия для слабовидящих ===== */
+const accBtn=document.getElementById('accBtn'),accPanel=document.getElementById('accPanel');
+let acc={fs:'0',col:''};try{acc=Object.assign(acc,JSON.parse(localStorage.getItem('tdmi-acc')||'{}'))}catch(e){}
+function applyAcc(){
+  const h=document.documentElement;h.classList.remove('fs1','fs2','hc','dk');
+  if(acc.fs!=='0')h.classList.add('fs'+acc.fs);if(acc.col)h.classList.add(acc.col);
+  document.querySelectorAll('[data-acc="fs"] button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===acc.fs));
+  document.querySelectorAll('[data-acc="col"] button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===acc.col));
+  try{localStorage.setItem('tdmi-acc',JSON.stringify(acc))}catch(e){}
+}
+accBtn.addEventListener('click',()=>{const o=accPanel.classList.toggle('open');accBtn.setAttribute('aria-expanded',o)});
+document.querySelectorAll('[data-acc] button').forEach(b=>b.addEventListener('click',()=>{acc[b.parentNode.dataset.acc]=b.dataset.v;applyAcc()}));
+document.getElementById('accReset').addEventListener('click',()=>{acc={fs:'0',col:''};applyAcc()});
+document.addEventListener('click',e=>{if(!accPanel.contains(e.target)&&!accBtn.contains(e.target)){accPanel.classList.remove('open');accBtn.setAttribute('aria-expanded',false)}});
+applyAcc();
+
+/* ===== поиск по сайту ===== */
+const sBox=document.getElementById('search'),sIn=document.getElementById('sInput'),sRes=document.getElementById('sRes');
+const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+let sIdx=[];
+function buildIdx(){
+  sIdx=[];const seen=new Set();
+  document.querySelectorAll('main section[id]').forEach(sec=>{
+    const title=(sec.querySelector('.s-head .mono')||sec.querySelector('.mono')||{}).textContent||'';
+    sec.querySelectorAll('h1,h2,h3,p,li,summary>span:first-child,td:first-child,.chip,.doc b').forEach(el=>{
+      const t=el.textContent.replace(/\s+/g,' ').trim();if(t.length<3||seen.has(t))return;seen.add(t);sIdx.push({el,t,n:norm(t),sec:title.trim()})})});
+}
+function esc(t){return t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+function doSearch(){
+  const q=norm(sIn.value.trim());
+  if(q.length<2){sRes.innerHTML=`<li class="none">${T[lang].s_hint}</li>`;return}
+  const hits=sIdx.filter(x=>x.n.includes(q)).slice(0,14);
+  sRes.innerHTML=hits.length?hits.map((h,i)=>{const k=h.n.indexOf(q),a=Math.max(0,k-50),txt=h.t.slice(a,a+150);const kk=k-a;
+    return `<li><a href="#" data-h="${i}"><small>${esc(h.sec)}</small>${a?'…':''}${esc(txt.slice(0,kk))}<mark>${esc(txt.slice(kk,kk+q.length))}</mark>${esc(txt.slice(kk+q.length))}</a></li>`}).join('')
+    :`<li class="none">${T[lang].s_none}</li>`;
+  sRes.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const el=hits[+a.dataset.h].el;closeSearch();
+    const det=el.closest('details');if(det)det.open=true;el.scrollIntoView({block:'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}));
+}
+function openSearch(){buildIdx();sBox.classList.add('open');sIn.value='';doSearch();setTimeout(()=>sIn.focus(),30)}
+function closeSearch(){sBox.classList.remove('open')}
+document.getElementById('searchBtn').addEventListener('click',openSearch);
+document.getElementById('sClose').addEventListener('click',closeSearch);
+sBox.addEventListener('click',e=>{if(e.target===sBox)closeSearch()});
+sIn.addEventListener('input',doSearch);
+addEventListener('keydown',e=>{
+  if(e.key==='Escape'){closeSearch();if(fpOpen>=0)location.hash='faculties'}
+  if(e.key==='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();openSearch()}});
+
+/* ===== видео на первом экране ===== */
+if(HERO_VIDEO){const hv=document.getElementById('heroVid');hv.addEventListener('loadeddata',()=>{hv.classList.add('on');hv.play().catch(()=>{})});hv.src=HERO_VIDEO}
+
+/* ===== тексты для 3D-района и приёма 2026/2027 ===== */
+const T3={
+tk:{c_k:"Institutyň territoriýasy",c_t:"Institut we onuň töweregi — 3D",c_p:"Hakyky hemra suraty we binalaryň hakyky çyzgylary. Atatürk köçesi, 10 ýyl Abadançylyk şaýoly, «Berkarar», sport toplumlary — hemmesi öz ýerinde.",
+c_load:"Ýüklenýär…",c_reset:"Başlangyç görnüş",c_top:"Ýokardan",c_spin:"Aýlanmak",c_tab1:"Institut",c_tab2:"Töweregi",c_hint3d:"Süýşüriň — aýlanar · tigirjik — ýakynlaşar · Shift — süýşer",
+c_note:"Hemra suraty: Esri World Imagery. Binalaryň çyzgylary: OpenStreetMap. Beýiklikleri takmynan.",c_route:"Ýol görkeziji",c_from:"institutdan",c_min:"min pyýada",c_chk:"Wezipesi institut tarapyndan tassyklanmaly",
+a_t:"2026/2027 okuw ýyly üçin kabul",a_p:"Bakalawr maksatnamasy boýunça 22 taýýarlyk ugry: býujet we tölegli esasda. Ugry açyň — hünärleri görersiňiz.",
+ru_k:"2026/2027 okuw ýyly",ru_3:"Kabul giriş synaglarynyň netijeleri boýunça bäsleşik esasynda geçirilýär.",ru_4:"Resminamalar 2026-njy ýylyň 13–26-njy iýuly aralygynda kabul edilýär.",ru_5:"Resminamalar Balkan, Daşoguz, Lebap, Mary welaýatlarynyň merkezlerinde we Aşgabatda (Aşgabat, Arkadag şäherleri we Ahal welaýaty üçin) kabul edilýär.",
+sc_k:"Giriş synaglary institutda (Aşgabat)",sc1:"Mary we Daşoguz welaýatlary",sc2:"Lebap we Balkan welaýatlary",sc3:"Ahal welaýaty",sc4:"Aşgabat we Arkadag şäherleri",sd1:"29–31 iýul",sd2:"1–3 awgust",sd3:"4–6 awgust",sd4:"7–9 awgust",ru_f:"Kabul toparynyň telefony:",
+ex_t:"Giriş synaglary",ex_p:"Synaglar orta mekdepleriň okuw maksatnamalary esasynda döwlet dilinde dilden geçirilýär.",dl_t:"Tabşyrylýan resminamalar",
+dl_p:"Bellenen wagtda sebäpsiz gelmedikler ýa-da bir synagdan geçmedikler indiki synaglara goýberilmeýär. Bäsleşiksiz we ileri tutulýan hukuk bilen kabul etmek «Bilim hakynda» Türkmenistanyň Kanunyna laýyklykda amala aşyrylýar.",
+bud:"Býujet",paid:"Tölegli",
+nw1_d:"Iýul 2026",nw1_t:"2026/2027 okuw ýyly üçin talyplyga kabul yglan edildi",nw1_p:"Resminamalar 13–26-njy iýul aralygynda kabul edilýär, giriş synaglary 29-njy iýuldan 9-njy awgusta çenli institutda geçirilýär."},
+ru:{c_k:"Территория института",c_t:"Институт и его окрестности — 3D",c_p:"Настоящий спутниковый снимок и настоящие контуры зданий. Улица Ататюрка, проспект 10 лет Абаданчылык, «Беркарар», спортивные комплексы — всё на своих местах.",
+c_load:"Загрузка…",c_reset:"Исходный вид",c_top:"Сверху",c_spin:"Вращение",c_tab1:"Институт",c_tab2:"Рядом",c_hint3d:"Тяните — вращение · колесо — приближение · Shift — сдвиг",
+c_note:"Спутниковый снимок: Esri World Imagery. Контуры зданий: OpenStreetMap. Высоты примерные.",c_route:"Проложить маршрут",c_from:"от института",c_min:"мин пешком",c_chk:"Назначение нужно подтвердить у института",
+a_t:"Приём на 2026/2027 учебный год",a_p:"22 направления подготовки по программе бакалавра: на бюджетной и платной основе. Откройте направление, чтобы увидеть специальности.",
+ru_k:"2026/2027 учебный год",ru_3:"Приём проводится на конкурсной основе по результатам вступительных экзаменов.",ru_4:"Документы принимаются с 13 по 26 июля 2026 года.",ru_5:"Документы принимаются в центрах Балканского, Дашогузского, Лебапского, Марыйского велаятов и в Ашхабаде (для Ашхабада, Аркадага и Ахалского велаята).",
+sc_k:"Вступительные экзамены в институте (Ашхабад)",sc1:"Марыйский и Дашогузский велаяты",sc2:"Лебапский и Балканский велаяты",sc3:"Ахалский велаят",sc4:"Города Ашхабад и Аркадаг",sd1:"29–31 июля",sd2:"1–3 августа",sd3:"4–6 августа",sd4:"7–9 августа",ru_f:"Телефон приёмной комиссии:",
+ex_t:"Вступительные экзамены",ex_p:"Экзамены проводятся устно на государственном языке на основе учебных программ средних школ.",dl_t:"Перечень документов",
+dl_p:"Не явившиеся без уважительной причины или не сдавшие один из экзаменов к следующим экзаменам не допускаются. Внеконкурсное и преимущественное зачисление — согласно Закону Туркменистана «Об образовании».",
+bud:"Бюджет",paid:"Платно",
+nw1_d:"Июль 2026",nw1_t:"Объявлен приём на 2026/2027 учебный год",nw1_p:"Документы принимаются с 13 по 26 июля, вступительные экзамены проходят в институте с 29 июля по 9 августа."},
+en:{c_k:"Campus",c_t:"The Institute and its surroundings in 3D",c_p:"A real satellite image and real building outlines. Atatürk Street, 10 yyl Abadanchylyk Avenue, Berkarar, the sports venues — everything in its place.",
+c_load:"Loading…",c_reset:"Default view",c_top:"Top view",c_spin:"Rotate",c_tab1:"Institute",c_tab2:"Nearby",c_hint3d:"Drag to rotate · scroll to zoom · Shift to pan",
+c_note:"Satellite image: Esri World Imagery. Building outlines: OpenStreetMap. Heights are approximate.",c_route:"Get directions",c_from:"from the Institute",c_min:"min walk",c_chk:"Function to be confirmed by the Institute",
+a_t:"Admission for 2026/2027",a_p:"22 bachelor’s programmes, state-funded and fee-paying. Open a field to see its specialties.",
+ru_k:"2026/2027 academic year",ru_3:"Admission is competitive, based on entrance exam results.",ru_4:"Applications are accepted from 13 to 26 July 2026.",ru_5:"Applications are accepted at the centres of Balkan, Dashoguz, Lebap and Mary regions and in Ashgabat (for Ashgabat, Arkadag and Ahal region).",
+sc_k:"Entrance exams at the Institute (Ashgabat)",sc1:"Mary and Dashoguz regions",sc2:"Lebap and Balkan regions",sc3:"Ahal region",sc4:"Ashgabat and Arkadag cities",sd1:"29–31 July",sd2:"1–3 August",sd3:"4–6 August",sd4:"7–9 August",ru_f:"Admissions office:",
+ex_t:"Entrance exams",ex_p:"Exams are oral, in the state language, based on the secondary school curriculum.",dl_t:"Required documents",
+dl_p:"Applicants who miss an exam without a valid reason or fail one are not admitted to the next exams. Admission without competition and priority rights follow the Law of Turkmenistan “On Education”.",
+bud:"State-funded",paid:"Fee-paying",
+nw1_d:"July 2026",nw1_t:"Admission for 2026/2027 announced",nw1_p:"Applications are accepted from 13 to 26 July; entrance exams are held at the Institute from 29 July to 9 August."}};
+for(const k in T3)Object.assign(T[k],T3[k]);
+const T4={tk:{h_cap2:"Institutyň baş holly",alt_holl:"Türkmen döwlet medeniýet institutynyň baş holly",g7:"Baş holl",g8:"Okuw otagy",g9:"Institutyň penjiresinden görnüş"},
+ru:{h_cap2:"Главный холл института",alt_holl:"Главный холл Туркменского государственного института культуры",g7:"Главный холл",g8:"Учебная аудитория",g9:"Вид из окна института"},
+en:{h_cap2:"The Institute’s main hall",alt_holl:"Main hall of the Turkmen State Institute of Culture",g7:"Main hall",g8:"Classroom",g9:"View from the Institute’s window"}};
+for(const k in T4)Object.assign(T[k],T4[k]);
+const T6={tk:{x_close:"Ýap",x_top:"Ýokary",x_menu:"Menýu",x_photo:"Surat",meta:"Türkmen döwlet medeniýet instituty — teatr, kino, telewideniýe, kitaphana işi, medeni miras we syýahatçylyk boýunça ýokary okuw mekdebi. Aşgabat."},
+ru:{x_close:"Закрыть",x_top:"Наверх",x_menu:"Меню",x_photo:"Фото",meta:"Туркменский государственный институт культуры — вуз в области театра, кино, телевидения, библиотечного дела, культурного наследия и туризма. Ашхабад."},
+en:{x_close:"Close",x_top:"Back to top",x_menu:"Menu",x_photo:"Photo",meta:"Turkmen State Institute of Culture — higher education in theatre, film, television, library science, cultural heritage and tourism. Ashgabat."}};
+for(const k in T6)Object.assign(T[k],T6[k]);
+const T7={
+tk:{ab_1:"Institut Türkmenistanyň Prezidentiniň 1992-nji ýylyň 4-nji ýanwaryndaky Permany esasynda döredildi. Ilkinji ýylda oňa 178 talyp kabul edildi we okuw iki fakultetde alnyp baryldy. Institutyň gözbaşy 1972-nji ýylda açylan Türkmen döwlet mugallymçylyk sungat institutyndan alyp gaýdýar.",
+ab_2:"2011-nji ýylyň 28-nji sentýabrynda institutyň täze binasy paýtagtymyzyň günortasyndaky «döredijilik şäherçesinde», 10 ýyl Abadançylyk we Atatürk köçeleriniň çatrygynda açyldy.",
+ab_3:"Institutyň kitaphanasynda 49 000-den gowrak kitap bar, elektron katalog işleýär, Türkmenistanyň Döwlet kitaphanasy bilen kitap alyş-çalyşygy ýola goýlan. Institutda sport kluby hereket edýär.",
+t2:"4-nji ýanwarda Prezidentiň Permany bilen Türkmen döwlet medeniýet instituty döredildi: 178 talyp, iki fakultet.",t25:"Fakultet «Medeni miras» adyny aldy.",t26:"Medeni guramaçylyk işi kafedrasy döredildi.",
+t4:"2-nji sentýabrda syýahatçylyk we myhmanhana işi kafedralary institutyň garamagyna berildi.",t5:"Häzir institutda dört fakultet: teatr sungaty, medeni miras, kitaphanaçylyk we syýahatçylyk.",
+n4_t:"Okuw ýylynyň ilkinji Geňeşi",n5_t:"Garaşsyzlygyň 35 ýyllygyna bagyşlanan «Türkmenistanyň taryhy» onlaýn bäsleşigi",n5_p:"Ýurdumyzyň ýokary okuw mekdepleriniň ýaşlarynyň arasynda geçirildi.",n6_t:"Garaşsyzlygyň 35 ýyllygyna bagyşlanan ylmy-amaly maslahat",n_src:"tdmi.edu.tm",l4:"Institutyň häzirki saýty"},
+ru:{ab_1:"Институт создан на основании Постановления Президента Туркменистана от 4 января 1992 года. В первый год приняли 178 студентов, обучение шло на двух факультетах. Истоки института — в Туркменском государственном педагогическом институте искусств, открытом в 1972 году.",
+ab_3:"В библиотеке института более 49 000 книг, работает электронный каталог, налажен книгообмен с Государственной библиотекой Туркменистана. В институте действует спортивный клуб.",
+t2:"4 января Постановлением Президента создан Туркменский государственный институт культуры: 178 студентов, два факультета.",t25:"Факультет получил название «Культурное наследие».",t26:"Создана кафедра культурно-организационной работы.",
+t4:"2 сентября кафедры туризма и гостиничного дела переданы в институт.",t5:"Сейчас в институте четыре факультета: театрального искусства, культурного наследия, библиотековедения и туризма.",
+n4_t:"Первый Совет учебного года",n5_t:"Онлайн-конкурс «История Туркменистана» к 35-летию Независимости",n5_p:"Проведён среди молодёжи вузов страны.",n6_t:"Научно-практическая конференция к 35-летию Независимости",n_src:"tdmi.edu.tm",l4:"Нынешний сайт института"},
+en:{ab_1:"The Institute was founded by the Decree of the President of Turkmenistan of 4 January 1992. In its first year it admitted 178 students across two faculties. Its roots go back to the Turkmen State Pedagogical Institute of Arts, opened in 1972.",
+ab_3:"The library holds more than 49,000 books, has an electronic catalogue and exchanges books with the State Library of Turkmenistan. The Institute also has a sports club.",
+t2:"On 4 January the Turkmen State Institute of Culture is founded by Presidential Decree: 178 students, two faculties.",t25:"The faculty is renamed “Cultural Heritage”.",t26:"The Department of Cultural Organisation Work is founded.",
+t4:"On 2 September the tourism and hotel management departments join the Institute.",t5:"Today the Institute has four faculties: Theatre Arts, Cultural Heritage, Library Science and Tourism.",
+n4_t:"First Council of the academic year",n5_t:"Online contest “History of Turkmenistan” for the 35th anniversary of Independence",n5_p:"Held among students of the country’s universities.",n6_t:"Scientific and practical conference for the 35th anniversary of Independence",n_src:"tdmi.edu.tm",l4:"The Institute’s current website"}};
+for(const k in T7)Object.assign(T[k],T7[k]);
+const T8={tk:{c_note:"Hemra suraty: Esri, Maxar, Earthstar Geographics we GIS User Community. Binalaryň çyzgylary: © OpenStreetMap contributors (ODbL). Beýiklikleri takmynan."},
+ru:{c_note:"Спутниковый снимок: Esri, Maxar, Earthstar Geographics и GIS User Community. Контуры зданий: © OpenStreetMap contributors (ODbL). Высоты примерные."},
+en:{c_note:"Satellite imagery: Esri, Maxar, Earthstar Geographics, and the GIS User Community. Building outlines: © OpenStreetMap contributors (ODbL). Heights are approximate."}};
+for(const k in T8)Object.assign(T[k],T8[k]);
+const T9={tk:{yb_k:"2026 — ýylyň şygary"},ru:{yb_k:"Девиз 2026 года"},en:{yb_k:"Motto of 2026"}};
+for(const k in T9)Object.assign(T[k],T9[k]);
+const T10={tk:{draft:"Talyp taslamasy — resmi saýt däl. Institutyň resmi saýty: tdmi.edu.tm"},ru:{draft:"Студенческий проект — не официальный сайт. Официальный сайт института: tdmi.edu.tm"},en:{draft:"Student project — not the official website. The Institute’s official site: tdmi.edu.tm"}};
+for(const k in T10)Object.assign(T[k],T10[k]);
+
+
+
+
+
+
+
+/* направления 2026/2027 (из объявления о приёме); b:1 — бюджет */
+const G26={
+tk:[[1,"Sahna sungatlary we edebi döredijilik",["Aktýorçylyk sungaty (drama we kino aktýory)","Aktýorçylyk sungaty (gurjak teatrynyň aktýory)","Drama režissurasy","Horeografiýa sungaty (folklor toparyny guramak we dolandyrmak)","Horeografiýa sungaty (milli tans toparyny guramak we dolandyrmak)"]],
+[0,"Ekran sungatlary",["Ses režissurasy","Yşyklandyryş tehnologiýasy","Teleradiogepleşikleri guramak we alyp barmak","Operatorçylyk işi we montaž režissurasy","Telewideniýe režissurasy"]],
+[0,"Köpçülikleýin habar beriş serişdeleri we maglumat-kitaphana işi",["Kitaphana işi","Kitaphana-maglumat işi","Telewideniýe žurnalistikasy"]],
+[0,"Medeniýeti öwreniş we durmuş-medeni taslamalar",["Medeniýeti öwreniş","Muzeýi öwreniş hem-de medeni we tebigy miras ýadygärliklerini goramak","Art-menejment"]],
+[0,"Taryh we arheologiýa",["Resminamaşynaslyk we arhiwşynaslyk","Arheologiýa"]],
+[0,"Sungatyň şekillendiriş we amaly görnüşleri",["Dikeldiş işi (görnüşleri boýunça)"]],
+[0,"Serwis we syýahatçylyk",["Syýahatçylyk","Myhmanhana işi"]],
+[0,"Sahna sungatlary we edebi döredijilik",["Höwesjeň toparlary guramak we dolandyrmak"]]],
+ru:[[1,"Сценические искусства и литературное творчество",["Актёрское искусство (актёр драмы и кино)","Актёрское искусство (актёр кукольного театра)","Режиссура драмы","Хореографическое искусство (организация и управление фольклорным коллективом)","Хореографическое искусство (организация и управление национальным танцевальным коллективом)"]],
+[0,"Экранные искусства",["Звукорежиссура","Технология освещения","Организация и ведение теле- и радиопередач","Операторское дело и режиссура монтажа","Режиссура телевидения"]],
+[0,"Средства массовой информации и информационно-библиотечное дело",["Библиотечное дело","Библиотечно-информационная деятельность","Телевизионная журналистика"]],
+[0,"Культуроведение и социокультурные проекты",["Культурология","Музеология и охрана объектов культурного и природного наследия","Арт-менеджмент"]],
+[0,"История и археология",["Документоведение и архивоведение","Археология"]],
+[0,"Изобразительные и прикладные виды искусства",["Реставрация (по видам)"]],
+[0,"Сервис и туризм",["Туризм","Гостиничное дело"]],
+[0,"Сценические искусства и литературное творчество",["Организация и управление самодеятельным коллективом"]]],
+en:[[1,"Performing Arts and Literary Creation",["Acting (drama and film actor)","Acting (puppet theatre actor)","Drama Directing","Choreography (folk ensemble organisation and management)","Choreography (national dance ensemble organisation and management)"]],
+[0,"Screen Arts",["Sound Directing","Lighting Technology","TV and Radio Programme Production and Presenting","Cinematography and Editing","Television Directing"]],
+[0,"Mass Media and Library Information Science",["Library Science","Library Information Work","Television Journalism"]],
+[0,"Cultural Studies and Socio-cultural Projects",["Cultural Studies","Museology and Protection of Cultural and Natural Heritage","Art Management"]],
+[0,"History and Archaeology",["Records Management and Archival Studies","Archaeology"]],
+[0,"Fine and Applied Arts",["Restoration (by type)"]],
+[0,"Service and Tourism",["Tourism","Hotel Management"]],
+[0,"Performing Arts and Literary Creation",["Amateur Ensemble Organisation and Management"]]]};
+for(const l in G26){GROUPS[l].splice(0,GROUPS[l].length,...G26[l].map(g=>[g[1],g[2]]))}
+FAC_GROUPS.splice(0,4,[0,1,7],[3,4],[2,5],[6]);
+DOCS[0].tk="Kabul düzgünleri 2026/2027";DOCS[0].ru="Правила приёма 2026/2027";DOCS[0].en="Admission rules 2026/2027";
+renderGroups=function(){
+  const el=document.getElementById('groups'),d=T[lang];
+  el.innerHTML=G26[lang].map((g,i)=>`<details class="g"${i===0?' open':''}><summary><span><span class="badge ${g[0]?'b':'p'}">${g[0]?d.bud:d.paid}</span>${g[1]}</span><span style="display:flex;gap:.8rem;align-items:center"><small>${g[2].length} ${SPEC[lang]}</small><span class="plus"></span></span></summary><ul>${g[2].map(s=>`<li>${s}</li>`).join('')}</ul></details>`).join('');
+};
+const EXAMS={
+tk:[["Aktýorçylyk sungaty (drama we kino aktýory, gurjak teatrynyň aktýory); drama režissurasy",["Saýlanan ugra ukyplylygy kesgitlemek: sahnada hereketde iş we öz garaýşyňy ýazmaça beýan etmek","Türkmen dili we edebiýaty","Türkmenistanyň taryhy"]],
+["Teleradiogepleşikleri guramak we alyp barmak; operatorçylyk işi we montaž režissurasy; telewideniýe žurnalistikasy; telewideniýe režissurasy",["Saýlanan ugra ukyplylygy kesgitlemek: taýýarlanan materialy görkezmek arkaly","Türkmen dili we edebiýaty","Türkmenistanyň taryhy"]],
+["Horeografiýa sungaty (iki ugur); höwesjeň toparlary guramak we dolandyrmak",["Saýlanan ugra ukyplylygy kesgitlemek","Türkmen dili we edebiýaty","Türkmenistanyň taryhy"]],
+["Ses režissurasy",["Saýlanan ugra ukyplylygy kesgitlemek: akustika, sazçylyk ukyby","Türkmen dili we edebiýaty","Türkmenistanyň taryhy"]],
+["Yşyklandyryş tehnologiýasy",["Saýlanan ugra ukyplylygy kesgitlemek: fizikanyň we optikanyň kanunlary, kino we teatr barada umumy düşünje","Türkmen dili we edebiýaty","Türkmenistanyň taryhy"]],
+["Medeniýeti öwreniş; muzeýi öwreniş; resminamaşynaslyk we arhiwşynaslyk; dikeldiş işi; arheologiýa; kitaphana işi; kitaphana-maglumat işi; myhmanhana işi; syýahatçylyk; art-menejment",["Jemgyýeti öwreniş","Türkmen dili we edebiýaty","Türkmenistanyň taryhy"]]],
+ru:[["Актёрское искусство (актёр драмы и кино, актёр кукольного театра); режиссура драмы",["Определение склонности к избранному направлению: работа на сцене в движениях и письменное изложение своей точки зрения","Туркменский язык и литература","История Туркменистана"]],
+["Организация и ведение теле- и радиопередач; операторское дело и режиссура монтажа; телевизионная журналистика; режиссура телевидения",["Определение склонности к избранному направлению: демонстрация подготовленного материала","Туркменский язык и литература","История Туркменистана"]],
+["Хореографическое искусство (два направления); организация и управление самодеятельным коллективом",["Определение склонности к избранному направлению","Туркменский язык и литература","История Туркменистана"]],
+["Звукорежиссура",["Определение склонности к избранному направлению: акустика, музыкальность","Туркменский язык и литература","История Туркменистана"]],
+["Технология освещения",["Определение склонности к избранному направлению: законы физики и оптики, общие понятия о кино и театре","Туркменский язык и литература","История Туркменистана"]],
+["Культурология; музеология; документоведение и архивоведение; реставрация; археология; библиотечное дело; библиотечно-информационная деятельность; гостиничное дело; туризм; арт-менеджмент",["Обществоведение","Туркменский язык и литература","История Туркменистана"]]],
+en:[["Acting (drama and film, puppet theatre); Drama Directing",["Aptitude test: stage movement and a written statement of your point of view","Turkmen Language and Literature","History of Turkmenistan"]],
+["TV and Radio Production and Presenting; Cinematography and Editing; Television Journalism; Television Directing",["Aptitude test: presentation of prepared material","Turkmen Language and Literature","History of Turkmenistan"]],
+["Choreography (two programmes); Amateur Ensemble Management",["Aptitude test","Turkmen Language and Literature","History of Turkmenistan"]],
+["Sound Directing",["Aptitude test: acoustics, musicality","Turkmen Language and Literature","History of Turkmenistan"]],
+["Lighting Technology",["Aptitude test: laws of physics and optics, general knowledge of film and theatre","Turkmen Language and Literature","History of Turkmenistan"]],
+["Cultural Studies; Museology; Records and Archives; Restoration; Archaeology; Library Science; Library Information Work; Hotel Management; Tourism; Art Management",["Social Studies","Turkmen Language and Literature","History of Turkmenistan"]]]};
+const ADOCS={
+tk:["Rektoryň adyna bellenen görnüşdäki arza","Bellenen görnüşdäki anketa","Bilim hakynda resminama (asyl nusgasy)","Orta hünär bilimi hakynda diplomyň tassyklanan nusgasy — Medeniýet ministrliginiň ýöriteleşdirilen saz, çeperçilik we sungat mekdeplerini tamamlap, iki ýyllyk tejribe geçenler üçin","Saglygy goraýyş we derman senagaty ministrligi tarapyndan bellenen görnüşdäki lukmançylyk güwänamasy","Soňky okan (işlän, harby gulluk eden) ýerinden häsiýetnama","3×4 ölçegli sekiz sany surat","Işleýänler üçin zähmet depderçesiniň tassyklanan nusgasy","Olimpiadalaryň we bäsleşikleriň ýeňijileri — esas bolýan resminamalaryň asyl nusgalary","Mundan başga: pasportyň we harby bilediň ýa-da harby hasaba alnandygy baradaky şahadatnamanyň nusgalary"],
+ru:["Заявление на имя ректора по установленной форме","Анкета по установленной форме","Документ об образовании (подлинник)","Заверенная копия диплома о среднем профессиональном образовании — для окончивших специальные музыкальные, художественные школы и школы искусств Министерства культуры и прошедших двухгодичную стажировку","Медицинская справка по форме Министерства здравоохранения и медицинской промышленности","Характеристика с последнего места учёбы (работы, воинской части)","Восемь фотографий 3×4 см","Заверенная копия трудовой книжки — для работающих","Победители олимпиад и конкурсов — подлинники документов, подтверждающих основания","Кроме того: копии паспорта и военного билета или удостоверения о постановке на воинский учёт"],
+en:["Application addressed to the Rector (set form)","Questionnaire (set form)","Education certificate (original)","Certified copy of the vocational diploma — for graduates of specialised music, art and arts schools of the Ministry of Culture after a two-year internship","Medical certificate in the form of the Ministry of Health and Medical Industry","Reference from the last place of study (work, military unit)","Eight 3×4 cm photos","Certified copy of the employment record book — for employed applicants","Olympiad and competition winners — originals of supporting documents","Also: copies of passport and military ID or military registration certificate"]};
+function renderAdm(){
+  document.getElementById('exList').innerHTML=EXAMS[lang].map(e=>`<div class="ex"><b>${e[0]}</b><ul>${e[1].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+  document.getElementById('dlList').innerHTML=ADOCS[lang].map(x=>`<li>${x}</li>`).join('');
+}
+window.admReady=true;
+
+/* ===== 3D-район: Three.js, данные OSM (data/rayon.js), снимок Esri ===== */
+const stage=document.getElementById('stage'),c3load=document.getElementById('c3dLoad');
+function buildLabels(){
+  const box=document.getElementById('lbls');
+  box.innerHTML=PLACES.map((p,i)=>{const small=p.g==='tdmi'&&i>0;return `<div class="lb3${p.road?' road':''}${small?' small':''}" data-i="${i}"><span class="tag"><i>${i+1}</i>${p[lang][0]}</span><span class="stem"></span><span class="dot"></span></div>`}).join('');
+  box.querySelectorAll('.lb3').forEach(l=>{l.addEventListener('pointerdown',e=>e.stopPropagation());l.addEventListener('click',()=>select(+l.dataset.i,true))});
+  document.querySelectorAll('.lb3').forEach(l=>l.classList.toggle('on',+l.dataset.i===current));
+}
+function makeCampus(){
+  const RY=window.RAYON,g=RY.g,mobile=matchMedia('(max-width:900px)').matches;
+  const R=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'});
+  R.setPixelRatio(Math.min(devicePixelRatio,mobile?1.5:2));R.outputEncoding=THREE.sRGBEncoding;
+  R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.08;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
+  stage.prepend(R.domElement);
+  const S=new THREE.Scene();S.fog=new THREE.Fog(0x0b3526,1200,2600);
+  const C=new THREE.PerspectiveCamera(30,1,4,6000);
+  /* окружение для отражений: небо-градиент */
+  const ec=document.createElement('canvas');ec.width=256;ec.height=128;const ex=ec.getContext('2d');const eg=ex.createLinearGradient(0,0,0,128);
+  eg.addColorStop(0,'#7fa9d4');eg.addColorStop(.45,'#dfe6e6');eg.addColorStop(.5,'#efe2c8');eg.addColorStop(.56,'#8a8270');eg.addColorStop(1,'#3d3a33');ex.fillStyle=eg;ex.fillRect(0,0,256,128);
+  const et=new THREE.CanvasTexture(ec);et.mapping=THREE.EquirectangularReflectionMapping;et.encoding=THREE.sRGBEncoding;
+  const pm=new THREE.PMREMGenerator(R);S.environment=pm.fromEquirectangular(et).texture;et.dispose();pm.dispose();
+  S.add(new THREE.HemisphereLight(0xfff4e2,0x3a4636,.45));
+  const sun=new THREE.DirectionalLight(0xfff0d6,1.35);sun.position.set(380,520,330);sun.castShadow=true;
+  sun.shadow.mapSize.set(mobile?2048:4096,mobile?2048:4096);Object.assign(sun.shadow.camera,{left:-720,right:720,top:720,bottom:-720,near:50,far:2000});sun.shadow.bias=-.0004;sun.shadow.normalBias=.6;
+  S.add(sun);S.add(sun.target);
+  /* земля со спутника, края растворяются (никакого квадрата) */
+  const TL=new THREE.TextureLoader();
+  const tex=TL.load(mobile?'img/rayon-2k.jpg':'img/rayon.jpg',()=>{c3load.classList.add('done');intro()});
+  tex.encoding=THREE.sRGBEncoding;tex.anisotropy=R.capabilities.getMaxAnisotropy();
+  const fc=document.createElement('canvas');fc.width=fc.height=512;const fx=fc.getContext('2d');
+  const rg=fx.createRadialGradient(256,256,0,256,256,256);rg.addColorStop(0,'#fff');rg.addColorStop(.7,'#fff');rg.addColorStop(1,'#000');fx.fillStyle=rg;fx.fillRect(0,0,512,512);
+  const fade=new THREE.CanvasTexture(fc);
+  const gcx=g.x0+g.gw/2,gcz=g.z0+g.gh/2,K=g.core;
+  const ctex=TL.load(mobile?'img/core-2k.jpg':'img/core.jpg');ctex.encoding=THREE.sRGBEncoding;ctex.anisotropy=R.capabilities.getMaxAnisotropy();ctex.minFilter=THREE.LinearMipmapLinearFilter;ctex.magFilter=THREE.LinearFilter;
+  const fc2=document.createElement('canvas');fc2.width=fc2.height=256;const f2=fc2.getContext('2d');
+  const lg=(x0,y0,x1,y1)=>{const q=f2.createLinearGradient(x0,y0,x1,y1);q.addColorStop(0,'#000');q.addColorStop(.12,'#fff');q.addColorStop(.88,'#fff');q.addColorStop(1,'#000');return q};
+  f2.fillStyle=lg(0,0,256,0);f2.fillRect(0,0,256,256);f2.globalCompositeOperation='multiply';f2.fillStyle=lg(0,0,0,256);f2.fillRect(0,0,256,256);
+  const core=new THREE.Mesh(new THREE.PlaneGeometry(K.w,K.h),new THREE.MeshStandardMaterial({map:ctex,alphaMap:new THREE.CanvasTexture(fc2),transparent:true,roughness:1,metalness:0,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2}));
+  core.rotation.x=-Math.PI/2;core.position.set(K.x0+K.w/2,.02,K.z0+K.h/2);core.receiveShadow=true;core.renderOrder=0;
+  const ground=new THREE.Mesh(new THREE.PlaneGeometry(g.gw,g.gh),new THREE.MeshStandardMaterial({map:tex,alphaMap:fade,transparent:true,roughness:1,metalness:0,depthWrite:false}));
+  ground.rotation.x=-Math.PI/2;ground.position.set(gcx,0,gcz);ground.receiveShadow=true;ground.renderOrder=-1;S.add(ground);S.add(core);
+  /* фасады — рисуем текстуры окон */
+  function facade(base,glass,band,o={}){
+    const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');
+    x.fillStyle=base;x.fillRect(0,0,256,256);
+    for(let i=0;i<1400;i++){x.fillStyle=`rgba(${Math.random()<.5?0:255},${Math.random()<.5?0:255},0,${Math.random()*.025})`;x.fillRect(Math.random()*256,Math.random()*256,2,2)}
+    x.fillStyle=band;x.fillRect(0,246,256,10);
+    if(o.ww){const n=o.n||1,ww=o.ww,wh=o.wh,wy=o.wy||50,gap=(256-n*ww)/(n+1);
+      for(let k=0;k<n;k++){const wx=gap+k*(ww+gap);const gr=x.createLinearGradient(0,wy,0,wy+wh);gr.addColorStop(0,glass[0]);gr.addColorStop(1,glass[1]);
+        x.fillStyle=gr;x.fillRect(wx,wy,ww,wh);x.fillStyle='rgba(255,255,255,.12)';x.fillRect(wx,wy,ww*.35,wh);
+        x.strokeStyle=o.frame||band;x.lineWidth=o.lw||5;x.strokeRect(wx,wy,ww,wh);if(o.mull){x.beginPath();x.moveTo(wx+ww/2,wy);x.lineTo(wx+ww/2,wy+wh);x.stroke()}}}
+    if(o.pil){x.fillStyle=o.pil;x.fillRect(0,0,14,256);x.fillRect(242,0,14,256)}
+    const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(1/(o.bay||4),1/3.4);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;return t}
+  const F={
+    tdmi:facade('#f7f5f0',['#1f3a40','#7fa3a8'],'#c9a45a',{ww:40,wh:184,wy:36,n:2,frame:'#e3d6aa',lw:3,pil:'#ebe7de',bay:4.5}),
+    apartments:facade('#f3f1ec',['#2c4248','#8aa3a8'],'#e2ded4',{ww:70,wh:120,wy:60,n:2,mull:1,pil:'#ebe8e1'}),
+    commercial:facade('#9fb5bc',['#25414d','#8fb2bf'],'#d7dfe1',{ww:236,wh:220,wy:16,lw:3,mull:1}),
+    arena:facade('#efeeea',['#2d4752','#93b2bd'],'#dedbd2',{ww:240,wh:80,wy:110,lw:3}),
+    plain:facade('#f4f2ed',['#2e454b','#86a0a5'],'#e0dbd0',{ww:80,wh:128,wy:56,mull:1,pil:'#ece9e2'}),
+    none:facade('#e9e6df',['#000','#000'],'#dcd8cf',{})};
+  const kindOf=b=>b.t?'tdmi':b.k==='carport'?'none':b.k==='apartments'?'apartments':(b.k==='commercial'&&b.h>30)?'commercial':(b.k==='stadium'||b.h>=26&&b.k!=='yes')?'arena':'plain';
+  const roofMat=new THREE.MeshStandardMaterial({map:tex,roughness:.9,metalness:0}),roofCore=new THREE.MeshStandardMaterial({map:ctex,roughness:.9,metalness:0});
+  const sideMats={};for(const k in F)sideMats[k]=new THREE.MeshStandardMaterial({map:F[k],roughness:k==='commercial'?.25:.7,metalness:k==='commercial'?.35:.02,envMapIntensity:k==='commercial'?1:.35});
+  const UVC={generateTopUV(geo,v,a,b,c){const f=i=>new THREE.Vector2((v[i*3]-K.x0)/K.w,1-((-v[i*3+1])-K.z0)/K.h);return[f(a),f(b),f(c)]},generateSideWallUV:(...a)=>UVG.generateSideWallUV(...a)};
+  const UVG={generateTopUV(geo,v,a,b,c){const f=i=>new THREE.Vector2((v[i*3]-g.x0)/g.gw,1-((-v[i*3+1])-g.z0)/g.gh);return[f(a),f(b),f(c)]},
+    generateSideWallUV(geo,v,a,b,c,d){const P=i=>[v[i*3],v[i*3+1],v[i*3+2]];const A=P(a),B=P(b),Cc=P(c),D=P(d);
+      if(Math.abs(A[1]-B[1])<Math.abs(A[0]-B[0]))return[new THREE.Vector2(A[0],1-A[2]),new THREE.Vector2(B[0],1-B[2]),new THREE.Vector2(Cc[0],1-Cc[2]),new THREE.Vector2(D[0],1-D[2])];
+      return[new THREE.Vector2(A[1],1-A[2]),new THREE.Vector2(B[1],1-B[2]),new THREE.Vector2(Cc[1],1-Cc[2]),new THREE.Vector2(D[1],1-D[2])]}};
+  const HOV={1469007554:9,1469007555:9,1469007556:9,1469007113:20,1469007188:4};
+  const wanted=new Set();PLACES.forEach(p=>(p.b||[]).forEach(id=>wanted.add(id)));
+  const byId={},meshes=[];
+  const SKIP=new Set([1469007554,1469007555,1469007556,326736100,326736571,1469007113]);
+  RY.b.forEach(b=>{
+    if(SKIP.has(b.i))return;
+    const cx=b.p.reduce((s,p)=>s+p[0],0)/b.p.length,cz=b.p.reduce((s,p)=>s+p[1],0)/b.p.length;
+    if(Math.hypot((cx-gcx)/(g.gw/2),(cz-gcz)/(g.gh/2))>.93)return;
+    const h=HOV[b.i]||b.h,k=kindOf(b);
+    const inCore=b.p.every(p=>p[0]>K.x0+4&&p[0]<K.x0+K.w-4&&p[1]>K.z0+4&&p[1]<K.z0+K.h-4);
+    const geo=new THREE.ExtrudeGeometry(new THREE.Shape(b.p.map(p=>new THREE.Vector2(p[0],-p[1]))),{depth:h,bevelEnabled:false,UVGenerator:inCore?UVC:UVG});
+    geo.rotateX(-Math.PI/2);
+    const side=wanted.has(b.i)?sideMats[k].clone():sideMats[k];
+    const m=new THREE.Mesh(geo,[inCore?roofCore:roofMat,side]);m.castShadow=m.receiveShadow=true;m.userData.id=b.i;S.add(m);meshes.push(m);
+    byId[b.i]={m,h,side};
+  });
+  /* купола */
+  const glassMat=new THREE.MeshStandardMaterial({color:0xcfe4ea,metalness:.85,roughness:.12,envMapIntensity:1.4});
+  const goldMat=new THREE.MeshStandardMaterial({color:0xd8b25e,metalness:.9,roughness:.25,envMapIntensity:1.2});[glassMat,goldMat].forEach(m=>m.color.convertSRGBToLinear());
+  function dome(x,z,y,r){const d=new THREE.Mesh(new THREE.SphereGeometry(r,48,24,0,Math.PI*2,0,Math.PI/2),glassMat);d.scale.y=.82;d.position.set(x,y,z);d.castShadow=true;S.add(d);
+    const ring=new THREE.Mesh(new THREE.TorusGeometry(r,.5,8,48),goldMat);ring.rotation.x=Math.PI/2;ring.position.set(x,y+.3,z);S.add(ring);
+    for(let a=0;a<12;a++){const rib=new THREE.Mesh(new THREE.TorusGeometry(r,.18,4,24,Math.PI/2),goldMat);rib.position.set(x,y,z);rib.rotation.y=a/12*Math.PI*2;rib.scale.y=.82;S.add(rib)}
+    const sp=new THREE.Mesh(new THREE.ConeGeometry(.9,9,12),goldMat);sp.position.set(x,y+r*.82+4.5,z);S.add(sp);return d}
+  /* настоящие модели зданий из Blender (blender/build.py → models/tdmi.glb) */
+  const GLB={326736100:{names:['tdmi_main','tdmi_pavilion','hall_roof'],h:40},9001:{names:['tdmi_dorm'],h:20},326736571:{names:['sport'],h:11},1469007554:{names:['circus'],h:26}};
+  for(const id in GLB)byId[id]={h:GLB[id].h,mats:[]};
+  new THREE.GLTFLoader().load('models/tdmi.glb',g=>{
+    g.scene.traverse(o=>{if(!o.isMesh)return;o.castShadow=o.receiveShadow=true;
+      let top=o;while(top.parent&&top.parent!==g.scene)top=top.parent;
+      const id=Object.keys(GLB).find(k=>GLB[k].names.includes(top.name)||GLB[k].names.includes(o.name));
+      const ms=(Array.isArray(o.material)?o.material:[o.material]).map(m=>{const c=m.clone();c.envMapIntensity=m.metalness>.5?1.2:.45;return c});
+      o.material=Array.isArray(o.material)?ms:ms[0];
+      if(id){byId[id].mats.push(...ms);o.userData.id=+id;meshes.push(o)}});
+    S.add(g.scene);
+  },undefined,e=>console.warn('glb',e));
+  /* деревья: находим тёмно-зелёные кроны на чётком снимке и ставим объёмные деревья */
+  const treeImg=new Image();treeImg.src=ctex.image?ctex.image.src:(mobile?'img/core-2k.jpg':'img/core.jpg');
+  treeImg.onload=()=>{try{
+    const sc=.25,cw=Math.round(treeImg.width*sc),ch=Math.round(treeImg.height*sc),cv=document.createElement('canvas');cv.width=cw;cv.height=ch;
+    const cx2=cv.getContext('2d',{willReadFrequently:true});cx2.drawImage(treeImg,0,0,cw,ch);const px=cx2.getImageData(0,0,cw,ch).data;
+    const mpx=K.w/cw,step=Math.max(1,Math.round(3.2/mpx)),pts=[];
+    const polys=RY.b.filter(b=>b.p.every(p=>p[0]>K.x0&&p[0]<K.x0+K.w&&p[1]>K.z0&&p[1]<K.z0+K.h)).map(b=>b.p);
+    const inPoly=(x,z,P)=>{let c=false;for(let i=0,j=P.length-1;i<P.length;j=i++){if(((P[i][1]>z)!==(P[j][1]>z))&&(x<(P[j][0]-P[i][0])*(z-P[i][1])/(P[j][1]-P[i][1])+P[i][0]))c=!c}return c};
+    for(let y=0;y<ch;y+=step)for(let x=0;x<cw;x+=step){const k=(y*cw+x)*4,r=px[k],g=px[k+1],b=px[k+2],l=(r+g+b)/3;
+      const sat=Math.max(r,g,b)-Math.min(r,g,b);if(g>r+4&&g>=b&&l<92&&l>18&&sat<70){const wx=K.x0+(x+.5)*mpx+(Math.random()-.5)*mpx*step*.6,wz=K.z0+(y+.5)*mpx+(Math.random()-.5)*mpx*step*.6;
+        if(Math.hypot(wx+60,wz-28)<22)continue;if(Math.hypot((wx+262)/96,(wz-193)/66)<1)continue;if(polys.some(P=>inPoly(wx,wz,P)))continue;pts.push([wx,wz,l])}}
+    const max=mobile?1400:3200;if(pts.length>max)pts.sort(()=>Math.random()-.5).length=max;
+    const cyp=new THREE.ConeGeometry(1.3,7,7);cyp.translate(0,3.5+.6,0);const rnd=new THREE.IcosahedronGeometry(2.1,1);rnd.translate(0,3.2,0);
+    const trunk=new THREE.CylinderGeometry(.18,.22,1.2,5);trunk.translate(0,.6,0);
+    const mC=new THREE.MeshStandardMaterial({color:0x2f5a34,roughness:.9}),mR=new THREE.MeshStandardMaterial({color:0x4a7339,roughness:.95}),mT=new THREE.MeshStandardMaterial({color:0x5b4632,roughness:1});[mC,mR,mT].forEach(m=>m.color.convertSRGBToLinear());
+    const A=pts.filter((p,i)=>p[2]<70||i%3),B=pts.filter((p,i)=>!(p[2]<70||i%3));
+    const iC=new THREE.InstancedMesh(cyp,mC,A.length),iR=new THREE.InstancedMesh(rnd,mR,B.length),iT=new THREE.InstancedMesh(trunk,mT,pts.length);
+    const o=new THREE.Object3D();let t=0;
+    [[iC,A],[iR,B]].forEach(([im,arr])=>arr.forEach((p,i)=>{const s=.75+Math.random()*.6;o.position.set(p[0],0,p[1]);o.rotation.set(0,Math.random()*6.28,0);o.scale.set(s,s*(.9+Math.random()*.4),s);o.updateMatrix();im.setMatrixAt(i,o.matrix);iT.setMatrixAt(t++,o.matrix)}));
+    [iC,iR,iT].forEach(im=>{im.castShadow=true;im.receiveShadow=true;im.instanceMatrix.needsUpdate=true;S.add(im)});
+  }catch(e){console.warn('trees',e)}};
+  /* дороги и площадки для подсветки */
+  const glow=new THREE.MeshBasicMaterial({color:0xf2d27c,transparent:true,opacity:0,depthWrite:false});
+  const roads={};for(const k in RY.r){const grp=new THREE.Group();RY.r[k].forEach(l=>{if(l.length<2)return;const cur=new THREE.CatmullRomCurve3(l.map(p=>new THREE.Vector3(p[0],.6,p[1])));grp.add(new THREE.Mesh(new THREE.TubeGeometry(cur,Math.max(8,l.length*4),2.2,6,false),glow.clone()))});S.add(grp);roads[k]=grp}
+  const rings=PLACES.map(p=>{if(!p.flat)return null;const r=new THREE.Mesh(new THREE.RingGeometry(p.flat-1.6,p.flat,96),glow.clone());r.rotation.x=-Math.PI/2;r.position.set(p.x,.7,p.z);S.add(r);return r});
+  /* камера */
+  const DEF={az:1.15,pol:1.12,rad:430,t:new THREE.Vector3(10,0,25)};
+  const st={az:.2,pol:.05,rad:1500,tAz:.2,tPol:.05,tRad:1500,tg:new THREE.Vector3(60,0,40),tt:new THREE.Vector3(60,0,40),spin:true,run:false,vis:false,started:false};
+  function intro(){st.tAz=DEF.az;st.tPol=DEF.pol;st.tRad=DEF.rad;st.tt.copy(DEF.t);st.started=true}
+  const lbls=()=>document.querySelectorAll('#lbls .lb3');const v=new THREE.Vector3();
+  const cmp=document.getElementById('cmp').parentNode;let sel=current,t0=performance.now();
+  function posOf(i){const p=PLACES[i];if(p.road){const q=roadPoint(p.road);return[q[0],6,q[1]]}let y=p.y||20;if(p.b&&byId[p.b[0]]&&!p.flat)y=Math.max(...p.b.map(id=>byId[id]?byId[id].h:0))+14;if(i===0)y=48;return[p.x,y,p.z]}
+  function frame(now){
+    if(!st.run)return;requestAnimationFrame(frame);if(!st.vis)return;
+    if(st.spin&&st.started)st.tAz+=.0009;
+    const k=st.started?.045:.02;st.az+=(st.tAz-st.az)*k;st.pol+=(st.tPol-st.pol)*k;st.rad+=(st.tRad-st.rad)*k;st.tg.lerp(st.tt,.05);
+    S.fog.near=st.rad*1.25;S.fog.far=st.rad*3.2+600;
+    C.position.set(st.tg.x+st.rad*Math.sin(st.pol)*Math.sin(st.az),st.tg.y+st.rad*Math.cos(st.pol),st.tg.z+st.rad*Math.sin(st.pol)*Math.cos(st.az));C.lookAt(st.tg);
+    sun.target.position.copy(st.tg);sun.position.set(st.tg.x+380,520,st.tg.z+330);
+    const pulse=.55+.45*Math.sin((now-t0)/380);
+    for(const id in byId){const o=byId[id],on=PLACES[sel]&&(PLACES[sel].b||[]).includes(+id);(o.mats||[o.side]).forEach(m=>{if(m&&m.emissive){m.emissive.setHex(on?0x7a5a18:0);m.emissiveIntensity=on?pulse*.8:0}})}
+    for(const kk in roads){const on=PLACES[sel]&&PLACES[sel].road===kk;roads[kk].children.forEach(m=>m.material.opacity+=((on?.9*pulse+.1:0)-m.material.opacity)*.15)}
+    rings.forEach((r,i)=>{if(r)r.material.opacity+=((i===sel?.95*pulse:0)-r.material.opacity)*.15});
+    R.render(S,C);
+    const w=stage.clientWidth,h=stage.clientHeight;
+    lbls().forEach(el=>{const i=+el.dataset.i,q=posOf(i);v.set(q[0],q[1],q[2]).project(C);
+      const x=(v.x*.5+.5)*w,y=(-v.y*.5+.5)*h,off=v.z>1||x<-80||x>w+80||y<-40||y>h+40;
+      el.classList.toggle('hide',off);if(!off)el.style.transform=`translate(${x}px,${y}px) translate(-50%,-100%)`});
+    cmp.style.transform=`rotate(${st.az}rad)`;
+  }
+  function resize(){const w=stage.clientWidth,h=stage.clientHeight;if(!w)return;R.setSize(w,h,false);C.aspect=w/h;
+    const pw=matchMedia('(min-width:901px)').matches?Math.min(360,w*.34)+32:0;if(pw)C.setViewOffset(w,h,-pw/2,0,w,h);else C.clearViewOffset();C.updateProjectionMatrix()}
+  new ResizeObserver(resize).observe(stage);resize();
+  new IntersectionObserver(es=>{st.vis=es[0].isIntersecting;if(st.vis&&!st.run){st.run=true;requestAnimationFrame(frame)}},{rootMargin:'100px'}).observe(stage);
+  /* управление */
+  const pp=new Map();let moved=0;const spinBtn=document.getElementById('cSpin');
+  const stopSpin=()=>{st.spin=false;spinBtn.setAttribute('aria-pressed',false)};
+  stage.addEventListener('contextmenu',e=>e.preventDefault());
+  stage.addEventListener('pointerdown',e=>{if(e.target.closest('.ct,.lb3'))return;pp.set(e.pointerId,{x:e.clientX,y:e.clientY,pan:e.shiftKey||e.button===2});stage.setPointerCapture(e.pointerId);moved=0});
+  stage.addEventListener('pointermove',e=>{if(!pp.has(e.pointerId))return;const a=pp.get(e.pointerId),dx=e.clientX-a.x,dy=e.clientY-a.y;
+    if(pp.size===1){moved+=Math.abs(dx)+Math.abs(dy);if(moved>4)stopSpin();
+      if(a.pan){const s=st.rad/900;const cx=Math.cos(st.az),sx=Math.sin(st.az);st.tt.x-=(dx*cx+dy*sx)*s;st.tt.z-=(-dx*sx+dy*cx)*s}
+      else{st.tAz-=dx*.005;st.tPol=Math.min(1.3,Math.max(.06,st.tPol-dy*.004))}}
+    else{const o=[...pp.entries()].find(([kk])=>kk!==e.pointerId)[1];const d0=Math.hypot(a.x-o.x,a.y-o.y),d1=Math.hypot(e.clientX-o.x,e.clientY-o.y);if(d1>0)st.tRad=Math.min(1500,Math.max(210,st.tRad*d0/d1));moved+=10;stopSpin()}
+    pp.set(e.pointerId,{x:e.clientX,y:e.clientY,pan:a.pan})});
+  const up=e=>{if(!pp.has(e.pointerId))return;pp.delete(e.pointerId);
+    if(moved<5&&e.type==='pointerup'){const r=stage.getBoundingClientRect(),m=new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);
+      const rc=new THREE.Raycaster();rc.setFromCamera(m,C);const hit=rc.intersectObjects(meshes)[0];
+      if(hit){const id=hit.object.userData.id,i=PLACES.findIndex(p=>(p.b||[]).includes(id));if(i>=0)select(i,true)}}};
+  stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
+  stage.addEventListener('wheel',e=>{e.preventDefault();stopSpin();st.tRad=Math.min(1500,Math.max(210,st.tRad*(1+Math.sign(e.deltaY)*.1)))},{passive:false});
+  spinBtn.addEventListener('click',()=>{st.spin=!st.spin;spinBtn.setAttribute('aria-pressed',st.spin)});
+  document.getElementById('cReset').addEventListener('click',()=>{st.tAz=DEF.az+Math.round((st.az-DEF.az)/(Math.PI*2))*Math.PI*2;st.tPol=DEF.pol;st.tRad=DEF.rad;st.tt.copy(DEF.t)});
+  document.getElementById('cTop').addEventListener('click',()=>{stopSpin();st.tPol=.06;st.tRad=900;st.tt.set(60,0,40)});
+  return{labels:buildLabels,select(i,fly){sel=i;if(!fly)return;const q=posOf(i);st.tt.set(q[0],0,q[2]);const p=PLACES[i];
+    st.tRad=p.g==='tdmi'?300:p.road?520:Math.min(760,Math.max(380,Math.hypot(p.x||0,p.z||0)*1.1));st.tPol=Math.min(st.tPol,1.05);st.started=true}};
+}
+buildLabels();
+function loadJS(src){return new Promise((ok,no)=>{const sc=document.createElement('script');sc.src=src;sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
+function noGL(){stage.classList.add('nogl');c3load.classList.add('done')}
+const lazy3D=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;lazy3D.disconnect();
+  const t=document.createElement('canvas');if(!(t.getContext('webgl')||t.getContext('experimental-webgl'))){noGL();return}
+  Promise.all([loadThree().then(()=>loadJS('js/GLTFLoader.js')),loadJS('data/rayon.js')]).then(()=>{try{window.C3=makeCampus();renderPlaces()}catch(e){console.warn(e);noGL()}}).catch(noGL);
+},{rootMargin:'900px 0px'});
+lazy3D.observe(stage);
+/* ===== раздел абитуриента: тест, календарь, вопросы (TM / RU / EN) ===== */
+const T5={
+tk:{ab_k:"Abituriýent üçin",ab_t:"Haýsy hünär saňa laýyk?",ab_p:"Bäş soraga jogap ber — saňa ýakyn ugry, hünärleri we giriş synaglaryny görkezeris.",
+qz_of:"Sorag",qz_back:"← Yza",qz_again:"Täzeden başla",qz_res:"Saňa iň ýakyn ugur",qz_also:"Şeýle hem seret",qz_ex:"Giriş synaglary",qz_spec:"Hünärler",qz_note:"Bu diňe maslahat. Takyk jogap üçin kabul toparyna jaň et: 48-28-60.",
+tl_k:"Kabul senenamasy",tl_t:"Kabul nähili geçýär",tl_note:"2027/2028 okuw ýyly üçin düzgünler yglan edilende senenamalar täzelener. 2025 we 2026-njy ýyllarda resminamalar iýul aýynda kabul edildi.",
+st_done:"Geçdi",st_now:"Häzir",st_next:"Öňde",
+fq_k:"Köp berilýän soraglar",fq_t:"Abituriýentleriň soraglary",
+a_t:"Kabul tertibi — 2026/2027",a_p:"Bakalawr maksatnamasy boýunça 22 taýýarlyk ugry: býujet we tölegli esasda. 2027/2028 okuw ýyly üçin düzgünler yglan edilende bu ýerde täzelener.",
+af_empty_p:"Spektaklleriň, konsertleriň we sergileriň senesi tassyklanandan soň şu ýerde çap ediler."},
+ru:{ab_k:"Абитуриенту",ab_t:"Какая специальность тебе подходит?",ab_p:"Ответь на пять вопросов — покажем близкое тебе направление, специальности и вступительные экзамены.",
+qz_of:"Вопрос",qz_back:"← Назад",qz_again:"Пройти заново",qz_res:"Ближе всего тебе",qz_also:"Посмотри также",qz_ex:"Вступительные экзамены",qz_spec:"Специальности",qz_note:"Это только подсказка. Точный ответ даст приёмная комиссия: 48-28-60.",
+tl_k:"Календарь приёма",tl_t:"Как проходит приём",tl_note:"Даты обновятся, когда объявят правила на 2027/2028 учебный год. В 2025 и 2026 годах документы принимали в июле.",
+st_done:"Прошло",st_now:"Сейчас",st_next:"Впереди",
+fq_k:"Частые вопросы",fq_t:"Вопросы абитуриентов",
+a_t:"Порядок приёма — 2026/2027",a_p:"22 направления по программе бакалавра: на бюджетной и платной основе. Правила на 2027/2028 учебный год появятся здесь после объявления."},
+en:{ab_k:"For applicants",ab_t:"Which specialty suits you?",ab_p:"Answer five questions and we will show the field, specialties and entrance exams closest to you.",
+qz_of:"Question",qz_back:"← Back",qz_again:"Start again",qz_res:"Your closest field",qz_also:"Also look at",qz_ex:"Entrance exams",qz_spec:"Specialties",qz_note:"This is only a hint. For an exact answer call the admissions office: 48-28-60.",
+tl_k:"Admission calendar",tl_t:"How admission works",tl_note:"Dates will be updated when the 2027/2028 rules are announced. In 2025 and 2026 applications were accepted in July.",
+st_done:"Done",st_now:"Now",st_next:"Ahead",
+fq_k:"FAQ",fq_t:"Applicants’ questions",
+a_t:"Admission rules — 2026/2027",a_p:"22 bachelor’s programmes, state-funded and fee-paying. Rules for 2027/2028 will appear here once announced."}};
+for(const k in T5)Object.assign(T[k],T5[k]);
+Object.assign(T.ru,{af_empty_p:"Даты спектаклей, концертов и выставок появятся здесь после утверждения."});
+
+/* вопросы теста: w — баллы направлениям (номера из G26) */
+const QUIZ=[
+{tk:"Boş wagtyňda näme etmegi halaýarsyň?",ru:"Чем любишь заниматься в свободное время?",en:"What do you like doing in your free time?",a:[
+ {tk:"Sahnada çykyş etmek, tans etmek",ru:"Выступать на сцене, танцевать",en:"Performing on stage, dancing",w:{0:3,7:2}},
+ {tk:"Surata, wideo düşürmek, montaž etmek",ru:"Снимать фото и видео, монтировать",en:"Shooting photos and video, editing",w:{1:3,2:1}},
+ {tk:"Kitap okamak, ýazmak",ru:"Читать, писать",en:"Reading, writing",w:{2:3,3:1,4:1}},
+ {tk:"Syýahat etmek, adamlar bilen gürleşmek",ru:"Путешествовать, общаться с людьми",en:"Travelling, talking to people",w:{6:3,3:1}}]},
+{tk:"Haýsy ders saňa has ýakyn?",ru:"Какой предмет тебе ближе?",en:"Which school subject is closest to you?",a:[
+ {tk:"Edebiýat",ru:"Литература",en:"Literature",w:{0:1,2:2,3:1}},
+ {tk:"Taryh",ru:"История",en:"History",w:{4:3,3:1}},
+ {tk:"Fizika",ru:"Физика",en:"Physics",w:{1:3}},
+ {tk:"Surat çekmek",ru:"Рисование",en:"Drawing",w:{5:3,1:1}}]},
+{tk:"Nähili işlemek isleýärsiň?",ru:"Как ты хочешь работать?",en:"How would you like to work?",a:[
+ {tk:"Tomaşaçylaryň öňünde",ru:"Перед зрителями",en:"In front of an audience",w:{0:3,7:1}},
+ {tk:"Kamera, ses ýa-da yşyk enjamlary bilen",ru:"С камерой, звуком или светом",en:"With cameras, sound or lighting",w:{1:3}},
+ {tk:"Kitaphanada, arhiwde, muzeýde",ru:"В библиотеке, архиве, музее",en:"In a library, archive or museum",w:{2:2,4:2,3:1,5:1}},
+ {tk:"Myhmanlar bilen, çäreleri guramakda",ru:"С гостями, организуя мероприятия",en:"With guests, organising events",w:{6:3,7:1,3:1}}]},
+{tk:"Toparlaýyn taslamada haýsy rol saňa ýarar?",ru:"Какая роль тебе подходит в общем проекте?",en:"Which role suits you in a team project?",a:[
+ {tk:"Esasy keşbi ýerine ýetirýän",ru:"Исполнитель главной роли",en:"The lead performer",w:{0:3}},
+ {tk:"Režissýor ýa-da operator",ru:"Режиссёр или оператор",en:"Director or camera operator",w:{1:2,0:1}},
+ {tk:"Barlagçy, taryhçy",ru:"Исследователь, историк",en:"Researcher, historian",w:{4:2,3:2}},
+ {tk:"Guramaçy, menejer",ru:"Организатор, менеджер",en:"Organiser, manager",w:{3:2,6:1,7:2}}]},
+{tk:"Haýsy ýer seni has gyzyklandyrýar?",ru:"Какое место тебе интереснее?",en:"Which place interests you more?",a:[
+ {tk:"Teatr",ru:"Театр",en:"A theatre",w:{0:2,7:1}},
+ {tk:"Telestudiýa",ru:"Телестудия",en:"A TV studio",w:{1:2,2:1}},
+ {tk:"Muzeý ýa-da gadymy ýadygärlik",ru:"Музей или древний памятник",en:"A museum or an ancient monument",w:{3:2,4:2,5:2}},
+ {tk:"Myhmanhana, syýahatçylyk",ru:"Гостиница, туризм",en:"A hotel, tourism",w:{6:3}}]}];
+const GEX={0:[0,2],1:[1,3,4],2:[5,1],3:[5],4:[5],5:[5],6:[5],7:[2]};
+let qStep=0,qAns=[];
+function renderQuiz(){
+  const el=document.getElementById('quiz'),d=T[lang];
+  if(qStep<QUIZ.length){const q=QUIZ[qStep];
+    el.innerHTML=`<div class="qz-top"><span class="mono">${d.qz_of} ${qStep+1} / ${QUIZ.length}</span><div class="qz-bar"><i style="width:${qStep/QUIZ.length*100}%"></i></div></div>
+    <h3>${q[lang]}</h3><div class="qz-ans">${q.a.map((a,i)=>`<button type="button" data-i="${i}">${a[lang]}</button>`).join('')}</div>
+    ${qStep?`<button type="button" class="qz-link" id="qzBack">${d.qz_back}</button>`:''}`;
+    el.querySelectorAll('.qz-ans button').forEach(b=>b.addEventListener('click',()=>{qAns[qStep]=+b.dataset.i;qStep++;renderQuiz()}));
+    const bk=document.getElementById('qzBack');if(bk)bk.addEventListener('click',()=>{qStep--;renderQuiz()});
+    return}
+  const sc={};qAns.forEach((ai,qi)=>{const w=QUIZ[qi].a[ai].w;for(const g in w)sc[g]=(sc[g]||0)+w[g]});
+  const top=Object.keys(sc).sort((a,b)=>sc[b]-sc[a]).map(Number);const g=top[0],G=G26[lang][g];
+  const ex=[];GEX[g].forEach(k=>EXAMS[lang][k][1].forEach(x=>{if(!ex.includes(x))ex.push(x)}));
+  el.innerHTML=`<div class="qz-top"><span class="mono">${d.qz_res}</span><div class="qz-bar"><i style="width:100%"></i></div></div>
+   <h3><span class="badge ${G[0]?'b':'p'}">${G[0]?d.bud:d.paid}</span>${G[1]}</h3>
+   <div class="qz-res"><div><b>${d.qz_spec}</b><ul>${G[2].map(x=>`<li>${x}</li>`).join('')}</ul></div><div><b>${d.qz_ex}</b><ul>${ex.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
+   ${top[1]!=null?`<p class="qz-also">${d.qz_also}: <b>${G26[lang][top[1]][1]}</b></p>`:''}
+   <p class="sub">${d.qz_note}</p><button type="button" class="btn btn-green" id="qzAgain">${d.qz_again}</button>`;
+  document.getElementById('qzAgain').addEventListener('click',()=>{qStep=0;qAns=[];renderQuiz()});
+}
+/* календарь приёма 2026 (из объявления) */
+const TL=[
+{s:"2026-07-13",e:"2026-07-26",tk:"Resminamalary kabul etmek",ru:"Приём документов",en:"Applications accepted"},
+{s:"2026-07-29",e:"2026-08-09",tk:"Giriş synaglary (welaýatlar boýunça)",ru:"Вступительные экзамены (по велаятам)",en:"Entrance exams (by region)"},
+{s:"2026-09-01",e:"2026-09-01",tk:"Okuw ýylynyň başlanmagy",ru:"Начало учебного года",en:"Start of the academic year"}];
+function renderTL(){
+  const d=T[lang],now=new Date(),loc={tk:'tk-TM',ru:'ru-RU',en:'en-GB'}[lang];
+  const TKM=['ýanwar','fewral','mart','aprel','maý','iýun','iýul','awgust','sentýabr','oktýabr','noýabr','dekabr'];
+  const fmt=x=>{const t=new Date(x+'T00:00');return lang==='tk'?t.getDate()+' '+TKM[t.getMonth()]:t.toLocaleDateString(loc,{day:'numeric',month:'long'})};
+  document.getElementById('tlList').innerHTML=TL.map(t=>{const s=new Date(t.s+'T00:00'),e=new Date(t.e+'T23:59');const st=now>e?'done':now>=s?'now':'next';
+    return `<li class="${st}"><span class="tl-d">${fmt(t.s)}${t.e!==t.s?' – '+fmt(t.e):''} 2026</span><b>${t[lang]}</b><span class="tl-s">${d['st_'+st]}</span></li>`}).join('');
+}
+/* частые вопросы — только проверенные ответы */
+const FAQ={
+tk:[["Kim okuwa girip biler?","Ýaşy 35-den geçmedik, umumy orta bilimden pes bolmadyk bilimli Türkmenistanyň raýatlary."],
+["Býujet esasynda okap bolarmy?","2026/2027 okuw ýylynda býujet esasynda «Sahna sungatlary we edebi döredijilik» ugry boýunça 5 hünäre kabul edildi. Galan ugurlar — tölegli esasda."],
+["Synaglar nähili geçýär?","Synaglar orta mekdepleriň okuw maksatnamalary esasynda döwlet dilinde dilden geçirilýär. Döredijilik hünärlerinde saýlanan ugra ukyplylyk synagy bar."],
+["Resminamalary nirede tabşyrmaly?","Balkan, Daşoguz, Lebap, Mary welaýatlarynyň merkezlerinde we Aşgabatda (Aşgabat, Arkadag şäherleri we Ahal welaýaty üçin)."],
+["Haýsy resminamalar gerek?","Arza, anketa, bilim hakynda resminama, lukmançylyk güwänamasy, häsiýetnama, 3×4 ölçegli 8 surat we başgalar — doly sanaw «Kabul tertibi» bölüminde."],
+["Institut nirede ýerleşýär?","Aşgabat ş., 10 ýyl Abadançylyk köçesi, 114 — Atatürk köçesi bilen 10 ýyl Abadançylyk şaýolunyň çatrygyndaky halka ýoluň ýanynda, «Berkarar» söwda merkeziniň garşysynda."],
+["Umumy ýaşaýyş jaýy we beýleki soraglar boýunça kime ýüz tutmaly?","Kabul toparyna: +993 12 48-28-60."]],
+ru:[["Кто может поступить?","Граждане Туркменистана не старше 35 лет с образованием не ниже общего среднего."],
+["Можно ли учиться бесплатно?","На 2026/2027 учебный год на бюджетной основе принимали на 5 специальностей направления «Сценические искусства и литературное творчество». Остальные направления — на платной основе."],
+["Как проходят экзамены?","Устно, на государственном языке, по программам средней школы. На творческие специальности есть экзамен на склонность к выбранному направлению."],
+["Где подавать документы?","В центрах Балканского, Дашогузского, Лебапского, Марыйского велаятов и в Ашхабаде (для Ашхабада, Аркадага и Ахалского велаята)."],
+["Какие нужны документы?","Заявление, анкета, документ об образовании, медицинская справка, характеристика, 8 фото 3×4 и другие — полный перечень в разделе «Порядок приёма»."],
+["Где находится институт?","г. Ашхабад, ул. 10 йыл Абаданчылык, 114 — у кольца на пересечении улицы Ататюрка и проспекта 10 лет Абаданчылык, напротив ТРЦ «Беркарар»."],
+["Куда обращаться насчёт общежития и других вопросов?","В приёмную комиссию: +993 12 48-28-60."]],
+en:[["Who can apply?","Citizens of Turkmenistan aged 35 or under with at least general secondary education."],
+["Can I study for free?","For 2026/2027, state-funded places were offered in 5 specialties of “Performing Arts and Literary Creation”. Other fields are fee-paying."],
+["How are the exams held?","Orally, in the state language, based on the secondary school curriculum. Creative specialties include an aptitude test."],
+["Where do I submit documents?","At the centres of Balkan, Dashoguz, Lebap and Mary regions and in Ashgabat (for Ashgabat, Arkadag and Ahal region)."],
+["Which documents are needed?","Application, questionnaire, education certificate, medical certificate, reference, eight 3×4 photos and more — the full list is in the Admission section."],
+["Where is the Institute?","114, 10 yyl Abadanchylyk Street, Ashgabat — by the roundabout of Atatürk Street and 10 yyl Abadanchylyk Avenue, opposite Berkarar Mall."],
+["Whom do I ask about the dormitory and other questions?","The admissions office: +993 12 48-28-60."]]};
+function renderFAQ(){document.getElementById('faqList').innerHTML=FAQ[lang].map((q,i)=>`<details class="g"${i===0?' open':''}><summary><span>${q[0]}</span><span class="plus"></span></summary><p class="faq-a">${q[1]}</p></details>`).join('')}
+function renderAbit(){renderQuiz();renderTL();renderFAQ()}
+window.abitReady=true;
+
+
+/* ===== страницы новостей ===== */
+const NEWS=[
+{d:"2026-07",img:"img/bina-bag.jpg",src:"#admission",tk:["2026/2027 okuw ýyly üçin talyplyga kabul yglan edildi","Türkmen döwlet medeniýet instituty 2026/2027 okuw ýyly üçin bakalawr maksatnamasy boýunça talyplyga kabul yglan etdi: 22 taýýarlyk ugry, býujet we tölegli esasda.|Resminamalar 13–26-njy iýul aralygynda Balkan, Daşoguz, Lebap, Mary welaýatlarynyň merkezlerinde we Aşgabatda kabul edilýär. Giriş synaglary 29-njy iýuldan 9-njy awgusta çenli institutda geçirilýär.|Kabul toparynyň telefony: 48-28-60.","Kabul tertibine geç"],ru:["Объявлен приём на 2026/2027 учебный год","Туркменский государственный институт культуры объявил приём студентов на 2026/2027 учебный год по программе бакалавра: 22 направления, на бюджетной и платной основе.|Документы принимаются с 13 по 26 июля в центрах Балканского, Дашогузского, Лебапского, Марыйского велаятов и в Ашхабаде. Вступительные экзамены проходят в институте с 29 июля по 9 августа.|Телефон приёмной комиссии: 48-28-60.","К порядку приёма"],en:["Admission for 2026/2027 announced","The Turkmen State Institute of Culture announced admission for 2026/2027: 22 bachelor’s programmes, state-funded and fee-paying.|Applications are accepted from 13 to 26 July at the centres of Balkan, Dashoguz, Lebap and Mary regions and in Ashgabat. Entrance exams are held at the Institute from 29 July to 9 August.|Admissions office: 48-28-60.","Go to admission rules"]},
+{d:"",img:"img/kitaphana-2.jpg",src:"https://medeniyet.gov.tm/post/turkmen-dowlet-medeniyet-institutynyn-talyplary-dowlet-kitaphanasynda-gezelencde-boldylar",tk:["Talyplar Döwlet kitaphanasynda gezelençde boldular","Türkmen döwlet medeniýet institutynyň talyplary Türkmenistanyň Döwlet medeniýet merkeziniň Döwlet kitaphanasynda gezelençde boldular.|Institutyň kitaphanasy Döwlet kitaphanasy bilen kitap alyş-çalyşygyny ýola goýdy.","Medeniýet ministrliginiň saýtynda okamak"],ru:["Студенты побывали в Государственной библиотеке","Студенты Туркменского государственного института культуры побывали на экскурсии в Государственной библиотеке Государственного культурного центра Туркменистана.|Библиотека института ведёт книгообмен с Государственной библиотекой.","Читать на сайте Министерства культуры"],en:["Students visit the State Library","Students of the Turkmen State Institute of Culture visited the State Library of the State Cultural Centre of Turkmenistan.|The Institute’s library exchanges books with the State Library.","Read on the Ministry of Culture website"]},
+{d:"2020",img:"img/konsert-kw.jpg",src:"https://www.youtube.com/watch?v=VhLlRve_vG0",tk:["Institutyň baýramçylyk konserti","Türkmen döwlet medeniýet institutynyň talyplarynyň baýramçylyk konserti «Miras» teleýaýlymynda görkezildi.","Wideony YouTube-da görmek"],ru:["Праздничный концерт института","Праздничный концерт студентов Туркменского государственного института культуры показал телеканал «Miras».","Смотреть видео на YouTube"],en:["The Institute’s festive concert","A festive concert by students of the Turkmen State Institute of Culture was broadcast by the Miras TV channel.","Watch on YouTube"]},
+{d:"2026-09-06",img:"img/holl-1000.jpg",src:"https://tdmi.edu.tm",tk:["Okuw ýylynyň ilkinji Geňeşi","2026-njy ýylyň 6-njy sentýabrynda institutda 2026/2027 okuw ýylynyň ilkinji Geňeşi geçirildi.","Institutyň häzirki saýty"],ru:["Первый Совет учебного года","6 сентября 2026 года в институте прошёл первый Совет 2026/2027 учебного года.","Нынешний сайт института"],en:["First Council of the academic year","On 6 September 2026 the Institute held the first Council of the 2026/2027 academic year.","The Institute’s current website"]},
+{d:"2026-09-18",img:"img/auditoriya-900.jpg",src:"https://tdmi.edu.tm",tk:["«Türkmenistanyň taryhy» onlaýn bäsleşigi","Türkmenistanyň Garaşsyzlygynyň 35 ýyllygy mynasybetli Türkmen döwlet medeniýet instituty ýurdumyzyň ýokary okuw mekdepleriniň ýaşlarynyň arasynda «Türkmenistanyň taryhy» atly onlaýn bäsleşigi geçirdi.","Institutyň häzirki saýty"],ru:["Онлайн-конкурс «История Туркменистана»","К 35-летию Независимости Туркменистана институт провёл онлайн-конкурс «История Туркменистана» среди молодёжи вузов страны.","Нынешний сайт института"],en:["Online contest “History of Turkmenistan”","For the 35th anniversary of Turkmenistan’s Independence the Institute held the online contest “History of Turkmenistan” among students of the country’s universities.","The Institute’s current website"]},
+{d:"2026-09-18",img:"img/holl-1000.jpg",src:"https://tdmi.edu.tm",tk:["Garaşsyzlygyň 35 ýyllygyna bagyşlanan ylmy-amaly maslahat","Türkmenistanyň Garaşsyzlygynyň 35 ýyllygy mynasybetli institutda ylmy-amaly maslahat geçirildi.","Institutyň häzirki saýty"],ru:["Научно-практическая конференция к 35-летию Независимости","К 35-летию Независимости Туркменистана в институте прошла научно-практическая конференция.","Нынешний сайт института"],en:["Scientific and practical conference for the 35th anniversary of Independence","A scientific and practical conference was held at the Institute for the 35th anniversary of Turkmenistan’s Independence.","The Institute’s current website"]}];
+const np=document.getElementById('np');let npOpen=-1;
+function newsDate(x){if(!x)return T[lang].nw2_d;if(x.length===4)return x;const TKM=['ýanwar','fewral','mart','aprel','maý','iýun','iýul','awgust','sentýabr','oktýabr','noýabr','dekabr'];const t=new Date(x.length===7?x+'-01T00:00':x+'T00:00');
+  if(x.length===7)return lang==='tk'?TKM[t.getMonth()]+' '+t.getFullYear():t.toLocaleDateString({ru:'ru-RU',en:'en-GB'}[lang],{month:'long',year:'numeric'});
+  return lang==='tk'?t.getDate()+' '+TKM[t.getMonth()]+' '+t.getFullYear():t.toLocaleDateString({ru:'ru-RU',en:'en-GB'}[lang],{day:'numeric',month:'long',year:'numeric'})}
+function openNews(i){npOpen=i;const n=NEWS[i],L=n[lang],d=T[lang],ext=n.src.startsWith('http');
+  np.innerHTML=`<div class="fp-top"><div class="wrap"><span class="mono" style="color:var(--gold-l)">TDMI · ${d.nw_k}</span><button type="button" id="npClose">← ${d.fp_back}</button></div></div>
+  <article class="np-body"><time>${newsDate(n.d)}</time><h2 id="npTitle">${L[0]}</h2><img src="${n.img}" alt="">${L[1].split('|').map(x=>`<p>${x}</p>`).join('')}
+  <a class="np-src" href="${n.src}"${ext?' target="_blank" rel="noopener"':''}>${L[2]} ${ext?'↗':'→'}</a></article>`;
+  np.classList.add('open');document.body.style.overflow='hidden';np.scrollTop=0;
+  document.getElementById('npClose').addEventListener('click',()=>{location.hash='news'});
+  np.querySelector('.np-src').addEventListener('click',e=>{if(!ext){e.preventDefault();location.hash=n.src.slice(1)}});
+  document.getElementById('npClose').focus({preventScroll:true})}
+function closeNews(){if(npOpen<0)return;npOpen=-1;np.classList.remove('open');if(fpOpen<0)document.body.style.overflow=''}
+const _route=route;route=function(){const m=location.hash.match(/^#habar-(\d)$/);if(m&&NEWS[m[1]-1]){openNews(m[1]-1)}else{closeNews();_route()}};
+addEventListener('hashchange',()=>{if(/^#habar-/.test(location.hash)||npOpen>=0)route()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&npOpen>=0)location.hash='news'});
+window.newsReady=true;route();
+/* ===== эмблема ТГИК: вектор (перерисовано с logo_doly.png старого сайта) и 3D-сборка на первом экране ===== */
+const EMB_SVG=`<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="eg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2fb24a"/><stop offset="1" stop-color="#158a32"/></linearGradient>
+<linearGradient id="eo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4dc8a"/><stop offset=".5" stop-color="#c9a24a"/><stop offset="1" stop-color="#f0d27a"/></linearGradient></defs>
+<g transform="translate(100 100)"><rect x="-72" y="-72" width="144" height="144" fill="url(#eo)"/><rect x="-72" y="-72" width="144" height="144" fill="url(#eo)" transform="rotate(45)"/>
+<rect x="-66" y="-66" width="132" height="132" fill="url(#eg)"/><rect x="-66" y="-66" width="132" height="132" fill="url(#eg)" transform="rotate(45)"/>
+<rect x="-34" y="-28" width="68" height="58" fill="none" stroke="#fff" stroke-width="6"/>
+<path d="M-30 -31 Q-15 -42 0 -33 Q15 -42 30 -31 L30 -26 Q15 -36 0 -27 Q-15 -36 -30 -26Z" fill="#fff"/>
+<text x="0" y="14" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="25" textLength="54" lengthAdjust="spacingAndGlyphs" fill="#fff">TDMI</text>
+<path d="M-52 -4 l6 4 -6 4 -6 -4z M52 -4 l6 4 -6 4 -6 -4z" fill="url(#eo)"/><path d="M-6 46 a7 7 0 1 0 12 0 a5.5 5.5 0 1 1 -12 0z" fill="url(#eo)"/></g></svg>`;
+document.querySelectorAll('.emb-svg').forEach(e=>e.innerHTML=EMB_SVG);
+
+function makeEmblem(box){
+  const W=()=>box.clientWidth,H=()=>box.clientHeight;
+  const R=new THREE.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=.95;
+  box.appendChild(R.domElement);
+  const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(30,1,1,2000);C.position.set(0,0,520);
+  /* отражения: тёплое небо + холл */
+  const ec=document.createElement('canvas');ec.width=512;ec.height=256;const ex=ec.getContext('2d');const eg=ex.createLinearGradient(0,0,0,256);
+  eg.addColorStop(0,'#fff8e6');eg.addColorStop(.35,'#d9c08a');eg.addColorStop(.5,'#3a5a4a');eg.addColorStop(.65,'#f6ecd2');eg.addColorStop(1,'#20372c');ex.fillStyle=eg;ex.fillRect(0,0,512,256);
+  for(let i=0;i<14;i++){ex.fillStyle=`rgba(255,255,255,${.5+Math.random()*.5})`;ex.fillRect(Math.random()*512,20+Math.random()*60,6+Math.random()*30,4)}
+  const et=new THREE.CanvasTexture(ec);et.mapping=THREE.EquirectangularReflectionMapping;et.encoding=THREE.sRGBEncoding;
+  const pm=new THREE.PMREMGenerator(R);S.environment=pm.fromEquirectangular(et).texture;pm.dispose();
+  S.add(new THREE.AmbientLight(0xffffff,.12));const key=new THREE.DirectionalLight(0xfff2d8,1.4);key.position.set(-200,260,400);S.add(key);
+  const rim=new THREE.DirectionalLight(0x9fe3b0,.8);rim.position.set(300,-100,-200);S.add(rim);
+  const gold=new THREE.MeshStandardMaterial({color:0xd9b35c,metalness:1,roughness:.22,envMapIntensity:1.3});
+  const enamel=new THREE.MeshPhysicalMaterial({color:0x0b6a27,metalness:0,roughness:.55,clearcoat:.35,clearcoatRoughness:.25,envMapIntensity:.08,sheen:0});
+  const white=new THREE.MeshPhysicalMaterial({color:0xf3f0e8,metalness:0,roughness:.35,clearcoat:.5,envMapIntensity:.35});
+  [gold,enamel,white].forEach(m=>m.color.convertSRGBToLinear());enamel.color.setHex(0x168a36).convertSRGBToLinear();
+  const G=new THREE.Group();S.add(G);
+  function star(a){const pts=[];for(let i=0;i<16;i++){const ang=Math.PI/8*i-Math.PI/2,r=i%2?a*1.0824*Math.cos(Math.PI/8)/Math.cos(Math.PI/8):a*Math.SQRT2;const rr=i%2?a/Math.cos(Math.PI/8):a*Math.SQRT2;pts.push(new THREE.Vector2(Math.cos(ang)*rr,Math.sin(ang)*rr))}return new THREE.Shape(pts)}
+  const parts=[];
+  function add(mesh,from){mesh.userData.to={p:mesh.position.clone(),r:mesh.rotation.clone()};mesh.userData.from=from;G.add(mesh);parts.push(mesh);return mesh}
+  // золотая подложка звезды и эмаль
+  const ext=(sh,d,b)=>new THREE.ExtrudeGeometry(sh,{depth:d,bevelEnabled:true,bevelThickness:b,bevelSize:b,bevelSegments:4,curveSegments:24});
+  const g1=ext(star(72),10,3);g1.center();const m1=new THREE.Mesh(g1,gold);m1.position.z=-6;add(m1,{p:[0,0,-260],r:[0,0,-1.2]});
+  const g2=ext(star(65),8,1.5);g2.center();const m2=new THREE.Mesh(g2,enamel);m2.position.z=3;add(m2,{p:[0,0,180],r:[0,0,1]});
+  // белая рамка
+  const fr=new THREE.Shape([new THREE.Vector2(-37,-31),new THREE.Vector2(37,-31),new THREE.Vector2(37,33),new THREE.Vector2(-37,33)]);
+  fr.holes.push(new THREE.Path([new THREE.Vector2(-31,-25),new THREE.Vector2(-31,27),new THREE.Vector2(31,27),new THREE.Vector2(31,-25)]));
+  const m3=new THREE.Mesh(ext(fr,4,1),white);m3.position.set(0,-3,9);add(m3,{p:[-220,40,120],r:[0,-1.4,0]});
+  // раскрытая книга
+  const bk=new THREE.Shape();bk.moveTo(-31,30);bk.quadraticCurveTo(-15,42,0,33);bk.quadraticCurveTo(15,42,31,30);bk.lineTo(31,36);bk.quadraticCurveTo(15,47,0,39);bk.quadraticCurveTo(-15,47,-31,36);bk.lineTo(-31,30);
+  const m4=new THREE.Mesh(ext(bk,4,1),gold);m4.position.set(0,-1,9);add(m4,{p:[0,220,60],r:[1.2,0,0]});
+  // буквы TDMI — рельеф из холста
+  const lc=document.createElement('canvas');lc.width=512;lc.height=256;const lx=lc.getContext('2d');lx.fillStyle='#000';lx.fillRect(0,0,512,256);
+  lx.fillStyle='#fff';lx.font='bold 168px Georgia, "Times New Roman", serif';lx.textAlign='center';lx.textBaseline='middle';lx.fillText('TDMI',256,140);
+  const lt=new THREE.CanvasTexture(lc);
+  const lettersMat=new THREE.MeshStandardMaterial({color:0xf6f2e6,metalness:.1,roughness:.35,envMapIntensity:.3,alphaMap:lt,transparent:true,envMapIntensity:.8,bumpMap:lt,bumpScale:2});
+  const m5=new THREE.Mesh(new THREE.PlaneGeometry(58,29),lettersMat);m5.position.set(0,-6,12.5);add(m5,{p:[220,-60,140],r:[0,1.3,0]});
+  // ромбы и полумесяц
+  const dia=new THREE.Shape([new THREE.Vector2(0,-5),new THREE.Vector2(6,0),new THREE.Vector2(0,5),new THREE.Vector2(-6,0)]);
+  [-52,52].forEach((x,i)=>{const m=new THREE.Mesh(ext(dia,3,.8),gold);m.position.set(x,0,8);add(m,{p:[x*4,0,80],r:[0,0,i?2:-2]})});
+  const cr=new THREE.Shape();cr.absarc(0,0,7,0,Math.PI*2,false);const hole=new THREE.Path();hole.absarc(0,2.2,5.6,0,Math.PI*2,true);cr.holes.push(hole);
+  const m6=new THREE.Mesh(ext(cr,3,.6),gold);m6.position.set(0,-48,8);add(m6,{p:[0,-240,60],r:[0,0,3]});
+  // сияние
+  const gc=document.createElement('canvas');gc.width=gc.height=256;const gx=gc.getContext('2d');const rg=gx.createRadialGradient(128,128,10,128,128,128);rg.addColorStop(0,'rgba(240,210,130,.55)');rg.addColorStop(1,'rgba(240,210,130,0)');gx.fillStyle=rg;gx.fillRect(0,0,256,256);
+  const glow=new THREE.Mesh(new THREE.PlaneGeometry(420,420),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(gc),transparent:true,depthWrite:false}));glow.visible=false;
+  parts.forEach(m=>{const f=m.userData.from;m.position.set(...f.p);m.rotation.set(...f.r)});
+  let t0=null,mx=0,my=0;const DUR=2600,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+  const ease=x=>x>=1?1:1-Math.pow(2,-10*x);
+  function resize(){R.setSize(W(),H(),false);C.aspect=W()/H();C.updateProjectionMatrix()}new ResizeObserver(resize).observe(box);resize();
+  let vis=true;new IntersectionObserver(es=>{vis=es[0].isIntersecting}).observe(box);
+  function frame(t){requestAnimationFrame(frame);if(!vis)return;if(t0===null)t0=t;const k=reduce?1:Math.min(1,(t-t0)/DUR);
+    parts.forEach((m,i)=>{const d=Math.min(1,Math.max(0,(k*DUR-i*120)/(DUR-700)));const e=ease(d),f=m.userData.from,to=m.userData.to;
+      m.position.set(f.p[0]+(to.p.x-f.p[0])*e,f.p[1]+(to.p.y-f.p[1])*e,f.p[2]+(to.p.z-f.p[2])*e);m.rotation.set(f.r[0]*(1-e)+to.r.x*e,f.r[1]*(1-e)+to.r.y*e,f.r[2]*(1-e)+to.r.z*e)});
+    const tt=t/1000;G.rotation.y+=((mx*.7+Math.sin(tt*.6)*.18)-G.rotation.y)*.06;G.rotation.x+=((my*.4+Math.sin(tt*.45)*.06)-G.rotation.x)*.06;G.position.y=Math.sin(tt*.9)*3;
+    R.render(S,C)}
+  requestAnimationFrame(frame);box.classList.add('on');
+}
+/* три.js нужен и эмблеме, и карте — грузим один раз, после первой отрисовки */
+let _threeP=null;function loadThree(){return _threeP||(_threeP=loadJS('js/three.min.js'))}
+const embBox=document.getElementById('emb3d');
+if(embBox){const go=()=>{const t=document.createElement('canvas');if(!(t.getContext('webgl')||t.getContext('experimental-webgl')))return;loadThree().then(()=>{try{makeEmblem(embBox)}catch(e){console.warn(e)}})};
+  if(document.readyState==='complete')setTimeout(go,300);else addEventListener('load',()=>setTimeout(go,300))}
+
+document.querySelectorAll('.c3d-tabs button').forEach(b=>b.addEventListener('click',()=>{cGroup=b.dataset.g;const first=PLACES.findIndex(p=>p.g===cGroup);current=first;renderPlaces();select(first,true)}));
+apply();
+</script>
+</body>
+</html>
