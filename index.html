@@ -1646,7 +1646,7 @@ function makeCampus(){
     const dtB=Math.min(.2,(now-(st.lastB||now))/1000);st.lastB=now;buses.update&&buses.update(dtB);
     R.render(S,C);
     const w=stage.clientWidth,h=stage.clientHeight;
-    buses.forEach(b=>{v.set(b.o.position.x,8,b.o.position.z).project(C);const x=(v.x*.5+.5)*w,y=(-v.y*.5+.5)*h,off=v.z>1||x<-40||x>w+40||y<-20||y>h+20||b.o.scale.x<.7||st.rad>1000;
+    buses.forEach(b=>{v.set(b.o.position.x,8,b.o.position.z).project(C);const x=(v.x*.5+.5)*w,y=(-v.y*.5+.5)*h,off=v.z>1||x<-40||x>w+40||y<-20||y>h+20||b.o.scale.x<.7;
       b.tag.classList.toggle('hide',off);if(!off)b.tag.style.transform=`translate(${x}px,${y}px) translate(-50%,-100%)`});
     lbls().forEach(el=>{const i=+el.dataset.i,q=posOf(i);v.set(q[0],q[1],q[2]).project(C);
       const x=(v.x*.5+.5)*w,y=(-v.y*.5+.5)*h,off=v.z>1||x<-80||x>w+80||y<-40||y>h+40;
