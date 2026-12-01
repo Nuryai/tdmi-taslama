@@ -130,8 +130,19 @@ section.s{padding-block:var(--sec)}
 .timeline b{font:600 1.5rem/1 var(--serif);color:var(--green)}
 .timeline p{margin-top:.35rem;color:var(--muted)}
 
+/* как добраться */
+.bus{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1.3fr);gap:1.2rem 2rem;margin-top:clamp(2.5rem,5vw,4rem);align-items:start}
+.bus h3{font-size:clamp(1.4rem,1.1rem + 1vw,2rem);margin:.4rem 0 0}
+.bus .mono{color:var(--gold)}
+.bus-c{border-top:2px solid var(--gold);padding-top:1.1rem}
+.bus-c .nums{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.9rem}
+.bus-c .nums b{min-width:3rem;height:3rem;padding:0 .7rem;display:grid;place-items:center;background:var(--green-d);color:var(--milk);font:700 1.25rem/1 var(--mono,monospace);border-radius:.6rem}
+.bus-c h4{margin:0 0 .3rem;font-size:1.05rem}
+.bus-c p{margin:0;opacity:.75}
+.bus-map{grid-column:2/-1;justify-self:start;color:var(--green-l)}
+@media (max-width:820px){.bus{grid-template-columns:minmax(0,1fr)}.bus-map{grid-column:auto}}
 /* ректор */
-.rector{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;background:var(--green-d);color:var(--milk);padding:clamp(1.6rem,4vw,3rem);position:relative;overflow:hidden}
+.rector{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center;background:var(--green-d);color:var(--milk);padding:clamp(1.6rem,4vw,3rem);position:relative;overflow:hidden}
 .rector::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border:1px solid rgba(217,190,126,.25);transform:rotate(45deg)}
 .r-photo{width:150px;height:150px;display:grid;place-items:center;border:1px solid rgba(217,190,126,.5);position:relative}
 .r-photo svg{width:110px;height:110px}
@@ -716,12 +727,6 @@ a.nr:hover{background:#fff}
         <h3 data-i18n="r_name">Amanmyrat Aýdogdyýew</h3>
         <p data-i18n="r_p">2019-njy ýylyň 2-nji iýulyndan bäri institutyň rektory.</p>
       </div>
-      <div class="r-contact">
-        <span class="mono" style="color:var(--gold-l)" data-i18n="r_c">Ýüz tutmak üçin</span>
-        <a href="tel:+99312481130">☎ +993 12 48-11-30</a>
-        <a href="tel:+99312481099">☎ +993 12 48-10-99</a>
-        <a href="mailto:tdmi@sanly.tm">✉ tdmi@sanly.tm</a>
-      </div>
     </div>
   </div>
 </section>
@@ -917,6 +922,12 @@ a.nr:hover{background:#fff}
       <div><div class="mono" data-i18n="ct3">E-poçta</div><a href="mailto:tdmi@sanly.tm">tdmi@sanly.tm</a></div>
       <div><div class="mono" data-i18n="ct4">Kartada</div><a href="#campus" data-i18n="ct_map">Territoriýa kartasy →</a><a href="https://yandex.ru/maps/org/turkmenskiy_gosudarstvenny_institut_kultury/166335813416/" target="_blank" rel="noopener">Yandex Maps ↗</a></div>
     </div>
+    <div class="bus rv">
+      <div class="bus-h"><div class="mono" data-i18n="bus_k">Nädip gelmeli</div><h3 data-i18n="bus_t">Awtobus bilen</h3></div>
+      <div class="bus-c"><div class="nums"><b>14</b><b>60</b><b>73</b><b>160</b></div><h4 data-i18n="bus1_h">10 ýyl Abadançylyk şaýoly tarapdan</h4><p data-i18n="bus1_p">Duralga şaýolda, institutyň demirgazygynda.</p></div>
+      <div class="bus-c"><div class="nums"><b>19</b></div><h4 data-i18n="bus2_h">Atatürk köçesi tarapdan</h4><p data-i18n="bus2_p">Diňe 19-njy awtobus. Duralga institutyň günorta-gündogarynda.</p></div>
+      <a class="bus-map" href="#campus" data-i18n="bus_map">Duralgalar 3D kartada →</a>
+    </div>
   </div>
 </section>
 </main>
@@ -1078,6 +1089,8 @@ const PLACES=[
 {g:"near",x:-269,z:193,y:4,flat:70,tk:["Stadion","Futbol meýdançasy we ylgaw ýodasy bolan stadion."],ru:["Стадион","Стадион с футбольным полем и беговой дорожкой."],en:["Stadium","A stadium with a football pitch and running track."]},
 {g:"near",road:"ataturk",tk:["Atatürk köçesi","Institutyň gündogaryndan geçýän esasy köçe."],ru:["Улица Ататюрка","Главная улица, проходящая восточнее института."],en:["Atatürk Street","The main street running east of the Institute."]},
 {g:"near",road:"abadan",tk:["10 ýyl Abadançylyk şaýoly","Institutyň demirgazygyndaky şaýol. Atatürk köçesi bilen halka ýolda kesişýär."],ru:["Проспект 10 лет Абаданчылык","Проспект к северу от института; пересекается с улицей Ататюрка на кольце."],en:["10 yyl Abadanchylyk Avenue","The avenue north of the Institute, meeting Atatürk Street at the roundabout."]},
+{g:"near",x:-78,z:-118,y:10,flat:7,tk:["Awtobus duralgasy · 14, 60, 73, 160","10 ýyl Abadançylyk şaýolunda. Awtobuslar: 14, 60, 73, 160."],ru:["Остановка · 14, 60, 73, 160","На проспекте 10 лет Абаданчылык. Автобусы № 14, 60, 73, 160."],en:["Bus stop · 14, 60, 73, 160","On 10 yyl Abadanchylyk Avenue. Buses No. 14, 60, 73, 160."]},
+{g:"near",x:92,z:155,y:10,flat:7,tk:["Awtobus duralgasy · 19","Atatürk köçesinde. Bu tarapdan diňe 19-njy awtobus geçýär."],ru:["Остановка · 19","На улице Ататюрка. С этой стороны ходит только автобус № 19."],en:["Bus stop · 19","On Atatürk Street. Only bus No. 19 runs on this side."]},
 {g:"near",x:222,z:258,y:34,b:[326724432],tk:["«Berkarar» söwda we dynç alyş merkezi","Atatürk köçesiniň garşy tarapynda."],ru:["ТРЦ «Беркарар»","Через улицу Ататюрка, напротив института."],en:["Berkarar Mall","Across Atatürk Street from the Institute."]},
 {g:"near",x:105,z:384,y:70,b:[326735480],tk:["«Berkarar» iş merkezi","Tegelek beýik bina — töwerekde gowy ugur nyşany."],ru:["Бизнес-центр «Беркарар»","Круглая высотка — хороший ориентир."],en:["Berkarar Business Center","The round tower — an easy landmark."]},
 {g:"near",x:-60,z:-241,y:26,b:[326745652,326745653,478370288,478370289],tk:["Türkmen döwlet ykdysadyýet we dolandyryş instituty","10 ýyl Abadançylyk şaýolunyň garşy tarapynda."],ru:["Туркменский гос. институт экономики и управления","Напротив, через проспект 10 лет Абаданчылык."],en:["Turkmen State Institute of Economics and Management","Across 10 yyl Abadanchylyk Avenue."]},
@@ -1365,6 +1378,10 @@ const T9={tk:{yb_k:"2026 — ýylyň şygary"},ru:{yb_k:"Девиз 2026 год�
 for(const k in T9)Object.assign(T[k],T9[k]);
 const T10={tk:{draft:"Talyp taslamasy — resmi saýt däl. Institutyň resmi saýty: tdmi.edu.tm"},ru:{draft:"Студенческий проект — не официальный сайт. Официальный сайт института: tdmi.edu.tm"},en:{draft:"Student project — not the official website. The Institute’s official site: tdmi.edu.tm"}};
 for(const k in T10)Object.assign(T[k],T10[k]);
+const T11={tk:{bus_k:"Nädip gelmeli",bus_t:"Awtobus bilen",bus1_h:"10 ýyl Abadançylyk şaýoly tarapdan",bus1_p:"Duralga şaýolda, institutyň demirgazygynda.",bus2_h:"Atatürk köçesi tarapdan",bus2_p:"Diňe 19-njy awtobus. Duralga institutyň günorta-gündogarynda.",bus_map:"Duralgalar 3D kartada →"},
+ru:{bus_k:"Как добраться",bus_t:"На автобусе",bus1_h:"Со стороны проспекта 10 лет Абаданчылык",bus1_p:"Остановка на проспекте, к северу от института.",bus2_h:"Со стороны улицы Ататюрка",bus2_p:"Только автобус № 19. Остановка к юго-востоку от института.",bus_map:"Остановки на 3D-карте →"},
+en:{bus_k:"Getting here",bus_t:"By bus",bus1_h:"From 10 yyl Abadanchylyk Avenue",bus1_p:"The stop is on the avenue, north of the Institute.",bus2_h:"From Atatürk Street",bus2_p:"Bus No. 19 only. The stop is south-east of the Institute.",bus_map:"Stops on the 3D map →"}};
+for(const k in T11)Object.assign(T[k],T11[k]);
 
 
 
