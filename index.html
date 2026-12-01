@@ -435,6 +435,9 @@ a.doc:hover{background:#fff}
 .c3d-load.done{opacity:0}
 @keyframes spin{to{transform:rotate(360deg)}}
 #lbls{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#busL{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.bus3{position:absolute;left:0;top:0;background:#101010;color:#ffa21a;font:800 .74rem/1 Arial,sans-serif;letter-spacing:.04em;padding:.24rem .42rem;border-radius:.3rem;border:1px solid rgba(255,162,26,.5);box-shadow:0 0 10px rgba(255,140,0,.35);text-shadow:0 0 6px rgba(255,140,0,.7);white-space:nowrap;will-change:transform}
+.bus3.hide{display:none}
 .lb3{position:absolute;left:0;top:0;pointer-events:auto;display:flex;flex-direction:column;align-items:center;transform-origin:50% 100%;will-change:transform}
 .lb3 .tag{display:flex;align-items:center;gap:.5rem;background:rgba(6,30,21,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(217,190,126,.45);color:var(--milk);padding:.38rem .7rem .38rem .38rem;border-radius:99px;font:600 .78rem/1 var(--sans);white-space:nowrap;cursor:pointer;transition:background .25s,border-color .25s,transform .3s var(--ease)}
 .lb3 .tag i{font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--green-d);display:grid;place-items:center;font-size:.7rem}
@@ -750,6 +753,7 @@ a.nr:hover{background:#fff}
   <div class="c3d-stage" id="stage">
     <img class="c3d-fallback" src="img/rayon-2k.jpg" alt="" id="c3dFallback">
     <div id="lbls" aria-hidden="true"></div>
+    <div id="busL" aria-hidden="true"></div>
     <div class="c3d-load" id="c3dLoad"><span></span><b data-i18n="c_load">Ýüklenýär…</b></div>
     <div class="c3d-tools">
       <button type="button" class="ct" id="cReset" data-i18n="c_reset">Başlangyç görnüş</button>
@@ -1554,6 +1558,48 @@ function makeCampus(){
       if(id){byId[id].mats.push(...ms);o.userData.id=+id;meshes.push(o)}});
     S.add(g.scene);
   },undefined,e=>console.warn('glb',e));
+  /* автобусы (blender/bus.py → models/bus.glb): номера маршрутов на табло, бортах и крыше; едут по своей полосе и стоят на остановке */
+  const buses=[];
+  (function(){
+    const STOPS=[[-78,-118],[92,155]];
+    const paths={abE:RY.r.abadan[1],abW:RY.r.abadan[3].concat(RY.r.abadan[9]||[]),atN:RY.r.ataturk[0],atS:RY.r.ataturk[3]};
+    const LINES=[['14','abE',0],['60','abW',.15],['73','abE',.5],['160','abW',.62],['19','atN',.3],['19','atS',.8]];
+    function curveOf(pts){
+      const inG=p=>Math.hypot((p[0]-gcx)/(g.gw/2),(p[1]-gcz)/(g.gh/2))<.9;
+      let run=[],best=[];pts.forEach(p=>{if(inG(p))run.push(p);else{if(run.length>best.length)best=run;run=[]}});if(run.length>best.length)best=run;
+      if(best.length<2)return null;
+      const v=best.map((p,i)=>{const a=best[Math.max(0,i-1)],b=best[Math.min(best.length-1,i+1)],dx=b[0]-a[0],dz=b[1]-a[1],l=Math.hypot(dx,dz)||1;
+        return new THREE.Vector3(p[0]-dz/l*3.2,.05,p[1]+dx/l*3.2)});
+      return new THREE.CatmullRomCurve3(v)}
+    function sign(n,kind){const W=kind==='roof'?512:kind==='front'?512:384,H=kind==='roof'?166:kind==='front'?70:86;
+      const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+      x.fillStyle=kind==='roof'?'#16824a':'#0d0d0d';x.fillRect(0,0,W,H);
+      if(kind==='roof'){x.strokeStyle='#f3f2ee';x.lineWidth=8;x.strokeRect(10,10,W-20,H-20)}
+      x.fillStyle=kind==='roof'?'#ffffff':'#ffa21a';x.font=`800 ${Math.round(H*(kind==='roof'?.72:.8))}px Arial,sans-serif`;x.textAlign='center';x.textBaseline='middle';
+      if(kind!=='roof'){x.shadowColor='#ff8a00';x.shadowBlur=H*.15}
+      x.fillText(n,W/2,H*.54);const t=new THREE.CanvasTexture(c);t.flipY=false;t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return t}
+    new THREE.GLTFLoader().load('models/bus.glb',gl=>{
+      LINES.forEach(([n,key,off])=>{const cur=paths[key]&&curveOf(paths[key]);if(!cur)return;
+        const len=cur.getLength(),o=gl.scene.clone(true);
+        const mF=new THREE.MeshBasicMaterial({map:sign(n,'front')}),mS=new THREE.MeshBasicMaterial({map:sign(n,'side')}),mR=new THREE.MeshStandardMaterial({map:sign(n,'roof'),roughness:.5});
+        o.traverse(m=>{if(!m.isMesh)return;m.castShadow=true;const nm=(m.material&&m.material.name)||'';
+          if(nm==='SIGN_FRONT')m.material=mF;else if(nm==='NUM_SIDE')m.material=mS;else if(nm==='NUM_ROOF')m.material=mR;
+          else{m.material=m.material.clone();m.material.envMapIntensity=.6}});
+        let stopS=-1,bd=1e9;for(let i=0;i<=400;i++){const q=cur.getPointAt(i/400);STOPS.forEach(s=>{const d=Math.hypot(q.x-s[0],q.z-s[1]);if(d<bd&&d<30){bd=d;stopS=i/400*len}})}
+        const tag=document.createElement('div');tag.className='bus3';tag.textContent=n;document.getElementById('busL').appendChild(tag);
+        const b={o,cur,len,s:off*len,v:9,stopS,wait:0,done:false,tag};
+        if(reduce&&stopS>=0)b.s=stopS;
+        S.add(o);buses.push(b);place(b)});
+    },undefined,e=>console.warn('bus',e));
+    function place(b){const u=Math.min(1,Math.max(0,b.s/b.len)),q=b.cur.getPointAt(u),t=b.cur.getTangentAt(u);
+      b.o.position.copy(q);b.o.rotation.y=Math.atan2(-t.z,t.x);const e=Math.min(b.s,b.len-b.s);b.o.scale.setScalar(1.5*Math.max(.001,Math.min(1,e/15)))}
+    buses.update=dt=>{if(reduce)return;buses.forEach(b=>{
+      if(b.wait>0){b.wait-=dt;return}
+      const toStop=b.stopS>=0&&!b.done?b.stopS-b.s:1e9;
+      const vt=toStop<45?Math.max(.8,9*toStop/45):9;b.v+=(vt-b.v)*Math.min(1,dt*2.5);b.s+=b.v*dt;
+      if(toStop<.6&&toStop>-5){b.wait=4;b.done=true;b.v=0}
+      if(b.s>b.len){b.s=0;b.done=false}place(b)})};
+  })();
   /* деревья: находим тёмно-зелёные кроны на чётком снимке и ставим объёмные деревья */
   const treeImg=new Image();treeImg.src=ctex.image?ctex.image.src:(mobile?'img/core-2k.jpg':'img/core.jpg');
   treeImg.onload=()=>{try{
@@ -1597,8 +1643,11 @@ function makeCampus(){
     for(const id in byId){const o=byId[id],on=PLACES[sel]&&(PLACES[sel].b||[]).includes(+id);(o.mats||[o.side]).forEach(m=>{if(m&&m.emissive){m.emissive.setHex(on?0x7a5a18:0);m.emissiveIntensity=on?pulse*.8:0}})}
     for(const kk in roads){const on=PLACES[sel]&&PLACES[sel].road===kk;roads[kk].children.forEach(m=>m.material.opacity+=((on?.9*pulse+.1:0)-m.material.opacity)*.15)}
     rings.forEach((r,i)=>{if(r)r.material.opacity+=((i===sel?.95*pulse:0)-r.material.opacity)*.15});
+    const dtB=Math.min(.2,(now-(st.lastB||now))/1000);st.lastB=now;buses.update&&buses.update(dtB);
     R.render(S,C);
     const w=stage.clientWidth,h=stage.clientHeight;
+    buses.forEach(b=>{v.set(b.o.position.x,8,b.o.position.z).project(C);const x=(v.x*.5+.5)*w,y=(-v.y*.5+.5)*h,off=v.z>1||x<-40||x>w+40||y<-20||y>h+20||b.o.scale.x<.7||st.rad>1000;
+      b.tag.classList.toggle('hide',off);if(!off)b.tag.style.transform=`translate(${x}px,${y}px) translate(-50%,-100%)`});
     lbls().forEach(el=>{const i=+el.dataset.i,q=posOf(i);v.set(q[0],q[1],q[2]).project(C);
       const x=(v.x*.5+.5)*w,y=(-v.y*.5+.5)*h,off=v.z>1||x<-80||x>w+80||y<-40||y>h+40;
       el.classList.toggle('hide',off);if(!off)el.style.transform=`translate(${x}px,${y}px) translate(-50%,-100%)`});
